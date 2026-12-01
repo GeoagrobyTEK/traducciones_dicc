@@ -3809,5 +3809,440 @@
         "en": "Zone type",
         "es": "Tipo de ambiente",
         "pt": "Tipo de ambiente"
+    },
+    "compared_layer": {
+        "en": "Compared layer",
+        "es": "Capa comparada",
+        "pt": "Camada comparada"
+    },
+    "class_area": {
+        "en": "Area",
+        "es": "Superficie",
+        "pt": "Superfície"
+    },
+    "harvested_area": {
+        "en": "Harvested area",
+        "es": "Sup. cosechada",
+        "pt": "Área colhida"
+    },
+    "harvested": {
+        "en": "Harvested",
+        "es": "Cosechada",
+        "pt": "Colhida"
+    },
+    "not_harvested": {
+        "en": "Not harvested",
+        "es": "No cosechada",
+        "pt": "Não colhida"
+    },
+    "harvested_area_by_class": {
+        "en": "Harvested area by class",
+        "es": "Superficie cosechada por clase",
+        "pt": "Área colhida por classe"
+    },
+    "total_production": {
+        "en": "Total production",
+        "es": "Producción total",
+        "pt": "Produção total"
+    },
+    "weighted_production": {
+        "en": "Weighted production",
+        "es": "Producción ponderada",
+        "pt": "Produção ponderada"
+    },
+    "field_mean": {
+        "en": "Field mean",
+        "es": "Media lote",
+        "pt": "Média talhão"
+    },
+    "relative_yield_by_class": {
+        "en": "Relative yield by class",
+        "es": "Rinde relativo por clase",
+        "pt": "Rendimento relativo por classe"
+    },
+    "mean_yield_by_class": {
+        "en": "Mean yield by class",
+        "es": "Rinde medio por clase",
+        "pt": "Rendimento médio por classe"
+    },
+    "gridded_values": {
+        "en": "Gridded values",
+        "es": "Valores grillados",
+        "pt": "Valores em grade"
+    },
+    "gridded_values_note": {
+        "en": "ANOVA, the Tukey test and the boxplot run on gridded values: the field is split into {grid:.0f} m cells and each replicate is the mean yield of a class's points inside a cell.",
+        "es": "El ANOVA, el test de Tukey y el boxplot se calculan sobre valores grillados: el lote se divide en celdas de {grid:.0f} m y cada réplica es el rinde medio de los puntos de una clase dentro de una celda.",
+        "pt": "A ANOVA, o teste de Tukey e o boxplot são calculados sobre valores em grade: o talhão é dividido em células de {grid:.0f} m e cada réplica é o rendimento médio dos pontos de uma classe dentro de uma célula."
+    },
+    "relative_yield_note": {
+        "en": "Percent difference between the class mean yield and the field mean yield: (class mean ÷ field mean − 1) × 100. Positive: the class yielded above the field average; negative: below.",
+        "es": "Diferencia porcentual entre el rinde medio de la clase y el rinde medio del lote: (rinde medio de la clase ÷ rinde medio del lote − 1) × 100. Positivo: la clase rindió por encima del promedio del lote; negativo: por debajo.",
+        "pt": "Diferença percentual entre o rendimento médio da classe e o rendimento médio do talhão: (média da classe ÷ média do talhão − 1) × 100. Positivo: a classe rendeu acima da média do talhão; negativo: abaixo."
+    },
+    "total_production_note": {
+        "en": "Class mean yield × class area. Applies the mean yield to the whole class area, as if it had been fully harvested.",
+        "es": "Rinde medio de la clase × superficie de la clase. Aplica el rinde medio a toda la superficie de la clase, como si se hubiera cosechado completa.",
+        "pt": "Rendimento médio da classe × área da classe. Aplica o rendimento médio a toda a área da classe, como se tivesse sido colhida por completo."
+    },
+    "weighted_production_note": {
+        "en": "Class mean yield × class harvested area. Only what was actually harvested counts: the unharvested area adds no production.",
+        "es": "Rinde medio de la clase × superficie cosechada de la clase. Solo cuenta lo efectivamente cosechado: la superficie no cosechada no suma producción.",
+        "pt": "Rendimento médio da classe × área colhida da classe. Só conta o efetivamente colhido: a área não colhida não soma produção."
+    },
+    "variability_explained": {
+        "en": "Variability explained (η²)",
+        "es": "Variabilidad explicada (η²)",
+        "pt": "Variabilidade explicada (η²)"
+    },
+    "anova_p_value": {
+        "en": "ANOVA p-value",
+        "es": "p-valor ANOVA",
+        "pt": "p-valor ANOVA"
+    },
+    "variability_by_class": {
+        "en": "Variability by class",
+        "es": "Variabilidad por clase",
+        "pt": "Variabilidade por classe"
+    },
+    "pairwise_comparisons": {
+        "en": "Tukey HSD",
+        "es": "Tukey HSD",
+        "pt": "Tukey HSD"
+    },
+    "difference": {
+        "en": "Difference",
+        "es": "Diferencia",
+        "pt": "Diferença"
+    },
+    "ci95": {
+        "en": "95% CI",
+        "es": "IC 95%",
+        "pt": "IC 95%"
+    },
+    "p_adjusted": {
+        "en": "Adjusted p",
+        "es": "p ajustado",
+        "pt": "p ajustado"
+    },
+    "significant_difference": {
+        "en": "Significant",
+        "es": "Significativa",
+        "pt": "Significativa"
+    },
+    "anova_method": {
+        "en": "One-way ANOVA + Tukey HSD, {grid:.0f} m grid replicates",
+        "es": "ANOVA de un factor + Tukey HSD, réplicas en grilla de {grid:.0f} m",
+        "pt": "ANOVA de um fator + Tukey HSD, réplicas em grade de {grid:.0f} m"
+    },
+    "replicates": {
+        "en": "Replicates",
+        "es": "Réplicas",
+        "pt": "Réplicas"
+    },
+    "f_statistic": {
+        "en": "F (df)",
+        "es": "F (gl)",
+        "pt": "F (gl)"
+    },
+    "conclusion": {
+        "en": "Conclusion",
+        "es": "Conclusión",
+        "pt": "Conclusão"
+    },
+    "significant_conclusion": {
+        "en": "Significant differences between classes (p < {alpha})",
+        "es": "Diferencias significativas entre clases (p < {alpha})",
+        "pt": "Diferenças significativas entre classes (p < {alpha})"
+    },
+    "not_significant_conclusion": {
+        "en": "No significant differences between classes (p ≥ {alpha})",
+        "es": "Sin diferencias significativas entre clases (p ≥ {alpha})",
+        "pt": "Sem diferenças significativas entre classes (p ≥ {alpha})"
+    },
+    "anova_unavailable": {
+        "en": "Not enough data (2 classes with 2 replicates needed)",
+        "es": "Datos insuficientes (se necesitan 2 clases con 2 réplicas)",
+        "pt": "Dados insuficientes (são necessárias 2 classes com 2 réplicas)"
+    },
+    "points_used": {
+        "en": "Yield points",
+        "es": "Puntos de rinde",
+        "pt": "Pontos de rendimento"
+    },
+    "points_outside": {
+        "en": "outside the compared layer",
+        "es": "fuera de la capa comparada",
+        "pt": "fora da camada comparada"
+    },
+    "trial_points_excluded": {
+        "en": "in trial polygons (excluded)",
+        "es": "en polígonos de ensayo (excluidos)",
+        "pt": "em polígonos de ensaio (excluídos)"
+    },
+    "trial_excluded": {
+        "en": "Trial (excluded)",
+        "es": "Ensayo (excluido)",
+        "pt": "Ensaio (excluído)"
+    },
+    "trials": {
+        "en": "Trials",
+        "es": "Ensayos",
+        "pt": "Ensaios"
+    },
+    "trial_polygon_one": {
+        "en": "1 trial polygon",
+        "es": "1 polígono de ensayo",
+        "pt": "1 polígono de ensaio"
+    },
+    "trial_polygon_many": {
+        "en": "{n} trial polygons",
+        "es": "{n} polígonos de ensayo",
+        "pt": "{n} polígonos de ensaio"
+    },
+    "trials_note": {
+        "en": "The compared layer's trial polygons were excluded from the whole analysis: {polys}, {ha} ha and {points} yield points. Trial analysis in this report is coming soon; meanwhile, use the Trials dashboard.",
+        "es": "Se excluyeron de todo el análisis los polígonos de ensayo de la capa comparada: {polys}, {ha} ha y {points} puntos de rinde. El análisis de ensayos en este reporte estará disponible próximamente; mientras tanto, se recomienda usar el tablero de Ensayos.",
+        "pt": "Os polígonos de ensaio da camada comparada foram excluídos de toda a análise: {polys}, {ha} ha e {points} pontos de rendimento. A análise de ensaios neste relatório estará disponível em breve; enquanto isso, recomenda-se usar o painel de Ensaios."
+    },
+    "boxplot_caption": {
+        "en": "Replicates: {grid:.0f} m grid",
+        "es": "Réplicas: grilla de {grid:.0f} m",
+        "pt": "Réplicas: grade de {grid:.0f} m"
+    },
+    "harvest_coverage": {
+        "en": "Harvest coverage by class",
+        "es": "Cobertura de cosecha por clase",
+        "pt": "Cobertura de colheita por classe"
+    },
+    "header_width": {
+        "en": "Header width",
+        "es": "Ancho de plataforma",
+        "pt": "Largura da plataforma"
+    },
+    "others": {
+        "en": "Others",
+        "es": "Otros",
+        "pt": "Outros"
+    },
+    "letters_caption": {
+        "en": "Letters: Tukey HSD (α = {alpha})",
+        "es": "Letras: Tukey HSD (α = {alpha})",
+        "pt": "Letras: Tukey HSD (α = {alpha})"
+    },
+    "advanced_statistics": {
+        "en": "Advanced statistical analysis",
+        "es": "Análisis estadístico avanzado",
+        "pt": "Análise estatística avançada"
+    },
+    "harvested_vs_not": {
+        "en": "Harvested / not harvested",
+        "es": "Cosechada / no cosechada",
+        "pt": "Colhida / não colhida"
+    },
+    "layer_mean_yield": {
+        "en": "Mean yield (layer)",
+        "es": "Rinde medio (capa)",
+        "pt": "Rendimento médio (camada)"
+    },
+    "relative_yield": {
+        "en": "Relative yield",
+        "es": "Rinde relativo",
+        "pt": "Rendimento relativo"
+    },
+    "no_class": {
+        "en": "No class",
+        "es": "Sin clase",
+        "pt": "Sem classe"
+    },
+    "applied_layer": {
+        "en": "As-applied layer",
+        "es": "Capa aplicada",
+        "pt": "Camada aplicada"
+    },
+    "prescription": {
+        "en": "Prescription",
+        "es": "Prescripción",
+        "pt": "Prescrição"
+    },
+    "tolerance": {
+        "en": "Tolerance",
+        "es": "Tolerancia",
+        "pt": "Tolerância"
+    },
+    "operation_date": {
+        "en": "Operation date",
+        "es": "Fecha de labor",
+        "pt": "Data da operação"
+    },
+    "working_width": {
+        "en": "Working width",
+        "es": "Ancho de labor",
+        "pt": "Largura de trabalho"
+    },
+    "prescribed_area": {
+        "en": "Prescribed area",
+        "es": "Sup. prescrita",
+        "pt": "Área prescrita"
+    },
+    "applied_area": {
+        "en": "Applied area",
+        "es": "Sup. aplicada",
+        "pt": "Área aplicada"
+    },
+    "coverage": {
+        "en": "Coverage",
+        "es": "Cobertura",
+        "pt": "Cobertura"
+    },
+    "under_applied_area": {
+        "en": "Under-applied",
+        "es": "Subaplicada",
+        "pt": "Subaplicada"
+    },
+    "accepted_area": {
+        "en": "Accepted",
+        "es": "Aceptada",
+        "pt": "Aceita"
+    },
+    "over_applied_area": {
+        "en": "Over-applied",
+        "es": "Sobreaplicada",
+        "pt": "Sobreaplicada"
+    },
+    "prescribed_dose": {
+        "en": "Prescribed dose",
+        "es": "Dosis prescrita",
+        "pt": "Dose prescrita"
+    },
+    "applied_dose": {
+        "en": "Applied dose",
+        "es": "Dosis aplicada",
+        "pt": "Dose aplicada"
+    },
+    "mean_applied_dose": {
+        "en": "Mean applied dose",
+        "es": "Dosis media aplicada",
+        "pt": "Dose média aplicada"
+    },
+    "deviation": {
+        "en": "Deviation",
+        "es": "Desvío",
+        "pt": "Desvio"
+    },
+    "mean_deviation": {
+        "en": "Mean deviation",
+        "es": "Desvío medio",
+        "pt": "Desvio médio"
+    },
+    "total_prescribed": {
+        "en": "Total prescribed",
+        "es": "Total prescrito",
+        "pt": "Total prescrito"
+    },
+    "total_applied": {
+        "en": "Total applied",
+        "es": "Total aplicado",
+        "pt": "Total aplicado"
+    },
+    "under_mean_dose": {
+        "en": "Mean under-applied dose",
+        "es": "Dosis media subaplicada",
+        "pt": "Dose média subaplicada"
+    },
+    "over_mean_dose": {
+        "en": "Mean over-applied dose",
+        "es": "Dosis media sobreaplicada",
+        "pt": "Dose média sobreaplicada"
+    },
+    "operation_quality": {
+        "en": "Operation quality",
+        "es": "Calidad de labor",
+        "pt": "Qualidade da operação"
+    },
+    "share_by_quality": {
+        "en": "Share by quality",
+        "es": "Porcentaje por calidad",
+        "pt": "Percentual por qualidade"
+    },
+    "dose_transitions": {
+        "en": "Dose changes",
+        "es": "Cambios de dosis",
+        "pt": "Mudanças de dose"
+    },
+    "quality_by_distance": {
+        "en": "Quality by distance to the dose change",
+        "es": "Calidad según distancia al cambio de dosis",
+        "pt": "Qualidade por distância à mudança de dose"
+    },
+    "distance_to_change": {
+        "en": "Distance to the dose change (m)",
+        "es": "Distancia al cambio de dosis (m)",
+        "pt": "Distância à mudança de dose (m)"
+    },
+    "share_of_area": {
+        "en": "Area (%)",
+        "es": "Superficie (%)",
+        "pt": "Área (%)"
+    },
+    "transition_band": {
+        "en": "Transition band",
+        "es": "Franja de transición",
+        "pt": "Faixa de transição"
+    },
+    "transition_band_caption": {
+        "en": "Transition band: {m} m",
+        "es": "Franja de transición: {m} m",
+        "pt": "Faixa de transição: {m} m"
+    },
+    "transition_band_caption_none": {
+        "en": "No transition band",
+        "es": "Sin franja de transición",
+        "pt": "Sem faixa de transição"
+    },
+    "transitions_and_speed": {
+        "en": "Dose changes and speed",
+        "es": "Cambios de dosis y velocidad",
+        "pt": "Mudanças de dose e velocidade"
+    },
+    "transition_band_note": {
+        "en": "Band next to each dose change where the machine is still adjusting to the new dose. It ends where quality is back to the same as in the rest of the field (less than 2 percentage points apart).",
+        "es": "Franja junto a cada cambio de dosis donde la máquina todavía se está ajustando a la nueva dosis. Termina donde la calidad vuelve a ser la misma que en el resto del lote (menos de 2 puntos porcentuales de diferencia).",
+        "pt": "Faixa junto a cada mudança de dose onde a máquina ainda está se ajustando à nova dose. Termina onde a qualidade volta a ser a mesma do restante do talhão (menos de 2 pontos percentuais de diferença)."
+    },
+    "speed_quality_note": {
+        "en": "Computed only with the data outside the transition band, so the deviation caused by dose changes is not attributed to speed.",
+        "es": "Se calcula solo con los datos por fuera de la franja de transición, para no atribuirle a la velocidad el desvío que generan los cambios de dosis.",
+        "pt": "Calculada apenas com os dados fora da faixa de transição, para não atribuir à velocidade o desvio gerado pelas mudanças de dose."
+    },
+    "speed_quality_note_all": {
+        "en": "Computed with all the data: there is no transition band to set apart.",
+        "es": "Se calcula con todos los datos: no hay franja de transición que separar.",
+        "pt": "Calculada com todos os dados: não há faixa de transição a separar."
+    },
+    "quality_vs_speed": {
+        "en": "Operation quality by speed",
+        "es": "Calidad de labor según velocidad",
+        "pt": "Qualidade da operação por velocidade"
+    },
+    "speed_quality_title": {
+        "en": "Quality and mean deviation by speed",
+        "es": "Calidad y desvío medio según velocidad",
+        "pt": "Qualidade e desvio médio por velocidade"
+    },
+    "speed_band": {
+        "en": "Speed (km/h)",
+        "es": "Velocidad (km/h)",
+        "pt": "Velocidade (km/h)"
+    },
+    "recommended_range": {
+        "en": "Recommended range",
+        "es": "Rango recomendado",
+        "pt": "Faixa recomendada"
+    },
+    "speed_range_caption": {
+        "en": "Recommended range: {range} km/h",
+        "es": "Rango recomendado: {range} km/h",
+        "pt": "Faixa recomendada: {range} km/h"
     }
 }
