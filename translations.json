@@ -4244,5 +4244,25 @@
         "en": "Recommended range: {range} km/h",
         "es": "Rango recomendado: {range} km/h",
         "pt": "Faixa recomendada: {range} km/h"
+    },
+    "photo": {
+        "en": "Photo",
+        "es": "Foto",
+        "pt": "Foto"
+    },
+    "sample_detail": {
+        "en": "Detail by sample",
+        "es": "Detalle por muestra",
+        "pt": "Detalhe por amostra"
+    },
+    "coordinates": {
+        "en": "Coordinates",
+        "es": "Coordenadas",
+        "pt": "Coordenadas"
+    },
+    "outside_fields": {
+        "en": "Outside fields",
+        "es": "Fuera de lote",
+        "pt": "Fora dos talhões"
     }
 }
