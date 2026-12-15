@@ -3,7 +3,12 @@
         "en": "One variable",
         "es": "Una variable",
         "pt": "Uma variável"
-        },
+    },
+    "accepted_area": {
+        "en": "Accepted",
+        "es": "Aceptada",
+        "pt": "Aceita"
+    },
     "accumulated_hectares": {
         "en": "Accumulated hectares",
         "es": "Hectáreas acumuladas",
@@ -13,6 +18,11 @@
         "en": "Active crops",
         "es": "Cultivos activos",
         "pt": "Culturas ativas"
+    },
+    "additional_margin_vs_control": {
+        "en": "the additional margin compared to the control could not be calculated.",
+        "es": "no se pudo calcular el margen adicional frente al testigo.",
+        "pt": "não foi possível calcular a margem adicional em relação à testemunha."
     },
     "adjust_dem_to_farm_extent": {
         "en": "Adjust the DEM to the farm extent",
@@ -29,10 +39,10 @@
         "es": "Rendimiento Medio Ajustado por",
         "pt": "Rendimento Médio Ajustado por"
     },
-    "additional_margin_vs_control": {
-        "en": "the additional margin compared to the control could not be calculated.",
-        "es": "no se pudo calcular el margen adicional frente al testigo.",
-        "pt": "não foi possível calcular a margem adicional em relação à testemunha."
+    "advanced_statistics": {
+        "en": "Advanced statistical analysis",
+        "es": "Análisis estadístico avanzado",
+        "pt": "Análise estatística avançada"
     },
     "affected_area": {
         "en": "Area",
@@ -78,7 +88,7 @@
         "en": "Analysis by zone",
         "es": "Análisis por ambiente",
         "pt": "Análise por ambiente"
-        },
+    },
     "analysis_of_a_layer": {
         "en": "Analysis of a layer",
         "es": "Análisis de una capa",
@@ -94,26 +104,41 @@
         "es": "Distribución anual de detecciones de superficie con presencia de agua",
         "pt": "Distribuição anual de detecções de superfície com presença de água"
     },
+    "anova_and_tukey_analysis_for_environment": {
+        "en": "ANOVA and Tukey analysis for environment",
+        "es": "Análisis ANOVA y Tukey para ambiente",
+        "pt": "Análise ANOVA e Tukey para ambiente"
+    },
+    "anova_factorial": {
+        "en": "Factorial ANOVA",
+        "es": "ANOVA factorial",
+        "pt": "ANOVA fatorial"
+    },
+    "anova_method": {
+        "en": "One-way ANOVA + Tukey HSD, {grid:.0f} m grid replicates",
+        "es": "ANOVA de un factor + Tukey HSD, réplicas en grilla de {grid:.0f} m",
+        "pt": "ANOVA de um fator + Tukey HSD, réplicas em grade de {grid:.0f} m"
+    },
+    "anova_not_available": {
+        "en": "ANOVA is not available.",
+        "es": "No hay ANOVA disponible.",
+        "pt": "ANOVA não disponível."
+    },
+    "anova_p_value": {
+        "en": "ANOVA p-value",
+        "es": "p-valor ANOVA",
+        "pt": "p-valor ANOVA"
+    },
     "anova_tukey_analysis": {
         "en": "ANOVA and Tukey analysis",
         "es": "Análisis ANOVA y Tukey",
         "pt": "Análise ANOVA e Tukey"
     },
-    "anova_and_tukey_analysis_for_environment": {
-        "en": "ANOVA and Tukey analysis for environment",
-        "es": "Análisis ANOVA y Tukey para ambiente",
-        "pt": "Análise ANOVA e Tukey para ambiente"
-        },
-    "anova_factorial": {
-        "en": "Factorial ANOVA",
-        "es": "ANOVA factorial",
-        "pt": "ANOVA fatorial"
-        },
-    "anova_not_available": {
-        "en": "ANOVA is not available.",
-        "es": "No hay ANOVA disponible.",
-        "pt": "ANOVA não disponível."
-        },
+    "anova_unavailable": {
+        "en": "Not enough data (2 classes with 2 replicates needed)",
+        "es": "Datos insuficientes (se necesitan 2 clases con 2 réplicas)",
+        "pt": "Dados insuficientes (são necessárias 2 classes com 2 réplicas)"
+    },
     "anterior": {
         "en": "Previous",
         "es": "Anterior",
@@ -129,10 +154,30 @@
         "es": "Labores (polígonos)",
         "pt": "Aplicações (polígonos)"
     },
+    "applied_area": {
+        "en": "Applied area",
+        "es": "Sup. aplicada",
+        "pt": "Área aplicada"
+    },
     "applied_as_internal_limits": {
-        "en": "Applied as internal limits; the extremes are min and max values.", 
-        "es": "Se aplican como límites internos; los extremos son valores min y valores max.", 
+        "en": "Applied as internal limits; the extremes are min and max values.",
+        "es": "Se aplican como límites internos; los extremos son valores min y valores max.",
         "pt": "Aplicados como limites internos; os extremos são os valores mínimo e máximo."
+    },
+    "applied_dose": {
+        "en": "Applied dose",
+        "es": "Dosis aplicada",
+        "pt": "Dose aplicada"
+    },
+    "applied_layer": {
+        "en": "As-applied layer",
+        "es": "Capa aplicada",
+        "pt": "Camada aplicada"
+    },
+    "are_generated_interp": {
+        "en": "Are generated",
+        "es": "Se generan",
+        "pt": "São gerados"
     },
     "area": {
         "en": "Area",
@@ -148,11 +193,6 @@
         "en": "Area within field",
         "es": "Superficie dentro del lote",
         "pt": "Área dentro do talhão"
-    },
-    "are_generated_interp": {
-        "en": "Are generated", 
-        "es": "Se generan", 
-        "pt": "São gerados"
     },
     "atmospheric_demand": {
         "en": "Atmospheric demand",
@@ -184,15 +224,15 @@
         "es": "Promedio",
         "pt": "Média"
     },
-    "average_yield": {
-        "en": "Average Yield",
-        "es": "Rendimiento Medio",
-        "pt": "Rendimento Médio"
-    },
     "average_index_map": {
         "en": "Average Index Map",
         "es": "Mapa de Índice Promedio",
         "pt": "Mapa de Índice Médio"
+    },
+    "average_yield": {
+        "en": "Average Yield",
+        "es": "Rendimiento Medio",
+        "pt": "Rendimento Médio"
     },
     "avg_adjusted_yield": {
         "en": "Average Adjusted Yield",
@@ -228,7 +268,7 @@
         "en": "Benefit",
         "es": "Beneficio",
         "pt": "Benefício"
-        },
+    },
     "bf_sunf": {
         "en": "V6 to Flower Bud",
         "es": "V6 a Botón Floral",
@@ -239,19 +279,24 @@
         "es": "Boxplot y coeficiente de variación por lote",
         "pt": "Boxplot e coeficiente de variação por lote"
     },
-    "boxplot_summary": {
-        "en": "Boxplot summary",
-        "es": "Resumen del boxplot",
-        "pt": "Resumo do boxplot"
-        },
+    "boxplot_caption": {
+        "en": "Replicates: {grid:.0f} m grid",
+        "es": "Réplicas: grilla de {grid:.0f} m",
+        "pt": "Réplicas: grade de {grid:.0f} m"
+    },
     "boxplot_not_available_for_variable": {
         "en": "No boxplot is available for variable",
         "es": "No hay boxplot disponible para variable",
         "pt": "Não há boxplot disponível para a variável"
-        },
+    },
+    "boxplot_summary": {
+        "en": "Boxplot summary",
+        "es": "Resumen del boxplot",
+        "pt": "Resumo do boxplot"
+    },
     "breaks_comma_separated": {
-        "en": "Breaks (comma-separated). E.g.: 10, 20, 30, 45", 
-        "es": "Cortes (separados por coma). Ej: 10, 20, 30, 45", 
+        "en": "Breaks (comma-separated). E.g.: 10, 20, 30, 45",
+        "es": "Cortes (separados por coma). Ej: 10, 20, 30, 45",
         "pt": "Divisões (separadas por vírgula). Ex: 10, 20, 30, 45"
     },
     "by_field": {
@@ -263,15 +308,25 @@
         "en": "By Hybrid/Variety",
         "es": "Por Híbrido/Variedad",
         "pt": "Por Híbrido/Variedade"
-        },
+    },
+    "c": {
+        "en": "Coefficient of variation (%)",
+        "es": "Coeficiente de variación (%)",
+        "pt": "Coeficiente de variação (%)"
+    },
     "calculated_cost_for_doe": {
         "en": "Calculated cost for DOE",
         "es": "Costo calculado para DOE",
         "pt": "Custo calculado para DOE"
     },
+    "check_comma_separated_numbers": {
+        "en": "Check that the numbers are comma-separated.",
+        "es": "Revisá que los números se encuentren separados por coma.",
+        "pt": "Verifique se os números estão separados por vírgula."
+    },
     "choose_identifier_column": {
-        "en": "Choose the identifier column in each table that allows linking each sampling point with its laboratory analysis (e.g., `ID`).", 
-        "es": "Elegí la columna identificadora en cada tabla que permita relacionar cada punto de muestreo con su análisis de laboratorio (por ej. `ID`).", 
+        "en": "Choose the identifier column in each table that allows linking each sampling point with its laboratory analysis (e.g., `ID`).",
+        "es": "Elegí la columna identificadora en cada tabla que permita relacionar cada punto de muestreo con su análisis de laboratorio (por ej. `ID`).",
         "pt": "Escolha a coluna identificadora em cada tabela que permita relacionar cada ponto de amostragem com sua análise de laboratório (por exemplo, `ID`)."
     },
     "choose_option": {
@@ -279,30 +334,40 @@
         "es": "Elije una opción",
         "pt": "Escolha uma opção"
     },
-    "class":{
+    "ci95": {
+        "en": "95% CI",
+        "es": "IC 95%",
+        "pt": "IC 95%"
+    },
+    "class": {
         "en": "Class",
         "es": "Clases",
         "pt": "Lições"
     },
-    "classes": {
-        "en": "Classes", 
-        "es": "Clases", 
-        "pt": "Classes"
+    "class_area": {
+        "en": "Area",
+        "es": "Superficie",
+        "pt": "Superfície"
     },
     "class_boxplot": {
         "en": "Boxplot by class",
         "es": "Boxplot por clase",
         "pt": "Boxplot por classe"
-        },
-        "class_column": {
+    },
+    "class_column": {
         "en": "Class column",
         "es": "Columna de clase",
         "pt": "Coluna de classe"
-        },
+    },
     "class_width_note": {
-        "en": "Width of each class: internal breaks are generated for each 'interval' between min and max value.", 
-        "es": "Ancho de cada clase: se generan cortes internos para cada 'intervalo' entre valor min y valor max.", 
+        "en": "Width of each class: internal breaks are generated for each 'interval' between min and max value.",
+        "es": "Ancho de cada clase: se generan cortes internos para cada 'intervalo' entre valor min y valor max.",
         "pt": "Largura de cada classe: divisões internas são geradas para cada 'intervalo' entre o valor mínimo e o valor máximo."
+    },
+    "classes": {
+        "en": "Classes",
+        "es": "Clases",
+        "pt": "Classes"
     },
     "classes_with_single_polygon": {
         "en": "Classes with a single polygon",
@@ -334,11 +399,6 @@
         "es": "Coef. de Var.",
         "pt": "Coef. de Var."
     },
-    "check_comma_separated_numbers": {
-        "en": "Check that the numbers are comma-separated.", 
-        "es": "Revisá que los números se encuentren separados por coma.", 
-        "pt": "Verifique se os números estão separados por vírgula."
-    },
     "color_palette": {
         "en": "Color Palette",
         "es": "Paleta de colores",
@@ -364,11 +424,6 @@
         "es": "Columnas para el análisis",
         "pt": "Colunas para a análise"
     },
-    "comentarios": {
-        "en": "Comments",
-        "es": "Comentarios",
-        "pt": "Comentários"
-    },
     "combined_doa_doe_analysis": {
         "en": "Combined DOA / DOE analysis",
         "es": "DOA / DOE análisis combinado",
@@ -379,10 +434,20 @@
         "es": "se calculó la recomendación combinada, pero no hay rinde testigo observado para compararla.",
         "pt": "a recomendação combinada foi calculada, mas não há rendimento observado da testemunha disponível para comparação."
     },
+    "comentarios": {
+        "en": "Comments",
+        "es": "Comentarios",
+        "pt": "Comentários"
+    },
     "comma_separated_values": {
         "en": "Comma-separated values",
         "es": "Valores separados por comas",
         "pt": "Valores separados por vírgulas"
+    },
+    "compared_layer": {
+        "en": "Compared layer",
+        "es": "Capa comparada",
+        "pt": "Camada comparada"
     },
     "complementary_individual_analyses": {
         "en": "Complementary individual analyses",
@@ -393,7 +458,7 @@
         "en": "Complete the commercial data and the density used for each hybrid. The effective cost is calculated as density ÷ seeds per bag × USD per bag.",
         "es": "Complete los datos comerciales y la densidad utilizada para cada híbrido. El costo efectivo se calcula como densidad ÷ semillas por bolsa × USD por bolsa.",
         "pt": "Preencha os dados comerciais e a densidade utilizada para cada híbrido. O custo efetivo é calculado como densidade ÷ sementes por saco × USD por saco."
-        },
+    },
     "complete_quantity_and_price_for_unit_cost": {
         "en": "Complete the quantity and price to automatically calculate the cost in USD per unit.",
         "es": "Complete cantidad y precio para calcular automáticamente el costo en USD por unidad.",
@@ -404,14 +469,19 @@
         "es": "Composición de",
         "pt": "Composição de"
     },
+    "conclusion": {
+        "en": "Conclusion",
+        "es": "Conclusión",
+        "pt": "Conclusão"
+    },
     "considerations_for_interpreting_results": {
         "en": "Considerations for interpreting the results",
         "es": "Consideraciones para la interpretación de los resultados",
         "pt": "Considerações para a interpretação dos resultados"
-        },
+    },
     "continuous_interpolation": {
-        "en": "continuous_interpolation_", 
-        "es": "interpolacion_continua_", 
+        "en": "continuous_interpolation_",
+        "es": "interpolacion_continua_",
         "pt": "interpolacao_continua_"
     },
     "contour_lines": {
@@ -423,7 +493,7 @@
         "en": "Control",
         "es": "Testigo",
         "pt": "Testemunha"
-        },
+    },
     "control_margin": {
         "en": "Control margin",
         "es": "Margen testigo",
@@ -434,11 +504,16 @@
         "es": "Rinde Testigo",
         "pt": "Rendimento da testemunha"
     },
+    "coordinates": {
+        "en": "Coordinates",
+        "es": "Coordenadas",
+        "pt": "Coordenadas"
+    },
     "cost_calculator": {
         "en": "Cost calculator",
         "es": "Calculadora de costo",
         "pt": "Calculadora de custo"
-        },
+    },
     "cost_usd_per_ha": {
         "en": "Cost (USD/ha)",
         "es": "Costo (USD/ha)",
@@ -454,6 +529,11 @@
         "es": "No se pudo cargar el lote seleccionado.",
         "pt": "Não foi possível carregar o talhão selecionado."
     },
+    "coverage": {
+        "en": "Coverage",
+        "es": "Cobertura",
+        "pt": "Cobertura"
+    },
     "critical_period": {
         "en": "Critical Period",
         "es": "Período Crítico",
@@ -463,6 +543,21 @@
         "en": "Crop",
         "es": "Cultivo",
         "pt": "Cultura"
+    },
+    "crop_barley": {
+        "en": "Barley",
+        "es": "Cebada",
+        "pt": "Cevada"
+    },
+    "crop_canola": {
+        "en": "Canola",
+        "es": "Colza",
+        "pt": "Colza"
+    },
+    "crop_corn": {
+        "en": "Corn",
+        "es": "Maíz",
+        "pt": "Milho"
     },
     "crop_cycles": {
         "en": "Crop cycles",
@@ -479,6 +574,21 @@
         "es": "Grupos de cultivo",
         "pt": "Grupos de cultura"
     },
+    "crop_oat": {
+        "en": "Oat",
+        "es": "Avena",
+        "pt": "Aveia"
+    },
+    "crop_peanut": {
+        "en": "Peanut",
+        "es": "Maní",
+        "pt": "Amendoim"
+    },
+    "crop_potato": {
+        "en": "Potato",
+        "es": "Papa",
+        "pt": "Batata"
+    },
     "crop_select": {
         "en": "Select crop",
         "es": "Selecciona cultivo",
@@ -489,10 +599,35 @@
         "es": "El lote seleccionado no tiene un cultivo asignado. Por favor, asigná un cultivo en 360 y volvé a intentarlo",
         "pt": "O lote selecionado não tem uma cultura atribuída. Por favor, atribua uma cultura no 360 e tente novamente"
     },
+    "crop_sorghum": {
+        "en": "Sorghum",
+        "es": "Sorgo",
+        "pt": "Sorgo"
+    },
+    "crop_soybean": {
+        "en": "Soybean",
+        "es": "Soja",
+        "pt": "Soja"
+    },
+    "crop_soybean_2nd": {
+        "en": "Soybean 2°",
+        "es": "Soja 2°",
+        "pt": "Soja 2°"
+    },
+    "crop_sunflower": {
+        "en": "Sunflower",
+        "es": "Girasol",
+        "pt": "Girassol"
+    },
     "crop_visualization": {
         "en": "The selected crop type is not yet available for visualization. If you wish, you can send us your suggestion and we will take it into account for future updates.",
         "es": "El tipo de cultivo seleccionado aún no está disponible para visualización. Si lo deseás, podés enviarnos tu sugerencia y la tendremos en cuenta para futuras actualizaciones.",
         "pt": "O tipo de cultura selecionado ainda não está disponível para visualização. Se quiser, você pode nos enviar sua sugestão e a levaremos em consideração para futuras atualizações."
+    },
+    "crop_wheat": {
+        "en": "Wheat",
+        "es": "Trigo",
+        "pt": "Trigo"
     },
     "crops": {
         "en": "Crops",
@@ -519,15 +654,20 @@
         "es": "Filtro personalizado",
         "pt": "Filtro personalizado"
     },
+    "custom_historical_analysis": {
+        "en": "Custom historical analysis",
+        "es": "Análisis histórico personalizado",
+        "pt": "Análise histórica personalizada"
+    },
+    "custom_historical_analysis_caption": {
+        "en": "Choose a period of up to 365 days to see temperature, rain and soil moisture.",
+        "es": "Elegí un período de hasta 365 días para ver temperatura, lluvia y humedad del suelo.",
+        "pt": "Escolha um período de até 365 dias para ver temperatura, chuva e umidade do solo."
+    },
     "cut_values": {
         "en": "Cut values",
         "es": "Valores de corte",
         "pt": "Valores de corte"
-    },
-    "c": {
-        "en": "Coefficient of variation (%)",
-        "es": "Coeficiente de variación (%)",
-        "pt": "Coeficiente de variação (%)"
     },
     "cv": {
         "en": "Coefficient of variation (%)",
@@ -538,6 +678,11 @@
         "en": "NDVI Standard Deviation and CV Ranking",
         "es": "Ranking por Desvío Estándar y CV de NDVI",
         "pt": "Classificação de Desvio Padrão e CV do NDVI"
+    },
+    "daily_mean": {
+        "en": "Daily mean",
+        "es": "Promedio diario",
+        "pt": "Média diária"
     },
     "daily_precipitation": {
         "en": "Daily precipitation:",
@@ -595,13 +740,13 @@
         "pt": "Dados por modelo"
     },
     "data_preview": {
-        "en": "Data preview", 
-        "es": "Vista previa de los datos", 
+        "en": "Data preview",
+        "es": "Vista previa de los datos",
         "pt": "Pré-visualização dos dados"
     },
     "data_to_interpolate": {
-        "en": "Data to interpolate", 
-        "es": "Datos a interpolar", 
+        "en": "Data to interpolate",
+        "es": "Datos a interpolar",
         "pt": "Dados para interpolar"
     },
     "data_visualization": {
@@ -693,7 +838,7 @@
         "en": "Density",
         "es": "Densidad",
         "pt": "Densidade"
-        },
+    },
     "density_2d": {
         "en": "2D density",
         "es": "Densidad 2D",
@@ -703,32 +848,32 @@
         "en": "Density (seeds/ha)",
         "es": "Densidad (sem/ha)",
         "pt": "Densidade (sem/ha)"
-        },
+    },
     "description": {
         "en": "Description",
         "es": "Descripción",
         "pt": "Descrição"
     },
     "descriptive_statistics": {
-    "en": "Descriptive statistics",
-    "es": "Estadísticos descriptivos",
-    "pt": "Estatísticas descritivas"
+        "en": "Descriptive statistics",
+        "es": "Estadísticos descriptivos",
+        "pt": "Estatísticas descritivas"
     },
     "descriptive_statistics_by_class": {
         "en": "Descriptive statistics by class",
         "es": "Estadísticos descriptivos por clase",
         "pt": "Estatísticas descritivas por classe"
     },
+    "descriptive_statistics_not_available": {
+        "en": "No descriptive statistics are available.",
+        "es": "No hay estadísticos descriptivos disponibles.",
+        "pt": "Não há estatísticas descritivas disponíveis."
+    },
     "descriptive_stats_global": {
         "en": "Global descriptive statistics",
         "es": "Estadísticos descriptivos global",
         "pt": "Estatísticas descritivas globais"
     },
-    "descriptive_statistics_not_available": {
-        "en": "No descriptive statistics are available.",
-        "es": "No hay estadísticos descriptivos disponibles.",
-        "pt": "Não há estatísticas descritivas disponíveis."
-        },
     "desde": {
         "en": "From",
         "es": "Desde",
@@ -754,7 +899,17 @@
         "es": "Porcentaje de detecciones",
         "pt": "Percentual de detecções"
     },
+    "deviation": {
+        "en": "Deviation",
+        "es": "Desvío",
+        "pt": "Desvio"
+    },
     "diferencia": {
+        "en": "Difference",
+        "es": "Diferencia",
+        "pt": "Diferença"
+    },
+    "difference": {
         "en": "Difference",
         "es": "Diferencia",
         "pt": "Diferença"
@@ -763,6 +918,11 @@
         "en": "Allows comparison of the evolution of a satellite index between two dates and quantification of changes. It is especially useful for assessing the impact of specific events such as hail, frost, fires, or phytotoxic damage, among others.",
         "es": "Permite comparar la evolución de un índice satelital entre dos fechas y cuantificar cambios. Es especialmente útil para evaluar el impacto de eventos puntuales como granizos, heladas, incendios o daños por fitotoxicidad, entre otros.",
         "pt": "Permite comparar a evolução de um índice satelital entre duas datas e quantificar mudanças. É especialmente útil para avaliar o impacto de eventos pontuais como granizo, geadas, incêndios ou danos por fitotoxicidade, entre outros."
+    },
+    "distance_to_change": {
+        "en": "Distance to the dose change (m)",
+        "es": "Distancia al cambio de dosis (m)",
+        "pt": "Distância à mudança de dose (m)"
     },
     "distribution": {
         "en": "Distribution",
@@ -774,15 +934,10 @@
         "es": "Gráfico de distribución",
         "pt": "Gráfico de distribuição"
     },
-    "doa_hybrid_variety": {
-        "en": "DOA Hybrid/Variety",
-        "es": "Híbrido/Variedad DOA",
-        "pt": "Híbrido/Variedade DOA"
-    },
-    "doa_yield": {
-        "en": "DOA yield",
-        "es": "Rinde DOA",
-        "pt": "Rendimento DOA"
+    "dmi_seamless": {
+        "en": "Denmark",
+        "es": "Dinamarca",
+        "pt": "Dinamarca"
     },
     "doa_doe_analysis_and_recommendations": {
         "en": "DOA / DOE analysis and recommendations",
@@ -798,6 +953,16 @@
         "en": "DOA: hybrid with the highest average yield. DOE: hybrid with the highest economic margin, considering grain price and effective seed cost per hectare. The economic comparison uses the yield observed in the control area.",
         "es": "DOA: híbrido con mayor rendimiento medio. DOE: híbrido con mayor margen económico, considerando el precio del grano y el costo efectivo de semilla por hectárea. La comparación económica usa el rinde observado en el área testigo.",
         "pt": "DOA: híbrido com maior rendimento médio. DOE: híbrido com maior margem econômica, considerando o preço do grão e o custo efetivo da semente por hectare. A comparação econômica utiliza o rendimento observado na área testemunha."
+    },
+    "doa_hybrid_variety": {
+        "en": "DOA Hybrid/Variety",
+        "es": "Híbrido/Variedad DOA",
+        "pt": "Híbrido/Variedade DOA"
+    },
+    "doa_yield": {
+        "en": "DOA yield",
+        "es": "Rinde DOA",
+        "pt": "Rendimento DOA"
     },
     "doe_hybrid_variety": {
         "en": "DOE Hybrid/Variety",
@@ -844,6 +1009,11 @@
         "es": "Dosis",
         "pt": "Dose"
     },
+    "dose_transitions": {
+        "en": "Dose changes",
+        "es": "Cambios de dosis",
+        "pt": "Mudanças de dose"
+    },
     "double_cropped_fields": {
         "en": "Double-cropped fields",
         "es": "Lotes con doble cultivo",
@@ -870,8 +1040,8 @@
         "pt": "Baixar Arquivos GeoJSON"
     },
     "download_interpolated_maps": {
-        "en": "Download interpolated maps", 
-        "es": "Descargar mapas interpolados", 
+        "en": "Download interpolated maps",
+        "es": "Descargar mapas interpolados",
         "pt": "Baixar mapas interpolados"
     },
     "download_surface_water_map": {
@@ -894,6 +1064,11 @@
         "es": "Duración del período crítico (°C/día)",
         "pt": "Duração do período crítico (°C/dia)"
     },
+    "ecmwf_ifs025": {
+        "en": "ECMWF Union - European Union",
+        "es": "ECMWF Union - Unión Europea",
+        "pt": "ECMWF Union - União Europeia"
+    },
     "elevation_m": {
         "en": "Elevation (m)",
         "es": "Elevación (m)",
@@ -910,8 +1085,8 @@
         "pt": "Data de término"
     },
     "end_of_harvest_period": {
-        "en": "End of the harvest period", 
-        "es": "Fin del período de cosecha", 
+        "en": "End of the harvest period",
+        "es": "Fin del período de cosecha",
         "pt": "Fim do período de colheita"
     },
     "end_pc": {
@@ -943,7 +1118,7 @@
         "en": "Enter a quantity greater than zero to calculate the unit cost.",
         "es": "Ingrese una cantidad mayor que cero para calcular el costo unitario.",
         "pt": "Insira uma quantidade maior que zero para calcular o custo unitário."
-        },
+    },
     "enviromental_demand": {
         "en": "Environmental demand",
         "es": "Demanda ambiental",
@@ -953,10 +1128,10 @@
         "en": "No results by zone are available.",
         "es": "No hay resultados por ambiente disponibles.",
         "pt": "Não há resultados por ambiente disponíveis."
-        },
+    },
     "equal_intervals": {
-        "en": "Equal intervals", 
-        "es": "Intervalos iguales", 
+        "en": "Equal intervals",
+        "es": "Intervalos iguales",
         "pt": "Intervalos iguais"
     },
     "error_checking_status": {
@@ -985,8 +1160,8 @@
         "pt": "Erro ao ler o ZIP geoespacial:"
     },
     "error_reading_2": {
-        "en": "Error reading the lab file", 
-        "es": "Error al leer el archivo de laboratorio", 
+        "en": "Error reading the lab file",
+        "es": "Error al leer el archivo de laboratorio",
         "pt": "Erro ao ler o arquivo do laboratório"
     },
     "error_starting_lambda": {
@@ -1015,8 +1190,8 @@
         "pt": "Data do evento"
     },
     "exact_classes_between": {
-        "en": "exact classes between", 
-        "es": "clases exactas entre", 
+        "en": "exact classes between",
+        "es": "clases exactas entre",
         "pt": "classes exatas entre"
     },
     "exclude": {
@@ -1064,6 +1239,11 @@
         "es": "Temperaturas extremas",
         "pt": "Temperaturas extremas"
     },
+    "f_statistic": {
+        "en": "F (df)",
+        "es": "F (gl)",
+        "pt": "F (gl)"
+    },
     "false_color": {
         "en": "False Color",
         "es": "Falso color",
@@ -1088,12 +1268,12 @@
         "en": "Fertilization",
         "es": "Fertilización",
         "pt": "Fertilização"
-        },
+    },
     "fertilizer": {
         "en": "Fertilizer",
         "es": "Fertilizante",
         "pt": "Fertilizante"
-        },
+    },
     "field": {
         "en": "Field",
         "es": "Lote",
@@ -1115,19 +1295,24 @@
         "pt": "Não foi possível gerar a geometria do talhão selecionado."
     },
     "field_history": {
-        "en": "Field history", 
-        "es": "Historial de lote", 
+        "en": "Field history",
+        "es": "Historial de lote",
         "pt": "Histórico do lote"
     },
     "field_history_description": {
-        "en": "Allows knowing the productive history of a field through the analysis of its historical NDVI time series, the crop history recorded in GeoAgro 360, and a pretrained machine learning model for crop classification.", 
-        "es": "Permite conocer el historial productivo de un lote mediante el análisis de su serie temporal histórica de NDVI, el historial de cultivos registrados en GeoAgro 360 y un modelo de machine learning preentrenado para la clasificación de cultivos.", 
+        "en": "Allows knowing the productive history of a field through the analysis of its historical NDVI time series, the crop history recorded in GeoAgro 360, and a pretrained machine learning model for crop classification.",
+        "es": "Permite conocer el historial productivo de un lote mediante el análisis de su serie temporal histórica de NDVI, el historial de cultivos registrados en GeoAgro 360 y un modelo de machine learning preentrenado para la clasificación de cultivos.",
         "pt": "Permite conhecer o histórico produtivo de um lote por meio da análise de sua série temporal histórica de NDVI, o histórico de cultivos registrado no GeoAgro 360 e um modelo de machine learning pré-treinado para a classificação de cultivos."
     },
     "field_images_not_generated": {
         "en": "It was not possible to generate images for the selected field.",
         "es": "No fue posible generar imágenes del lote seleccionado.",
         "pt": "Não foi possível gerar imagens do talhão selecionado."
+    },
+    "field_mean": {
+        "en": "Field mean",
+        "es": "Media lote",
+        "pt": "Média talhão"
     },
     "field_name_gdf": {
         "en": "Field",
@@ -1278,7 +1463,72 @@
         "en": "Foliar",
         "es": "Foliar",
         "pt": "Foliar"
-        },
+    },
+    "forecast_chart_calor": {
+        "en": "{u}° heat stress",
+        "es": "{u}° golpe de calor",
+        "pt": "{u}° golpe de calor"
+    },
+    "forecast_chart_hoy": {
+        "en": "Today",
+        "es": "Hoy",
+        "pt": "Hoje"
+    },
+    "forecast_chart_hr": {
+        "en": "RH {v} %",
+        "es": "HR {v} %",
+        "pt": "UR {v} %"
+    },
+    "forecast_chart_max": {
+        "en": "Max",
+        "es": "Máxima",
+        "pt": "Máxima"
+    },
+    "forecast_chart_min": {
+        "en": "Min",
+        "es": "Mínima",
+        "pt": "Mínima"
+    },
+    "forecast_chart_mm_dia": {
+        "en": "mm/day",
+        "es": "mm/día",
+        "pt": "mm/dia"
+    },
+    "forecast_chart_mm_h": {
+        "en": "mm/h",
+        "es": "mm/h",
+        "pt": "mm/h"
+    },
+    "forecast_chart_presion": {
+        "en": "{v} hPa",
+        "es": "{v} hPa",
+        "pt": "{v} hPa"
+    },
+    "forecast_chart_prob": {
+        "en": "Chance of rain",
+        "es": "Probabilidad de lluvia",
+        "pt": "Probabilidade de chuva"
+    },
+    "forecast_chart_prob_corta": {
+        "en": "{p} % chance",
+        "es": "{p} % prob.",
+        "pt": "{p} % prob."
+    },
+    "forecast_chart_sin_lluvia": {
+        "en": "No rain",
+        "es": "Sin lluvia",
+        "pt": "Sem chuva"
+    },
+    "forecast_chart_suelo": {
+        "en": "Soil moisture",
+        "es": "Humedad de suelo",
+        "pt": "Umidade do solo"
+    },
+    "forecast_chart_vpd_alto": {
+        "en": "High demand (> {u} kPa)",
+        "es": "Demanda alta (> {u} kPa)",
+        "pt": "Demanda alta (> {u} kPa)"
+    },
     "format_warning": {
         "en": "Unsupported format",
         "es": "Formato no soportado",
@@ -1318,7 +1568,12 @@
         "en": "Fungicide",
         "es": "Fungicida",
         "pt": "Fungicida"
-        },
+    },
+    "gem_seamless": {
+        "en": "Canadian Weather Service - Canada",
+        "es": "Canadian Weather Service - Canadá",
+        "pt": "Canadian Weather Service - Canadá"
+    },
     "general_information": {
         "en": "General information",
         "es": "Información general",
@@ -1329,15 +1584,15 @@
         "es": "Generar mapas de altimetría",
         "pt": "Gerar Mapas de Altimetria"
     },
-    "generate_difference_map": {
-        "en": "Generate Difference Map",
-        "es": "Generar Mapa de Diferencia",
-        "pt": "Gerar Mapa de Diferença"
-    },
     "generate_average_index_map": {
         "en": "Generate Average Index Map",
         "es": "Generar Mapa de Índice Promedio",
         "pt": "Gerar Mapa de Índice Médio"
+    },
+    "generate_difference_map": {
+        "en": "Generate Difference Map",
+        "es": "Generar Mapa de Diferencia",
+        "pt": "Gerar Mapa de Diferença"
     },
     "generating_maps": {
         "en": "Generating the maps...",
@@ -1365,9 +1620,14 @@
         "pt": "Geometria"
     },
     "georeferenced_sampling_points": {
-        "en": "Georeferenced sampling points", 
-        "es": "Puntos de muestreo georeferenciados", 
+        "en": "Georeferenced sampling points",
+        "es": "Puntos de muestreo georeferenciados",
         "pt": "Pontos de amostragem georreferenciados"
+    },
+    "gfs_seamless": {
+        "en": "NOAA GFS - United States",
+        "es": "NOAA GFS - Estados Unidos",
+        "pt": "NOAA GFS - Estados Unidos"
     },
     "global_analysis": {
         "en": "Global analysis",
@@ -1404,20 +1664,30 @@
         "es": "Floración a Llenado de grano",
         "pt": "Florescimento até Enchimento de grãos"
     },
-    "grain_value_usd_per_ton": {
-        "en": "Grain value (USD/t)",
-        "es": "Valor del grano (USD/t)",
-        "pt": "Valor do grão (USD/t)"
-    },
     "grain_value_required": {
         "en": "a grain value greater than zero is required to calculate the combined economic recommendation.",
         "es": "es necesario un valor de grano mayor que cero para calcular la recomendación económica combinada.",
         "pt": "é necessário um valor de grão maior que zero para calcular a recomendação econômica combinada."
     },
+    "grain_value_usd_per_ton": {
+        "en": "Grain value (USD/t)",
+        "es": "Valor del grano (USD/t)",
+        "pt": "Valor do grão (USD/t)"
+    },
     "grid_boxplot_statistics": {
         "en": "Grid boxplot statistics",
         "es": "Estadísticas del boxplot de grilla",
         "pt": "Estatísticas do boxplot da grade"
+    },
+    "gridded_values": {
+        "en": "Gridded values",
+        "es": "Valores grillados",
+        "pt": "Valores em grade"
+    },
+    "gridded_values_note": {
+        "en": "ANOVA, the Tukey test and the boxplot run on gridded values: the field is split into {grid:.0f} m cells and each replicate is the mean yield of a class's points inside a cell.",
+        "es": "El ANOVA, el test de Tukey y el boxplot se calculan sobre valores grillados: el lote se divide en celdas de {grid:.0f} m y cada réplica es el rinde medio de los puntos de una clase dentro de una celda.",
+        "pt": "A ANOVA, o teste de Tukey e o boxplot são calculados sobre valores em grade: o talhão é dividido em células de {grid:.0f} m e cada réplica é o rendimento médio dos pontos de uma classe dentro de uma célula."
     },
     "group": {
         "en": "Group",
@@ -1434,6 +1704,11 @@
         "es": "Selector de agrupamiento",
         "pt": "Seletor de agrupamento"
     },
+    "harvest_coverage": {
+        "en": "Harvest coverage by class",
+        "es": "Cobertura de cosecha por clase",
+        "pt": "Cobertura de colheita por classe"
+    },
     "harvest_date": {
         "en": "Harvest date",
         "es": "Fecha de cosecha",
@@ -1449,6 +1724,26 @@
         "es": "Avance de cosecha",
         "pt": "Progresso da colheita"
     },
+    "harvested": {
+        "en": "Harvested",
+        "es": "Cosechada",
+        "pt": "Colhida"
+    },
+    "harvested_area": {
+        "en": "Harvested area",
+        "es": "Sup. cosechada",
+        "pt": "Área colhida"
+    },
+    "harvested_area_by_class": {
+        "en": "Harvested area by class",
+        "es": "Superficie cosechada por clase",
+        "pt": "Área colhida por classe"
+    },
+    "harvested_vs_not": {
+        "en": "Harvested / not harvested",
+        "es": "Cosechada / no cosechada",
+        "pt": "Colhida / não colhida"
+    },
     "has_trials": {
         "en": "Has trial plots",
         "es": "Presenta ensayos",
@@ -1458,6 +1753,11 @@
         "en": "Until",
         "es": "Hasta",
         "pt": "Até"
+    },
+    "header_width": {
+        "en": "Header width",
+        "es": "Ancho de plataforma",
+        "pt": "Largura da plataforma"
     },
     "heading_wheat": {
         "en": "Flag Leaf to Heading (Z39–Z59)",
@@ -1513,7 +1813,7 @@
         "en": "Herbicide",
         "es": "Herbicida",
         "pt": "Herbicida"
-        },
+    },
     "hidric_risk_description": {
         "en": "Detection of surface water presence using satellite imagery.",
         "es": "Detección de presencia de agua en superficie mediante el uso de imágenes satelitales.",
@@ -1530,8 +1830,8 @@
         "pt": "maior"
     },
     "histogram": {
-        "en": "Histogram", 
-        "es": "Histograma", 
+        "en": "Histogram",
+        "es": "Histograma",
         "pt": "Histograma"
     },
     "histogram_comparison": {
@@ -1554,10 +1854,20 @@
         "es": "Análisis histórico del clima",
         "pt": "Análise histórica do clima"
     },
+    "home": {
+        "en": "Home",
+        "es": "Inicio",
+        "pt": "Início"
+    },
     "hour": {
         "en": "Hour",
         "es": "Hora",
         "pt": "Hora"
+    },
+    "hourly_values": {
+        "en": "Hourly values",
+        "es": "Valores horarios",
+        "pt": "Valores horários"
     },
     "humidity": {
         "en": "Humidity",
@@ -1568,11 +1878,6 @@
         "en": "No hybrid classes were found in the analysis results.",
         "es": "No se encontraron clases de híbridos en los resultados del análisis.",
         "pt": "Não foram encontradas classes de híbridos nos resultados da análise."
-    },
-    "hybrids_excluded_from_doe_due_to_incomplete_data": {
-        "en": "Hybrids with incomplete seeds per bag, density, and price data were not included in the DOE:",
-        "es": "No se incluyeron en la DOE los híbridos sin datos completos de semillas por bolsa, densidad y precio:",
-        "pt": "Os híbridos sem dados completos de sementes por saco, densidade e preço não foram incluídos no DOE:"
     },
     "hybrid_varieties": {
         "en": "Hybrids / Varieties",
@@ -1588,37 +1893,51 @@
         "en": "Hybrid/Variety type",
         "es": "Tipo de híbrido/Variedad",
         "pt": "Tipo de híbrido/Variedade"
-        },
+    },
+    "hybrids_excluded_from_doe_due_to_incomplete_data": {
+        "en": "Hybrids with incomplete seeds per bag, density, and price data were not included in the DOE:",
+        "es": "No se incluyeron en la DOE los híbridos sin datos completos de semillas por bolsa, densidad y precio:",
+        "pt": "Os híbridos sem dados completos de sementes por saco, densidade e preço não foram incluídos no DOE:"
+    },
     "hydric_risk": {
         "en": "Hydric risk",
         "es": "Riesgo hídrico",
         "pt": "Risco hídrico"
     },
-    "independent_analysis_by_variable_no_interaction": {
-        "en": "Independent analysis by variable (without interaction)",
-        "es": "Analisis independiente por variable (sin interaccion)",
-        "pt": "Análise independente por variável (sem interação)"
+    "icon_load_error": {
+        "en": "The icon could not be loaded",
+        "es": "No se pudo cargar el ícono",
+        "pt": "Não foi possível carregar o ícone"
     },
-    "identifier_column_sampling_layer": {
-        "en": "Identifier column in the sampling points layer:", 
-        "es": "Columna identificadora en la capa de puntos:", 
-        "pt": "Coluna identificadora na camada de pontos de amostragem:"
+    "icon_seamless": {
+        "en": "Deutscher Wetterdienst (DWD) - Germany",
+        "es": "Deutscher Wetterdienst (DWD) - Alemania",
+        "pt": "Deutscher Wetterdienst (DWD) - Alemanha"
     },
     "identifier_column_auto_suggested": {
-        "en": "The most likely sample identifier column is automatically suggested.", 
-        "es": "Se sugiere automáticamente la columna más probable de identificador de muestra.", 
+        "en": "The most likely sample identifier column is automatically suggested.",
+        "es": "Se sugiere automáticamente la columna más probable de identificador de muestra.",
         "pt": "A coluna mais provável de identificador da amostra é sugerida automaticamente."
     },
     "identifier_column_lab_table_label": {
-        "en": "Identifier column in the laboratory results table:", 
-        "es": "Columna identificadora en la tabla de resultados de laboratorio:", 
+        "en": "Identifier column in the laboratory results table:",
+        "es": "Columna identificadora en la tabla de resultados de laboratorio:",
         "pt": "Coluna identificadora na tabela de resultados de laboratório:"
     },
-    
+    "identifier_column_sampling_layer": {
+        "en": "Identifier column in the sampling points layer:",
+        "es": "Columna identificadora en la capa de puntos:",
+        "pt": "Coluna identificadora na camada de pontos de amostragem:"
+    },
     "include": {
         "en": "Include",
         "es": "Incluir",
         "pt": "Incluir"
+    },
+    "independent_analysis_by_variable_no_interaction": {
+        "en": "Independent analysis by variable (without interaction)",
+        "es": "Analisis independiente por variable (sin interaccion)",
+        "pt": "Análise independente por variável (sem interação)"
     },
     "index": {
         "en": "Index",
@@ -1666,13 +1985,13 @@
         "pt": "Interpolações"
     },
     "interpolaciones_descripcion_apps": {
-        "en": "Allows the generation of interpolated maps from georeferenced data.", 
-        "es": "Permite la generación de mapas interpolados a partir de datos georreferenciados.", 
+        "en": "Allows the generation of interpolated maps from georeferenced data.",
+        "es": "Permite la generación de mapas interpolados a partir de datos georreferenciados.",
         "pt": "Permite a geração de mapas interpolados a partir de dados georreferenciados."
     },
     "interpolated_and_reclassified_maps": {
-        "en": "Interpolated and reclassified maps", 
-        "es": "Mapas interpolados y reclasificados", 
+        "en": "Interpolated and reclassified maps",
+        "es": "Mapas interpolados y reclasificados",
         "pt": "Mapas interpolados e reclassificados"
     },
     "interpolated_areas": {
@@ -1681,19 +2000,24 @@
         "pt": "Áreas Interpoladas"
     },
     "interpolation_parameters": {
-        "en": "Interpolation parameters", 
-        "es": "Parámetros de interpolación", 
+        "en": "Interpolation parameters",
+        "es": "Parámetros de interpolación",
         "pt": "Parâmetros de interpolação"
     },
     "interval_must_be_positive": {
-        "en": "The interval must be greater than 0.", 
-        "es": "El intervalo debe ser mayor a 0.", 
+        "en": "The interval must be greater than 0.",
+        "es": "El intervalo debe ser mayor a 0.",
         "pt": "O intervalo deve ser maior que 0."
     },
     "interval_size": {
-        "en": "Interval size", 
-        "es": "Tamaño del intervalo", 
+        "en": "Interval size",
+        "es": "Tamaño del intervalo",
         "pt": "Tamanho do intervalo"
+    },
+    "invalid_date_range": {
+        "en": "The end date cannot be earlier than the start date.",
+        "es": "La fecha de fin no puede ser anterior a la fecha de inicio.",
+        "pt": "A data final não pode ser anterior à data inicial."
     },
     "invert_selection_for": {
         "en": "Invert selection for",
@@ -1701,8 +2025,8 @@
         "pt": "Inverter seleção para"
     },
     "islands_will_be_absorbed": {
-        "en": "Islands smaller than this area will be absorbed by neighboring classes.", 
-        "es": "Islas menores a esta superficie serán absorvidas por clases vecinas.", 
+        "en": "Islands smaller than this area will be absorbed by neighboring classes.",
+        "es": "Islas menores a esta superficie serán absorvidas por clases vecinas.",
         "pt": "Ilhas menores que essa área serão absorvidas por classes vizinhas."
     },
     "jan_dec": {
@@ -1755,26 +2079,36 @@
         "es": "Ene-Dic 2026",
         "pt": "Jan-Dez 2026"
     },
+    "jma_seamless": {
+        "en": "JMA - Japan",
+        "es": "JMA - Japón",
+        "pt": "JMA - Japão"
+    },
+    "join_tables": {
+        "en": "Join tables",
+        "es": "Unir tablas",
+        "pt": "Unir tabelas"
+    },
     "jue": {
         "en": "Thu",
         "es": "Jue",
         "pt": "Qui"
     },
     "jul_jun": {
-        "en": "Jul-Jun", 
-        "es": "Jul-Jun", 
+        "en": "Jul-Jun",
+        "es": "Jul-Jun",
         "pt": "Jul-Jun"
-    },
-    "join_tables": {
-        "en": "Join tables", 
-        "es": "Unir tablas", 
-        "pt": "Unir tabelas"
     },
     "kilograms_in_priced_package": {
         "en": "Number of kilograms included in the package for which the price is provided.",
         "es": "Cantidad de kilogramos incluida en la presentación cuyo precio se informa.",
         "pt": "Quantidade de quilogramas incluída na embalagem cujo preço é informado."
-        },
+    },
+    "knmi_seamless": {
+        "en": "Netherlands",
+        "es": "Países Bajos",
+        "pt": "Países Baixos"
+    },
     "kriged_map": {
         "en": "Kriged map",
         "es": "Mapa krigeado",
@@ -1796,13 +2130,13 @@
         "pt": "Arquivo com resultados de laboratório (CSV / XLS / XLSX)"
     },
     "lab_file_empty": {
-        "en": "The lab file is empty", 
-        "es": "El archivo de laboratorio está vacío", 
+        "en": "The lab file is empty",
+        "es": "El archivo de laboratorio está vacío",
         "pt": "O arquivo do laboratório está vazio"
     },
     "lab_results": {
-        "en": "Laboratory results", 
-        "es": "Resultados de laboratorio", 
+        "en": "Laboratory results",
+        "es": "Resultados de laboratorio",
         "pt": "Resultados de laboratório"
     },
     "labels": {
@@ -1855,15 +2189,15 @@
         "es": "Último DEF (Dic-Feb)",
         "pt": "Último DEF (Dez-Fev)"
     },
+    "last_interval_may_be_shorter": {
+        "en": "The last interval may be shorter (remainder ≈",
+        "es": "El último intervalo puede ser más corto (resto ≈",
+        "pt": "O último intervalo pode ser mais curto (resto ≈"
+    },
     "last_jja": {
         "en": "Last JJA (Jun-Aug)",
         "es": "Último JJA (Jun-Ago)",
         "pt": "Último JJA (Jun-Ago)"
-    },
-    "last_interval_may_be_shorter": {
-        "en": "The last interval may be shorter (remainder ≈", 
-        "es": "El último intervalo puede ser más corto (resto ≈", 
-        "pt": "O último intervalo pode ser mais curto (resto ≈"
     },
     "last_mam": {
         "en": "Last MAM (Mar-May)",
@@ -1885,41 +2219,51 @@
         "es": "Superficie de la capa",
         "pt": "Área da camada"
     },
-    "layers_available_in_geoagro_360": {
-        "en": "Layers available in GeoAgro 360",
-        "es": "Capas disponibles en GeoAgro 360",
-        "pt": "Camadas disponíveis no GeoAgro 360"
-    },
-    "layer_to_compare": {
-    "en": "Layer to compare",
-    "es": "Capa a comparar",
-    "pt": "Camada a comparar"
-    },
-    "layer_type": {
-        "en": "Layer type",
-        "es": "Tipo de capa",
-        "pt": "Tipo de camada"
+    "layer_mean_yield": {
+        "en": "Mean yield (layer)",
+        "es": "Rinde medio (capa)",
+        "pt": "Rendimento médio (camada)"
     },
     "layer_selection_title": {
         "en": "Layer Selection",
         "es": "Selección de Capa",
         "pt": "Seleção de Camada"
     },
+    "layer_to_compare": {
+        "en": "Layer to compare",
+        "es": "Capa a comparar",
+        "pt": "Camada a comparar"
+    },
+    "layer_type": {
+        "en": "Layer type",
+        "es": "Tipo de capa",
+        "pt": "Tipo de camada"
+    },
+    "layers_available_in_geoagro_360": {
+        "en": "Layers available in GeoAgro 360",
+        "es": "Capas disponibles en GeoAgro 360",
+        "pt": "Camadas disponíveis no GeoAgro 360"
+    },
     "leaf_sorghum": {
         "en": "Emergence to 5 leaves",
         "es": "Emergencia a 5 hojas",
         "pt": "Emergência até 5 folhas"
     },
+    "letters_caption": {
+        "en": "Letters: Tukey HSD (α = {alpha})",
+        "es": "Letras: Tukey HSD (α = {alpha})",
+        "pt": "Letras: Tukey HSD (α = {alpha})"
+    },
     "link_sampling_points_with_lab_results": {
-        "en": "Link sampling points with laboratory results", 
-        "es": "Vincular puntos de muestreo con resultados de laboratorio", 
+        "en": "Link sampling points with laboratory results",
+        "es": "Vincular puntos de muestreo con resultados de laboratorio",
         "pt": "Vincular pontos de amostragem com resultados de laboratório"
     },
     "liters_in_priced_package": {
         "en": "Number of liters included in the package for which the price is provided.",
         "es": "Cantidad de litros incluida en la presentación cuyo precio se informa.",
         "pt": "Quantidade de litros incluída na embalagem cujo preço é informado."
-        },    
+    },
     "load_data": {
         "en": "Upload the file that contains the data to interpolate",
         "es": "Subí el archivo que contiene los datos a interpolar",
@@ -1956,8 +2300,8 @@
         "pt": "Maquinário"
     },
     "manual_breaks": {
-        "en": "Manual breaks", 
-        "es": "Cortes manuales", 
+        "en": "Manual breaks",
+        "es": "Cortes manuales",
         "pt": "Divisões manuais"
     },
     "manual_breaks_at_least_one_required": {
@@ -1965,15 +2309,15 @@
         "es": "Debe ingresar al menos 1 corte manual.",
         "pt": "Você deve inserir pelo menos 1 divisão manual."
     },
-    "manual_values_indices": {
-        "en": "Manual values (index)",
-        "es": "Valores manuales (índices)",
-        "pt": "Valores manuais (índices)"
-    },
     "manual_values_at_least_one_required": {
         "en": "You must enter at least one value in Manual values.",
         "es": "Debe ingresar al menos un valor en Valores manuales.",
         "pt": "Você deve inserir pelo menos um valor em Valores manuais."
+    },
+    "manual_values_indices": {
+        "en": "Manual values (index)",
+        "es": "Valores manuales (índices)",
+        "pt": "Valores manuais (índices)"
     },
     "manual_values_must_be_in_ascending_order": {
         "en": "Manual values must be in ascending order.",
@@ -2065,6 +2409,16 @@
         "es": "Llenado de grano a madurez (Z65–Z89)",
         "pt": "Enchimento de grãos até a maturação (Z65–Z89)"
     },
+    "max_area_to_clean": {
+        "en": "Maximum area to clean (ha)",
+        "es": "Superficie máxima a limpiar (ha)",
+        "pt": "Área máxima a limpar (ha)"
+    },
+    "max_value_must_be_greater": {
+        "en": "The maximum value must be greater than the minimum. Adjust it before continuing.",
+        "es": "El valor máximo debe ser mayor que el mínimo. Ajustalo antes de continuar.",
+        "pt": "O valor máximo deve ser maior que o mínimo. Ajuste-o antes de continuar."
+    },
     "maximo": {
         "en": "Maximum",
         "es": "Máximo",
@@ -2080,25 +2434,30 @@
         "es": "Máximo 7 cortes permitidos",
         "pt": "Máximo de 7 divisões permitidas"
     },
-    "max_area_to_clean": {
-        "en": "Maximum area to clean (ha)", 
-        "es": "Superficie máxima a limpiar (ha)", 
-        "pt": "Área máxima a limpar (ha)"
-    },
-    "max_value_must_be_greater": {
-        "en": "The maximum value must be greater than the minimum. Adjust it before continuing.", 
-        "es": "El valor máximo debe ser mayor que el mínimo. Ajustalo antes de continuar.", 
-        "pt": "O valor máximo deve ser maior que o mínimo. Ajuste-o antes de continuar."
-    },
     "mean": {
         "en": "Mean",
         "es": "Media",
         "pt": "Média"
     },
+    "mean_applied_dose": {
+        "en": "Mean applied dose",
+        "es": "Dosis media aplicada",
+        "pt": "Dose média aplicada"
+    },
+    "mean_deviation": {
+        "en": "Mean deviation",
+        "es": "Desvío medio",
+        "pt": "Desvio médio"
+    },
     "mean_masculine": {
         "en": "Mean",
         "es": "Medio",
         "pt": "Média"
+    },
+    "mean_yield_by_class": {
+        "en": "Mean yield by class",
+        "es": "Rinde medio por clase",
+        "pt": "Rendimento médio por classe"
     },
     "median": {
         "en": "Median",
@@ -2110,10 +2469,20 @@
         "es": "Mediana",
         "pt": "Mediana"
     },
-    "method":{
+    "meteofrance_seamless": {
+        "en": "MeteoFrance - France",
+        "es": "MeteoFrance - Francia",
+        "pt": "MeteoFrance - França"
+    },
+    "method": {
         "en": "Method",
         "es": "Método",
         "pt": "Método"
+    },
+    "metno_seamless": {
+        "en": "Norway",
+        "es": "Noruega",
+        "pt": "Noruega"
     },
     "metrics": {
         "en": "Metrics",
@@ -2165,6 +2534,126 @@
         "es": "Mes",
         "pt": "Mês"
     },
+    "month_april": {
+        "en": "April",
+        "es": "Abril",
+        "pt": "Abril"
+    },
+    "month_august": {
+        "en": "August",
+        "es": "Agosto",
+        "pt": "Agosto"
+    },
+    "month_december": {
+        "en": "December",
+        "es": "Diciembre",
+        "pt": "Dezembro"
+    },
+    "month_february": {
+        "en": "February",
+        "es": "Febrero",
+        "pt": "Fevereiro"
+    },
+    "month_january": {
+        "en": "January",
+        "es": "Enero",
+        "pt": "Janeiro"
+    },
+    "month_july": {
+        "en": "July",
+        "es": "Julio",
+        "pt": "Julho"
+    },
+    "month_june": {
+        "en": "June",
+        "es": "Junio",
+        "pt": "Junho"
+    },
+    "month_march": {
+        "en": "March",
+        "es": "Marzo",
+        "pt": "Março"
+    },
+    "month_may": {
+        "en": "May",
+        "es": "Mayo",
+        "pt": "Maio"
+    },
+    "month_november": {
+        "en": "November",
+        "es": "Noviembre",
+        "pt": "Novembro"
+    },
+    "month_october": {
+        "en": "October",
+        "es": "Octubre",
+        "pt": "Outubro"
+    },
+    "month_september": {
+        "en": "September",
+        "es": "Septiembre",
+        "pt": "Setembro"
+    },
+    "month_short_apr": {
+        "en": "Apr",
+        "es": "Abr",
+        "pt": "Abr"
+    },
+    "month_short_aug": {
+        "en": "Aug",
+        "es": "Ago",
+        "pt": "Ago"
+    },
+    "month_short_dec": {
+        "en": "Dec",
+        "es": "Dic",
+        "pt": "Dez"
+    },
+    "month_short_feb": {
+        "en": "Feb",
+        "es": "Feb",
+        "pt": "Fev"
+    },
+    "month_short_jan": {
+        "en": "Jan",
+        "es": "Ene",
+        "pt": "Jan"
+    },
+    "month_short_jul": {
+        "en": "Jul",
+        "es": "Jul",
+        "pt": "Jul"
+    },
+    "month_short_jun": {
+        "en": "Jun",
+        "es": "Jun",
+        "pt": "Jun"
+    },
+    "month_short_mar": {
+        "en": "Mar",
+        "es": "Mar",
+        "pt": "Mar"
+    },
+    "month_short_may": {
+        "en": "May",
+        "es": "May",
+        "pt": "Mai"
+    },
+    "month_short_nov": {
+        "en": "Nov",
+        "es": "Nov",
+        "pt": "Nov"
+    },
+    "month_short_oct": {
+        "en": "Oct",
+        "es": "Oct",
+        "pt": "Out"
+    },
+    "month_short_sep": {
+        "en": "Sep",
+        "es": "Sep",
+        "pt": "Set"
+    },
     "monthly_acumulated": {
         "en": "Monthly accumulated precipitation:",
         "es": "Precipitaciones acumuladas mensualmente:",
@@ -2176,8 +2665,8 @@
         "pt": "Recorrência"
     },
     "morphological_cleaning": {
-        "en": "Morphological cleaning", 
-        "es": "Limpieza morfológica", 
+        "en": "Morphological cleaning",
+        "es": "Limpieza morfológica",
         "pt": "Limpeza morfológica"
     },
     "multiseleccion_establecimieto": {
@@ -2246,9 +2735,9 @@
         "pt": "Não"
     },
     "no_associated_layers_found": {
-    "en": "No associated layers found for the selected field.",
-    "es": "No se encontraron capas asociadas para el lote seleccionado.",
-    "pt": "Nenhuma camada associada encontrada para o talhão selecionado."
+        "en": "No associated layers found for the selected field.",
+        "es": "No se encontraron capas asociadas para el lote seleccionado.",
+        "pt": "Nenhuma camada associada encontrada para o talhão selecionado."
     },
     "no_available_dates_between": {
         "en": "No dates available between",
@@ -2269,6 +2758,16 @@
         "en": "No chart was generated for the establishment.",
         "es": "No se generó un gráfico para el establecimiento.",
         "pt": "Nenhum gráfico foi gerado para o estabelecimento."
+    },
+    "no_class": {
+        "en": "No class",
+        "es": "Sin clase",
+        "pt": "Sem classe"
+    },
+    "no_crops_with_sowing_date": {
+        "en": "No crops with available sowing date",
+        "es": "No hay cultivos con fecha de siembra disponible",
+        "pt": "Não há cultivos com data de plantio disponível"
     },
     "no_data_distribution": {
         "en": "There is no data to calculate the distribution.",
@@ -2296,39 +2795,39 @@
         "pt": "Não foi possível calcular a distribuição:"
     },
     "no_existing_plots_with_enough_points": {
-        "en": "There are no existing plots with at least 3 points with data to interpolate.", 
-        "es": "No existen lotes con al menos 3 puntos con datos para interpolar.", 
+        "en": "There are no existing plots with at least 3 points with data to interpolate.",
+        "es": "No existen lotes con al menos 3 puntos con datos para interpolar.",
         "pt": "Não existem talhões com pelo menos 3 pontos com dados para interpolar."
     },
-    "no_fields_data_available": {
-    "en": "No fields data available for the selected domain.",
-    "es": "No hay datos de lotes disponibles para el dominio seleccionado.",
-    "pt": "Não há dados de lotes disponíveis para o domínio selecionado."
-    },
-    "no_fields_found_for_selected_farm": {
-    "en": "No fields found for the selected farm.",
-    "es": "No se encontraron lotes para la farm seleccionada.",
-    "pt": "Nenhum talhão foi encontrado para a fazenda selecionada."
-    },
-    "no_fields_available_for_filter": {
-    "en": "No fields available for the current filter.",
-    "es": "No hay lotes disponibles para el filtro actual.",
-    "pt": "Não há talhões disponíveis para o filtro atual."
-    },
-    "no_fields_available_to_analyze": {
-    "en": "No fields available to analyze.",
-    "es": "No hay lotes disponibles para analizar.",
-    "pt": "Não há talhões disponíveis para analisar."
-    },
     "no_field_found_to_continue": {
-    "en": "No field found to continue.",
-    "es": "No se encontró lote para continuar.",
-    "pt": "Nenhum talhão encontrado para continuar."
+        "en": "No field found to continue.",
+        "es": "No se encontró lote para continuar.",
+        "pt": "Nenhum talhão encontrado para continuar."
     },
     "no_field_id_column_found_available": {
-    "en": "Field id column was not found. Available: {columns}",
-    "es": "No se encontró la columna de field id. Disponibles: {columns}",
-    "pt": "A coluna de field id não foi encontrada. Disponíveis: {columns}"
+        "en": "Field id column was not found. Available: {columns}",
+        "es": "No se encontró la columna de field id. Disponibles: {columns}",
+        "pt": "A coluna de field id não foi encontrada. Disponíveis: {columns}"
+    },
+    "no_fields_available_for_filter": {
+        "en": "No fields available for the current filter.",
+        "es": "No hay lotes disponibles para el filtro actual.",
+        "pt": "Não há talhões disponíveis para o filtro atual."
+    },
+    "no_fields_available_to_analyze": {
+        "en": "No fields available to analyze.",
+        "es": "No hay lotes disponibles para analizar.",
+        "pt": "Não há talhões disponíveis para analisar."
+    },
+    "no_fields_data_available": {
+        "en": "No fields data available for the selected domain.",
+        "es": "No hay datos de lotes disponibles para el dominio seleccionado.",
+        "pt": "Não há dados de lotes disponíveis para o domínio selecionado."
+    },
+    "no_fields_found_for_selected_farm": {
+        "en": "No fields found for the selected farm.",
+        "es": "No se encontraron lotes para la farm seleccionada.",
+        "pt": "Nenhum talhão foi encontrado para a fazenda selecionada."
     },
     "no_grouping": {
         "en": "No group",
@@ -2340,6 +2839,11 @@
         "es": "No se encontraron días con temperaturas mayores a 35°C",
         "pt": "Não foram encontrados dias com temperaturas acima de 35°C"
     },
+    "no_images_around_event_date_45d": {
+        "en": "No images available on/after the event date within the ±45-day window.",
+        "es": "No hay imágenes en/tras la fecha del evento dentro de la ventana ±45 días.",
+        "pt": "Não há imagens na/após a data do evento dentro da janela de ±45 dias."
+    },
     "no_images_both_dates_widen_range": {
         "en": "No satellite images are available for either selected date. Please select a wider date range to find available imagery.",
         "es": "No hay imágenes satelitales disponibles para ninguna de las dos fechas seleccionadas. Se recomienda seleccionar un rango de fechas más amplio.",
@@ -2350,20 +2854,10 @@
         "es": "No se encontraron imágenes disponibles en los últimos 365 días.",
         "pt": "Não foram encontradas imagens disponíveis nos últimos 365 dias."
     },
-    "no_images_around_event_date_45d": {
-        "en": "No images available on/after the event date within the ±45-day window.",
-        "es": "No hay imágenes en/tras la fecha del evento dentro de la ventana ±45 días.",
-        "pt": "Não há imagens na/após a data do evento dentro da janela de ±45 dias."
-    },
     "no_low_temp": {
         "en": "No days with temperatures below 2°C were found",
         "es": "No se encontraron días con temperaturas menores a 2°C",
         "pt": "Não foram encontrados dias com temperaturas abaixo de 2°C"
-    },
-    "none_selected": {
-        "en": "— (not selected) —",
-        "es": "— (sin seleccionar) —",
-        "pt": "— (não selecionado) —"
     },
     "no_previous_dates_in_window_45d": {
         "en": "No previous dates available within the ±45-day window.",
@@ -2374,7 +2868,7 @@
         "en": "No results for environment",
         "es": "Sin resultados para ambiente",
         "pt": "Sem resultados para ambiente"
-        },
+    },
     "no_surface_water_lots": {
         "en": "No lots with surface water detected.",
         "es": "No se detectaron lotes con presencia de agua superficial.",
@@ -2384,6 +2878,11 @@
         "en": "There are no visits for the filters selected in the sidebar.",
         "es": "No hay recorridas para los filtros seleccionados en el sidebar.",
         "pt": "Não há vistorias para os filtros selecionados na barra lateral."
+    },
+    "none_selected": {
+        "en": "— (not selected) —",
+        "es": "— (sin seleccionar) —",
+        "pt": "— (não selecionado) —"
     },
     "not_asigned": {
         "en": "-Not assigned-",
@@ -2405,6 +2904,16 @@
         "es": "Sin detecciones",
         "pt": "Nenhuma detecção"
     },
+    "not_harvested": {
+        "en": "Not harvested",
+        "es": "No cosechada",
+        "pt": "Não colhida"
+    },
+    "not_significant_conclusion": {
+        "en": "No significant differences between classes (p ≥ {alpha})",
+        "es": "Sin diferencias significativas entre clases (p ≥ {alpha})",
+        "pt": "Sem diferenças significativas entre classes (p ≥ {alpha})"
+    },
     "number_of_quantiles": {
         "en": "Number of quantiles",
         "es": "Cantidad de cuantiles",
@@ -2419,12 +2928,12 @@
         "en": "Number of seeds contained in a bag.",
         "es": "Cantidad de semillas contenidas en una bolsa.",
         "pt": "Quantidade de sementes contidas em um saco."
-        },
+    },
     "number_of_variables": {
         "en": "Number of variables to analyze",
         "es": "Cantidad de variables a analizar",
         "pt": "Quantidade de variáveis a analisar"
-        },
+    },
     "number_of_visits": {
         "en": "Number of visits",
         "es": "Número de recorridas",
@@ -2460,15 +2969,55 @@
         "es": "Abrir mapas generados",
         "pt": "Abrir mapas gerados"
     },
+    "operation_date": {
+        "en": "Operation date",
+        "es": "Fecha de labor",
+        "pt": "Data da operação"
+    },
+    "operation_quality": {
+        "en": "Operation quality",
+        "es": "Calidad de labor",
+        "pt": "Qualidade da operação"
+    },
     "operator": {
         "en": "Operator",
         "es": "Operador",
         "pt": "Operador"
     },
+    "others": {
+        "en": "Others",
+        "es": "Otros",
+        "pt": "Outros"
+    },
     "out_range_seeding_date": {
         "en": "The planting date for the selected field is outside the analyzed time range",
         "es": "La fecha de siembra del lote seleccionado se encuentra fuera del intervalo temporal analizado",
         "pt": "A data de plantio do lote selecionado está fora do intervalo temporal analisado"
+    },
+    "outside_fields": {
+        "en": "Outside fields",
+        "es": "Fuera de lote",
+        "pt": "Fora dos talhões"
+    },
+    "over_applied_area": {
+        "en": "Over-applied",
+        "es": "Sobreaplicada",
+        "pt": "Sobreaplicada"
+    },
+    "over_mean_dose": {
+        "en": "Mean over-applied dose",
+        "es": "Dosis media sobreaplicada",
+        "pt": "Dose média sobreaplicada"
+    },
+    "p_adjusted": {
+        "en": "Adjusted p",
+        "es": "p ajustado",
+        "pt": "p ajustado"
+    },
+    "pairwise_comparisons": {
+        "en": "Tukey HSD",
+        "es": "Tukey HSD",
+        "pt": "Tukey HSD"
     },
     "partly_cloudy": {
         "en": "Partly cloudy",
@@ -2485,15 +3034,15 @@
         "es": "Porcentaje",
         "pt": "Porcentagem"
     },
-    "percentages_must_be_between_0_and_100": {
-        "en": "Percentages must be between 0 and 100.",
-        "es": "Los porcentajes deben estar entre 0 y 100.",
-        "pt": "As porcentagens devem estar entre 0 e 100."
-    },
     "percentage_must_be_between_0_and_100_excluded": {
         "en": "The percentage must be between 0 and 100 (excluded).",
         "es": "El porcentaje debe estar entre 0 y 100 (excluidos).",
         "pt": "A porcentagem deve estar entre 0 e 100 (excluídos)."
+    },
+    "percentages_must_be_between_0_and_100": {
+        "en": "Percentages must be between 0 and 100.",
+        "es": "Los porcentajes deben estar entre 0 y 100.",
+        "pt": "As porcentagens devem estar entre 0 e 100."
     },
     "permanent_water": {
         "en": "Permanent water",
@@ -2510,14 +3059,359 @@
         "es": "Evolución fenológica del cultivo",
         "pt": "Evolução fenológica da cultura"
     },
+    "phenology": {
+        "en": "Phenology",
+        "es": "Fenología",
+        "pt": "Fenologia"
+    },
+    "phenology_action": {
+        "en": "Recommended action",
+        "es": "Acción recomendada",
+        "pt": "Ação recomendada"
+    },
+    "phenology_alarm": {
+        "en": "Alert",
+        "es": "Alarma",
+        "pt": "Alerta"
+    },
+    "phenology_alarm_calor_acc": {
+        "en": "Assess fruit set and grain number; damage is worse if it coincided with water deficit.",
+        "es": "Evaluar cuaje y número de granos; el daño se agrava si coincidió con déficit hídrico.",
+        "pt": "Avaliar pegamento e número de grãos; o dano se agrava se coincidiu com déficit hídrico."
+    },
+    "phenology_alarm_calor_det": {
+        "en": "{n} day(s) with Tmax > {umbral:.0f} °C (highest {tmax:.1f} °C on {fecha}).",
+        "es": "{n} día(s) con Tmáx > {umbral:.0f} °C (máxima {tmax:.1f} °C el {fecha}).",
+        "pt": "{n} dia(s) com Tmáx > {umbral:.0f} °C (máxima {tmax:.1f} °C em {fecha})."
+    },
+    "phenology_alarm_calor_pc": {
+        "en": "Heat stress in critical period",
+        "es": "Golpe de calor en período crítico",
+        "pt": "Estresse térmico no período crítico"
+    },
+    "phenology_alarm_cosecha": {
+        "en": "Field ready for harvest",
+        "es": "Lote en condiciones de cosecha",
+        "pt": "Talhão em condições de colheita"
+    },
+    "phenology_alarm_cosecha_acc": {
+        "en": "Confirm whether the field was harvested; each day of delay increases shattering, lodging and quality losses.",
+        "es": "Confirmar si el lote fue cosechado; cada día de demora aumenta pérdidas por desgrane, vuelco y calidad.",
+        "pt": "Confirmar se o talhão foi colhido; cada dia de atraso aumenta perdas por debulha, acamamento e qualidade."
+    },
+    "phenology_alarm_cosecha_det": {
+        "en": "Thermal cycle completed on {desde} ({dias} days ago).",
+        "es": "Ciclo térmico cumplido el {desde} (hace {dias} días).",
+        "pt": "Ciclo térmico cumprido em {desde} (há {dias} dias)."
+    },
+    "phenology_alarm_cosecha_proxima": {
+        "en": "Harvest approaching",
+        "es": "Cosecha próxima",
+        "pt": "Colheita próxima"
+    },
+    "phenology_alarm_cosecha_proxima_acc": {
+        "en": "Check grain moisture in the field and coordinate harvest logistics.",
+        "es": "Verificar humedad de grano a campo y coordinar la logística de cosecha.",
+        "pt": "Verificar a umidade do grão a campo e coordenar a logística de colheita."
+    },
+    "phenology_alarm_cosecha_proxima_det": {
+        "en": "In maturity since {desde}; end of cycle expected in ~{dias} days.",
+        "es": "En madurez desde el {desde}; fin de ciclo estimado en ~{dias} días.",
+        "pt": "Em maturidade desde {desde}; fim de ciclo estimado em ~{dias} dias."
+    },
+    "phenology_alarm_deficit_acc": {
+        "en": "Check soil moisture in the field, adjust yield expectations and prioritize irrigation if available.",
+        "es": "Verificar humedad de suelo a campo, ajustar la expectativa de rendimiento y priorizar riego si está disponible.",
+        "pt": "Verificar a umidade do solo a campo, ajustar a expectativa de rendimento e priorizar irrigação se disponível."
+    },
+    "phenology_alarm_deficit_det": {
+        "en": "Rain {pp:.0f} mm vs. ET0 {et0:.0f} mm over {dias} days of critical period (balance {bal:+.0f} mm, {pct}% of demand).",
+        "es": "Lluvia {pp:.0f} mm vs. ET0 {et0:.0f} mm en {dias} días de período crítico (balance {bal:+.0f} mm, {pct}% de la demanda).",
+        "pt": "Chuva {pp:.0f} mm vs. ET0 {et0:.0f} mm em {dias} dias de período crítico (balanço {bal:+.0f} mm, {pct}% da demanda)."
+    },
+    "phenology_alarm_deficit_pc": {
+        "en": "Water deficit in critical period",
+        "es": "Déficit hídrico en período crítico",
+        "pt": "Déficit hídrico no período crítico"
+    },
+    "phenology_alarm_helada_det": {
+        "en": "{n} day(s) with Tmin < {umbral:g} °C (lowest {tmin:.1f} °C on {fecha}).",
+        "es": "{n} día(s) con Tmín < {umbral:g} °C (mínima {tmin:.1f} °C el {fecha}).",
+        "pt": "{n} dia(s) com Tmín < {umbral:g} °C (mínima {tmin:.1f} °C em {fecha})."
+    },
+    "phenology_alarm_helada_llenado": {
+        "en": "Frost before maturity",
+        "es": "Helada antes de madurez",
+        "pt": "Geada antes da maturidade"
+    },
+    "phenology_alarm_helada_llenado_acc": {
+        "en": "Assess grain filling status and quality; adjust the yield estimate.",
+        "es": "Evaluar el estado del llenado y la calidad del grano; ajustar la estimación de rendimiento.",
+        "pt": "Avaliar o enchimento e a qualidade do grão; ajustar a estimativa de rendimento."
+    },
+    "phenology_alarm_helada_pc": {
+        "en": "Frost in critical period",
+        "es": "Helada en período crítico",
+        "pt": "Geada no período crítico"
+    },
+    "phenology_alarm_helada_pc_acc": {
+        "en": "Scout the field 3-5 days after the event and assess damage to reproductive structures (flowers, spikes, pods).",
+        "es": "Recorrer el lote 3-5 días después del evento y evaluar daño en estructuras reproductivas (flores, espigas, vainas).",
+        "pt": "Percorrer o talhão 3-5 dias após o evento e avaliar dano nas estruturas reprodutivas (flores, espigas, vagens)."
+    },
+    "phenology_alarm_pc_en_curso": {
+        "en": "In critical period",
+        "es": "En período crítico",
+        "pt": "Em período crítico"
+    },
+    "phenology_alarm_pc_en_curso_acc": {
+        "en": "Prioritize this field in scouting: yield is defined in this window.",
+        "es": "Priorizar el lote en las recorridas: el rendimiento se define en esta ventana.",
+        "pt": "Priorizar o talhão no monitoramento: o rendimento se define nesta janela."
+    },
+    "phenology_alarm_pc_en_curso_det": {
+        "en": "In critical period since {desde} ({pct}% elapsed).",
+        "es": "En período crítico desde el {desde} ({pct}% transcurrido).",
+        "pt": "Em período crítico desde {desde} ({pct}% decorrido)."
+    },
+    "phenology_alarm_pc_proximo": {
+        "en": "Approaching critical period",
+        "es": "Próximo a período crítico",
+        "pt": "Próximo ao período crítico"
+    },
+    "phenology_alarm_pc_proximo_acc": {
+        "en": "Plan scouting and have applications defined before the critical period starts.",
+        "es": "Planificar el monitoreo y tener definidas las aplicaciones antes de la entrada al período crítico.",
+        "pt": "Planejar o monitoramento e definir as aplicações antes da entrada no período crítico."
+    },
+    "phenology_alarm_pc_proximo_det": {
+        "en": "Would enter the critical period in ~{dias} days ({tt} °C·day left at the pace of the last {n} days).",
+        "es": "Entraría al período crítico en ~{dias} días (faltan {tt} °C·día al ritmo de los últimos {n} días).",
+        "pt": "Entraria no período crítico em ~{dias} dias (faltam {tt} °C·dia no ritmo dos últimos {n} dias)."
+    },
+    "phenology_alarm_sev_advertencia": {
+        "en": "Warning",
+        "es": "Advertencia",
+        "pt": "Advertência"
+    },
+    "phenology_alarm_sev_critica": {
+        "en": "Critical",
+        "es": "Crítica",
+        "pt": "Crítica"
+    },
+    "phenology_alarm_sev_info": {
+        "en": "Info",
+        "es": "Informativa",
+        "pt": "Informativa"
+    },
+    "phenology_alarms_caption": {
+        "en": "Evaluated with historical weather up to the analysis end date. Temperatures are at 2 m: frost at crop level can be 2-3 °C stronger.",
+        "es": "Evaluadas con el clima histórico a la fecha de fin del análisis. Las temperaturas son a 2 m: en el cultivo una helada puede ser 2-3 °C más intensa.",
+        "pt": "Avaliados com o clima histórico até a data final da análise. As temperaturas são a 2 m: no cultivo uma geada pode ser 2-3 °C mais intensa."
+    },
+    "phenology_alarms_table": {
+        "en": "Alert details",
+        "es": "Detalle de alarmas",
+        "pt": "Detalhe dos alertas"
+    },
+    "phenology_alarms_title": {
+        "en": "Agronomic alerts",
+        "es": "Alarmas agronómicas",
+        "pt": "Alertas agronômicos"
+    },
+    "phenology_aviso_cosecha": {
+        "en": "Physiological maturity reached",
+        "es": "Madurez fisiológica alcanzada",
+        "pt": "Maturidade fisiológica atingida"
+    },
+    "phenology_aviso_cosecha_prox": {
+        "en": "Approaching physiological maturity",
+        "es": "Próximos a madurez fisiológica",
+        "pt": "Próximos à maturidade fisiológica"
+    },
+    "phenology_aviso_det_desde": {
+        "en": "since {f}",
+        "es": "desde el {f}",
+        "pt": "desde {f}"
+    },
+    "phenology_aviso_det_en": {
+        "en": "≈ {f} (in {d} days)",
+        "es": "≈ {f} (en {d} días)",
+        "pt": "≈ {f} (em {d} dias)"
+    },
+    "phenology_aviso_fuera_rango": {
+        "en": "Sowing date out of range",
+        "es": "Siembra fuera de rango",
+        "pt": "Plantio fora do intervalo"
+    },
+    "phenology_aviso_pc_curso": {
+        "en": "In critical period",
+        "es": "Transitando período crítico",
+        "pt": "Em período crítico"
+    },
+    "phenology_aviso_pc_prox": {
+        "en": "Approaching critical period",
+        "es": "Próximos a período crítico",
+        "pt": "Próximos ao período crítico"
+    },
+    "phenology_aviso_sin_fecha": {
+        "en": "No sowing date",
+        "es": "Sin fecha de siembra",
+        "pt": "Sem data de plantio"
+    },
+    "phenology_calendar_caption": {
+        "en": "Date each stage ends. Without «≈»: observed date. With «≈»: estimated probable date and, in brackets, the range it falls in 8 out of 10 years.",
+        "es": "Fecha en que termina cada etapa. Sin «≈»: fecha observada. Con «≈»: fecha probable estimada y, entre paréntesis, el rango en que cae en 8 de cada 10 años.",
+        "pt": "Data em que termina cada estágio. Sem «≈»: data observada. Com «≈»: data provável estimada e, entre parênteses, a faixa em que cai em 8 de cada 10 anos."
+    },
+    "phenology_calendar_help_label": {
+        "en": "How to read the table",
+        "es": "Cómo leer la tabla",
+        "pt": "Como ler a tabela"
+    },
+    "phenology_calendar_title": {
+        "en": "Phenological calendar and agronomic alerts by field",
+        "es": "Calendario fenológico y alarmas agronómicas por lote",
+        "pt": "Calendário fenológico e alertas agronômicos por talhão"
+    },
+    "phenology_current_stage": {
+        "en": "Current stage",
+        "es": "Etapa actual",
+        "pt": "Estágio atual"
+    },
+    "phenology_cycle_complete": {
+        "en": "Cycle complete",
+        "es": "Ciclo completo",
+        "pt": "Ciclo completo"
+    },
+    "phenology_dashboard_description": {
+        "en": "Crop phenological evolution by field based on accumulated thermal time.",
+        "es": "Evolución fenológica del cultivo por lote según tiempo térmico acumulado.",
+        "pt": "Evolução fenológica da cultura por talhão conforme o tempo térmico acumulado."
+    },
+    "phenology_detail": {
+        "en": "Detail",
+        "es": "Detalle",
+        "pt": "Detalhe"
+    },
+    "phenology_estimated": {
+        "en": "estimated",
+        "es": "estimado",
+        "pt": "estimado"
+    },
+    "phenology_last_data": {
+        "en": "Last data",
+        "es": "Último dato",
+        "pt": "Último dado"
+    },
+    "phenology_maturity_est": {
+        "en": "Estimated physiological maturity (P10–P90 range)",
+        "es": "Madurez fisiológica estimada (rango P10–P90)",
+        "pt": "Maturidade fisiológica estimada (faixa P10–P90)"
+    },
+    "phenology_no_alarms": {
+        "en": "No alerts for the selected fields.",
+        "es": "Sin alarmas para los lotes seleccionados.",
+        "pt": "Sem alertas para os talhões selecionados."
+    },
+    "phenology_no_fields": {
+        "en": "Select at least one field.",
+        "es": "Seleccioná al menos un lote.",
+        "pt": "Selecione pelo menos um talhão."
+    },
+    "phenology_no_model": {
+        "en": "Crops without phenological model",
+        "es": "Cultivos sin modelo fenológico",
+        "pt": "Cultivos sem modelo fenológico"
+    },
+    "phenology_no_seeding_gantt": {
+        "en": "⚠️ No sowing date",
+        "es": "⚠️ Sin fecha de siembra",
+        "pt": "⚠️ Sem data de plantio"
+    },
+    "phenology_probable_date": {
+        "en": "Probable date",
+        "es": "Fecha probable",
+        "pt": "Data provável"
+    },
+    "phenology_projection_na": {
+        "en": "Date estimates unavailable: the farm's historical series is not ready yet or has no temperature.",
+        "es": "Estimación de fechas no disponible: la serie histórica del establecimiento todavía no está lista o no trae temperatura.",
+        "pt": "Estimativa de datas indisponível: a série histórica do estabelecimento ainda não está pronta ou não tem temperatura."
+    },
+    "phenology_projection_note": {
+        "en": "Light bars are estimates. From the last data point, the temperatures of each year {ini}–{fin} (ERA5) are added until each stage's thermal time is reached: the bar ends at the probable date (median) and the black line shows the maturity range in 8 out of 10 years. Only temperature is considered, not photoperiod: for soybean and winter cereals it may deviate depending on sowing date and variety.",
+        "es": "Las barras claras son estimaciones. Desde el último dato se suman las temperaturas de cada año {ini}–{fin} (ERA5) hasta completar el tiempo térmico de cada etapa: la barra llega a la fecha probable (mediana) y la línea negra marca el rango de madurez en 8 de cada 10 años. Solo considera temperatura, no fotoperíodo: en soja y en cereales de invierno puede desviarse según la fecha de siembra y la variedad.",
+        "pt": "As barras claras são estimativas. A partir do último dado, somam-se as temperaturas de cada ano {ini}–{fin} (ERA5) até completar o tempo térmico de cada estágio: a barra chega à data provável (mediana) e a linha preta marca a faixa de maturidade em 8 de cada 10 anos. Considera apenas temperatura, não fotoperíodo: em soja e cereais de inverno pode desviar conforme a data de plantio e a variedade."
+    },
+    "phenology_rain_median": {
+        "en": "median",
+        "es": "mediana",
+        "pt": "mediana"
+    },
+    "phenology_rain_month_note": {
+        "en": "Above the estimated section: normal rain for each month ({ini}–{fin}, middle third). It is not a forecast.",
+        "es": "Arriba del tramo estimado: lluvia normal de cada mes ({ini}–{fin}, tercil central). No es un pronóstico.",
+        "pt": "Acima do trecho estimado: chuva normal de cada mês ({ini}–{fin}, tercil central). Não é uma previsão."
+    },
+    "phenology_rain_normal": {
+        "en": "normal",
+        "es": "normal",
+        "pt": "normal"
+    },
+    "phenology_rain_note": {
+        "en": "Rain in the critical period: without «≈», recorded rain; with «≈», normal rain for those dates (middle third of {ini}–{fin}, ERA5: 1 in 3 years falls below and 1 in 3 above). It is not a forecast.",
+        "es": "Lluvia en el período crítico: sin «≈», lluvia registrada; con «≈», lluvia normal para esas fechas (tercil central de {ini}–{fin}, ERA5: 1 de cada 3 años cae por debajo y 1 de cada 3 por encima). No es un pronóstico.",
+        "pt": "Chuva no período crítico: sem «≈», chuva registrada; com «≈», chuva normal para essas datas (tercil central de {ini}–{fin}, ERA5: 1 em cada 3 anos fica abaixo e 1 em cada 3 acima). Não é uma previsão."
+    },
+    "phenology_rain_pc": {
+        "en": "Rain in the critical period (mm)",
+        "es": "Lluvia en el período crítico (mm)",
+        "pt": "Chuva no período crítico (mm)"
+    },
+    "phenology_range_8_10": {
+        "en": "Range (8 out of 10 years)",
+        "es": "Rango (8 de cada 10 años)",
+        "pt": "Faixa (8 em cada 10 anos)"
+    },
+    "phenology_ref_temp": {
+        "en": "Historical mean temperature",
+        "es": "Temperatura media histórica",
+        "pt": "Temperatura média histórica"
+    },
+    "phenology_severity": {
+        "en": "Severity",
+        "es": "Severidad",
+        "pt": "Severidade"
+    },
+    "phenology_study_period": {
+        "en": "Analysis period",
+        "es": "Período de análisis",
+        "pt": "Período de análise"
+    },
+    "phenology_table_title": {
+        "en": "Data by field",
+        "es": "Datos por lote",
+        "pt": "Dados por talhão"
+    },
+    "phenology_tt_acum": {
+        "en": "Accumulated TT",
+        "es": "TT acumulado",
+        "pt": "TT acumulado"
+    },
+    "photo": {
+        "en": "Photo",
+        "es": "Foto",
+        "pt": "Foto"
+    },
     "pie_chart": {
         "en": "Pie chart",
         "es": "Torta",
         "pt": "Pizza"
     },
     "pixel_size_m": {
-        "en": "Pixel size (m)", 
-        "es": "Tamaño del pixel (m)", 
+        "en": "Pixel size (m)",
+        "es": "Tamaño del pixel (m)",
         "pt": "Tamanho do pixel (m)"
     },
     "planting_areas": {
@@ -2550,25 +3444,40 @@
         "es": "Puntos",
         "pt": "Pontos"
     },
-    "polygons": {
-        "en": "Polygons",
-        "es": "Polígonos",
-        "pt": "Polígonos"
+    "points_outside": {
+        "en": "outside the compared layer",
+        "es": "fuera de la capa comparada",
+        "pt": "fora da camada comparada"
+    },
+    "points_used": {
+        "en": "Yield points",
+        "es": "Puntos de rinde",
+        "pt": "Pontos de rendimento"
     },
     "polygon_layer": {
         "en": "Polygon layer",
         "es": "Capa de polígonos",
         "pt": "Camada de polígonos"
-        },
+    },
     "polygon_map": {
         "en": "Polygon map",
         "es": "Mapa de polígonos",
         "pt": "Mapa de polígonos"
     },
+    "polygons": {
+        "en": "Polygons",
+        "es": "Polígonos",
+        "pt": "Polígonos"
+    },
     "por_lote": {
         "en": "by field",
         "es": "por lote",
         "pt": "por lote"
+    },
+    "post_image_last_available_in_window": {
+        "en": "The latest available image within the window will be used as 'post':",
+        "es": "Se usará como 'posterior' la última imagen disponible en la ventana:",
+        "pt": "A última imagem disponível na janela será usada como 'posterior':"
     },
     "posterior": {
         "en": "Later",
@@ -2579,11 +3488,6 @@
         "en": "Later date",
         "es": "Fecha posterior",
         "pt": "Data posterior"
-    },
-    "post_image_last_available_in_window": {
-        "en": "The latest available image within the window will be used as 'post':",
-        "es": "Se usará como 'posterior' la última imagen disponible en la ventana:",
-        "pt": "A última imagem disponível na janela será usada como 'posterior':"
     },
     "pre_flower_sorghum": {
         "en": "5 leaves to pre-flowering",
@@ -2610,25 +3514,40 @@
         "es": "Registro de precipitaciones por periodos",
         "pt": "Registro de precipitações por períodos"
     },
+    "prescribed_area": {
+        "en": "Prescribed area",
+        "es": "Sup. prescrita",
+        "pt": "Área prescrita"
+    },
+    "prescribed_dose": {
+        "en": "Prescribed dose",
+        "es": "Dosis prescrita",
+        "pt": "Dose prescrita"
+    },
+    "prescription": {
+        "en": "Prescription",
+        "es": "Prescripción",
+        "pt": "Prescrição"
+    },
     "prescription_variable_information_incomplete": {
         "en": "The prescription does not specify the treatment and/or unit of a variable. Complete them before running the analysis.",
         "es": "La prescripción no informa el tratamiento y/o la unidad de una variable. Completalos antes de ejecutar el análisis.",
         "pt": "A prescrição não informa o tratamento e/ou a unidade de uma variável. Complete-os antes de executar a análise."
-        },
+    },
     "prescriptions": {
         "en": "Prescriptions",
         "es": "Prescripciones",
         "pt": "Prescrições"
     },
+    "press_join_tables_to_continue": {
+        "en": "Press Join tables to continue with the processing.",
+        "es": "Presioná Unir tablas para continuar con el procesamiento.",
+        "pt": "Pressione Unir tabelas para continuar com o processamento."
+    },
     "pressure": {
         "en": "Pressure",
         "es": "Presión",
         "pt": "Pressão"
-    },
-    "press_join_tables_to_continue": {
-        "en": "Press Join tables to continue with the processing.", 
-        "es": "Presioná Unir tablas para continuar con el procesamiento.", 
-        "pt": "Pressione Unir tabelas para continuar com o processamento."
     },
     "previous_date": {
         "en": "Previous date",
@@ -2644,7 +3563,7 @@
         "en": "Price (USD) per bag",
         "es": "Precio (USD) por bolsa",
         "pt": "Preço (USD) por saco"
-        },
+    },
     "probability": {
         "en": "Probability",
         "es": "Probabilidad",
@@ -2655,15 +3574,15 @@
         "es": "El valor indicado representa la probabilidad de detección de la presencia de agua en superficie, calculada en función de todas las observaciones analizadas.",
         "pt": "O valor indicado representa a probabilidade de detecção da presença de água na superfície, calculada com base em todas as observações analisadas."
     },
-        "processing_map": {
-        "en": "Processing map…",
-        "es": "Procesando mapa…",
-        "pt": "Processando mapa…"
-    },
     "processing_analysis": {
         "en": "Processing analysis...",
         "es": "Procesando análisis...",
         "pt": "Processando análise..."
+    },
+    "processing_map": {
+        "en": "Processing map…",
+        "es": "Procesando mapa…",
+        "pt": "Processando mapa…"
     },
     "production": {
         "en": "Production",
@@ -2690,15 +3609,15 @@
         "es": "Próximamente!",
         "pt": "Em Breve!"
     },
-    "quantiles": {
-        "en": "Quantiles", 
-        "es": "Cuantiles", 
-        "pt": "Quantis"
+    "quality_by_distance": {
+        "en": "Quality by distance to the dose change",
+        "es": "Calidad según distancia al cambio de dosis",
+        "pt": "Qualidade por distância à mudança de dose"
     },
-    "quantiles_description": {
-        "en": "Quantiles divide the data into equal parts according to the selected amount.", 
-        "es": "Los cuantiles dividen los datos en partes iguales según la cantidad seleccionada.", 
-        "pt": "Os quantis dividem os dados em partes iguais de acordo com a quantidade selecionada."
+    "quality_vs_speed": {
+        "en": "Operation quality by speed",
+        "es": "Calidad de labor según velocidad",
+        "pt": "Qualidade da operação por velocidade"
     },
     "quantil_1": {
         "en": "First Quartile",
@@ -2709,6 +3628,16 @@
         "en": "Third Quartile",
         "es": "Quantil 3",
         "pt": "Terceiro Quartil"
+    },
+    "quantiles": {
+        "en": "Quantiles",
+        "es": "Cuantiles",
+        "pt": "Quantis"
+    },
+    "quantiles_description": {
+        "en": "Quantiles divide the data into equal parts according to the selected amount.",
+        "es": "Los cuantiles dividen los datos en partes iguales según la cantidad seleccionada.",
+        "pt": "Os quantis dividem os dados em partes iguais de acordo com a quantidade selecionada."
     },
     "quantity": {
         "en": "Quantity",
@@ -2760,50 +3689,60 @@
         "es": "Mapa crudo",
         "pt": "Mapa bruto"
     },
-    "reclassification_parameters": {
-        "en": "Reclassification parameters", 
-        "es": "Parámetros de reclasificación", 
-        "pt": "Parâmetros de reclassificação"
-    },
     "reclassification_max_value": {
-        "en": "Reclassification maximum value", 
-        "es": "Valor máximo de reclasificación", 
+        "en": "Reclassification maximum value",
+        "es": "Valor máximo de reclasificación",
         "pt": "Valor máximo de reclassificação"
     },
     "reclassification_method": {
-        "en": "Reclassification method", 
-        "es": "Método de reclasificación", 
+        "en": "Reclassification method",
+        "es": "Método de reclasificación",
         "pt": "Método de reclassificação"
     },
     "reclassification_min_value": {
-        "en": "Reclassification minimum value", 
-        "es": "Valor mínimo de reclasificación", 
+        "en": "Reclassification minimum value",
+        "es": "Valor mínimo de reclasificación",
         "pt": "Valor mínimo de reclassificação"
     },
+    "reclassification_parameters": {
+        "en": "Reclassification parameters",
+        "es": "Parámetros de reclasificación",
+        "pt": "Parâmetros de reclassificação"
+    },
     "reclassified_polygonization": {
-        "en": "reclassified_polygonization_", 
-        "es": "poligonizacion_reclasificada_", 
+        "en": "reclassified_polygonization_",
+        "es": "poligonizacion_reclasificada_",
         "pt": "poligonizacao_reclassificada_"
     },
-    "recorridas_dashboard_description": {
-        "en": "Provides an overview of the field visits loaded from digital forms, combining the location of each observation with what was recorded at that point.",
-        "es": "Ofrece una visión general de las recorridas a campo cargadas desde formularios digitales, combinando la ubicación de cada observación con lo relevado en ese punto.",
-        "pt": "Oferece uma visão geral das visitas a campo carregadas a partir de formulários digitais, combinando a localização de cada observação com o que foi registrado nesse ponto."
+    "recommendation": {
+        "en": "recommendation",
+        "es": "recomendación",
+        "pt": "recomendação"
     },
     "recommended_margin_vs_control": {
         "en": "Margin vs control",
         "es": "Margen vs testigo",
         "pt": "Margem recomendada vs testemunha"
     },
+    "recommended_range": {
+        "en": "Recommended range",
+        "es": "Rango recomendado",
+        "pt": "Faixa recomendada"
+    },
+    "records": {
+        "en": "Records",
+        "es": "Registros",
+        "pt": "Registros"
+    },
+    "recorridas_dashboard_description": {
+        "en": "Provides an overview of the field visits loaded from digital forms, combining the location of each observation with what was recorded at that point.",
+        "es": "Ofrece una visión general de las recorridas a campo cargadas desde formularios digitales, combinando la ubicación de cada observación con lo relevado en ese punto.",
+        "pt": "Oferece uma visão geral das visitas a campo carregadas a partir de formulários digitais, combinando a localização de cada observação com o que foi registrado nesse ponto."
+    },
     "recurrence_decription": {
         "en": "The graph represents the months in which surface water was detected in at least one of the pixels that make up the analyzed lot area, during the period covered by the database.",
         "es": "La gráfica representa los meses en los cuales se detectó la presencia de agua en al menos uno de los píxeles que componen el área del lote analizado, durante el período abarcado por la base de datos.",
         "pt": "O gráfico representa os meses em que foi detectada a presença de água em pelo menos um dos pixels que compõem a área do lote analisado, durante o período coberto pela base de dados."
-    },
-    "recommendation": {
-        "en": "recommendation",
-        "es": "recomendación",
-        "pt": "recomendação"
     },
     "references": {
         "en": "References",
@@ -2815,20 +3754,35 @@
         "es": "Frecuencia relativa (%)",
         "pt": "Frequência relativa (%)"
     },
+    "relative_yield": {
+        "en": "Relative yield",
+        "es": "Rinde relativo",
+        "pt": "Rendimento relativo"
+    },
+    "relative_yield_by_class": {
+        "en": "Relative yield by class",
+        "es": "Rinde relativo por clase",
+        "pt": "Rendimento relativo por classe"
+    },
+    "relative_yield_note": {
+        "en": "Percent difference between the class mean yield and the field mean yield: (class mean ÷ field mean − 1) × 100. Positive: the class yielded above the field average; negative: below.",
+        "es": "Diferencia porcentual entre el rinde medio de la clase y el rinde medio del lote: (rinde medio de la clase ÷ rinde medio del lote − 1) × 100. Positivo: la clase rindió por encima del promedio del lote; negativo: por debajo.",
+        "pt": "Diferença percentual entre o rendimento médio da classe e o rendimento médio do talhão: (média da classe ÷ média do talhão − 1) × 100. Positivo: a classe rendeu acima da média do talhão; negativo: abaixo."
+    },
     "remaining_time": {
         "en": "Approximate remaining time: ",
         "es": "Tiempo restante aproximado: ",
         "pt": "Tempo restante aproximado"
     },
     "remove_outliers_variable": {
-        "en": "Remove extreme outliers (±3σ) for this variable", 
-        "es": "Eliminar outliers extremos (±3σ) para esta variable", 
+        "en": "Remove extreme outliers (±3σ) for this variable",
+        "es": "Eliminar outliers extremos (±3σ) para esta variable",
         "pt": "Remover outliers extremos (±3σ) para esta variável"
     },
-    "records": {
-        "en": "Records",
-        "es": "Registros",
-        "pt": "Registros"
+    "replicates": {
+        "en": "Replicates",
+        "es": "Réplicas",
+        "pt": "Réplicas"
     },
     "requested_by": {
         "en": "Requested by: ",
@@ -2875,6 +3829,11 @@
         "es": "Muestra",
         "pt": "Amostra"
     },
+    "sample_detail": {
+        "en": "Detail by sample",
+        "es": "Detalle por muestra",
+        "pt": "Detalhe por amostra"
+    },
     "sampling_depth": {
         "en": "Sampling depth",
         "es": "Profundidad de muestreo",
@@ -2905,25 +3864,25 @@
         "es": "Agua estacional",
         "pt": "Agua sazonal"
     },
-    "seed_date_filter": {
-        "en": "Filter by sowing date",
-        "es": "Filtrar por fecha de siembra",
-        "pt": "Filtrar por data de semeadura"
+    "see_more": {
+        "en": "see more",
+        "es": "ver más",
+        "pt": "ver mais"
     },
     "seed": {
         "en": "Seed",
         "es": "Semilla",
         "pt": "Semente"
-        },
+    },
+    "seed_date_filter": {
+        "en": "Filter by sowing date",
+        "es": "Filtrar por fecha de siembra",
+        "pt": "Filtrar por data de semeadura"
+    },
     "seeding": {
         "en": "Seeding (points)",
         "es": "Siembra (puntos)",
         "pt": "Semeadura (pontos)"
-    },
-    "seeding_poly": {
-        "en": "Seeding (polygons)",
-        "es": "Siembra (polígonos)",
-        "pt": "Semeadura (polígonos)"
     },
     "seeding_date": {
         "en": "Seeding Date",
@@ -2935,6 +3894,11 @@
         "es": "Fecha de siembra por ",
         "pt": "Data de Semeadura por "
     },
+    "seeding_poly": {
+        "en": "Seeding (polygons)",
+        "es": "Siembra (polígonos)",
+        "pt": "Semeadura (polígonos)"
+    },
     "seeding_progress": {
         "en": "Seeding progress",
         "es": "Avance de siembra",
@@ -2944,7 +3908,7 @@
         "en": "Seeds per bag",
         "es": "Semillas por bolsa",
         "pt": "Sementes por saco"
-        },
+    },
     "seleccion_unica_establecimiento": {
         "en": "Selection of a complete farm",
         "es": "Selección de un establecimiento completo",
@@ -2959,6 +3923,11 @@
         "en": "Select both dates before generating the map.",
         "es": "Seleccioná ambas fechas antes de generar el mapa.",
         "pt": "Selecione ambas as datas antes de gerar o mapa."
+    },
+    "select_crop_group_to_continue": {
+        "en": "Select a crop group to continue",
+        "es": "Seleccione un grupo de cultivo para continuar",
+        "pt": "Selecione um grupo de cultivo para continuar"
     },
     "select_date_range": {
         "en": "Date range",
@@ -3009,26 +3978,26 @@
         "en": "Select treatment",
         "es": "Seleccionar tratamiento",
         "pt": "Selecionar tratamento"
-        },
+    },
     "select_treatment_first": {
         "en": "Select the treatment first",
         "es": "Seleccionar primero el tratamiento",
         "pt": "Selecionar primeiro o tratamento"
-        },
+    },
     "select_unit": {
         "en": "Select unit",
         "es": "Seleccionar unidad",
         "pt": "Selecionar unidade"
-        },
-    "select_variables_to_interpolate": {
-        "en": "Selection of variables to interpolate", 
-        "es": "Selección de variables a interpolar", 
-        "pt": "Seleção de variáveis para interpolar"
     },
     "select_valid_field": {
         "en": "Select a valid field.",
         "es": "Seleccioná un lote válido.",
         "pt": "Selecione um lote válido."
+    },
+    "select_variables_to_interpolate": {
+        "en": "Selection of variables to interpolate",
+        "es": "Selección de variables a interpolar",
+        "pt": "Seleção de variáveis para interpolar"
     },
     "select_warning": {
         "en": "You must select a field to continue",
@@ -3039,11 +4008,6 @@
         "en": "You must select a yield layer to continue",
         "es": "Debe seleccionar una capa de rindes para continuar",
         "pt": "Você deve selecionar uma camada de rendimento para continuar"
-    },
-    "select_crop_group_to_continue": {
-        "en": "Select a crop group to continue", 
-        "es": "Seleccione un grupo de cultivo para continuar", 
-        "pt": "Selecione um grupo de cultivo para continuar"
     },
     "selected_date_range": {
         "en": "Selected Date Range:",
@@ -3060,16 +4024,36 @@
         "es": "Serie temporal de ET0 y VPD",
         "pt": "Série temporal de ET0 e VPD"
     },
+    "share_by_quality": {
+        "en": "Share by quality",
+        "es": "Porcentaje por calidad",
+        "pt": "Percentual por qualidade"
+    },
+    "share_of_area": {
+        "en": "Area (%)",
+        "es": "Superficie (%)",
+        "pt": "Área (%)"
+    },
     "shp_zip_warning": {
         "en": "No .shp or .geojson file found inside the ZIP.",
         "es": "No se encontró ningún .shp ni .geojson dentro del ZIP.",
         "pt": "Nenhum arquivo .shp ou .geojson encontrado dentro do ZIP."
     },
+    "significant_conclusion": {
+        "en": "Significant differences between classes (p < {alpha})",
+        "es": "Diferencias significativas entre clases (p < {alpha})",
+        "pt": "Diferenças significativas entre classes (p < {alpha})"
+    },
+    "significant_difference": {
+        "en": "Significant",
+        "es": "Significativa",
+        "pt": "Significativa"
+    },
     "smoothing": {
         "en": "Smoothing",
         "es": "Suavizado",
         "pt": "Suavização"
-        },
+    },
     "snow": {
         "en": "Snow",
         "es": "Nieve",
@@ -3115,6 +4099,36 @@
         "es": "Temperatura del suelo",
         "pt": "Temperatura do solo"
     },
+    "soil_texture_clay": {
+        "en": "Clay",
+        "es": "Arcilloso",
+        "pt": "Argiloso"
+    },
+    "soil_texture_clay_loam": {
+        "en": "Clay loam",
+        "es": "Franco arcilloso",
+        "pt": "Franco argiloso"
+    },
+    "soil_texture_loam": {
+        "en": "Loam",
+        "es": "Franco",
+        "pt": "Solo franco"
+    },
+    "soil_texture_no_selection": {
+        "en": "Without selection",
+        "es": "Sin selección",
+        "pt": "Sem seleção"
+    },
+    "soil_texture_sandy": {
+        "en": "Sandy",
+        "es": "Arenoso",
+        "pt": "Arenoso"
+    },
+    "soil_texture_sandy_loam": {
+        "en": "Sandy loam",
+        "es": "Franco arenoso",
+        "pt": "Franco arenoso"
+    },
     "soil_type": {
         "en": "Select a soil type",
         "es": "Selecciona un tipo de suelo",
@@ -3129,7 +4143,7 @@
         "en": "Sowing",
         "es": "Siembra",
         "pt": "Semeadura"
-        },
+    },
     "sowing_emergence": {
         "en": "Sowing to Emergence (VE)",
         "es": "Siembra a Emergencia (VE)",
@@ -3139,6 +4153,31 @@
         "en": "Sowing to Emergence",
         "es": "Siembra a Emergencia",
         "pt": "Semeadura à Emergência"
+    },
+    "speed_band": {
+        "en": "Speed (km/h)",
+        "es": "Velocidad (km/h)",
+        "pt": "Velocidade (km/h)"
+    },
+    "speed_quality_note": {
+        "en": "Computed only with the data outside the transition band, so the deviation caused by dose changes is not attributed to speed.",
+        "es": "Se calcula solo con los datos por fuera de la franja de transición, para no atribuirle a la velocidad el desvío que generan los cambios de dosis.",
+        "pt": "Calculada apenas com os dados fora da faixa de transição, para não atribuir à velocidade o desvio gerado pelas mudanças de dose."
+    },
+    "speed_quality_note_all": {
+        "en": "Computed with all the data: there is no transition band to set apart.",
+        "es": "Se calcula con todos los datos: no hay franja de transición que separar.",
+        "pt": "Calculada com todos os dados: não há faixa de transição a separar."
+    },
+    "speed_quality_title": {
+        "en": "Quality and mean deviation by speed",
+        "es": "Calidad y desvío medio según velocidad",
+        "pt": "Qualidade e desvio médio por velocidade"
+    },
+    "speed_range_caption": {
+        "en": "Recommended range: {range} km/h",
+        "es": "Rango recomendado: {range} km/h",
+        "pt": "Faixa recomendada: {range} km/h"
     },
     "stage": {
         "en": "Stage",
@@ -3156,8 +4195,8 @@
         "pt": "Data de inicio"
     },
     "start_of_the_germination_period": {
-        "en": "Start of the germination period", 
-        "es": "Inicio del período de germinación", 
+        "en": "Start of the germination period",
+        "es": "Inicio del período de germinación",
         "pt": "Início do período de germinação"
     },
     "start_pc": {
@@ -3181,9 +4220,9 @@
         "pt": "Iniciando geração do mapa…"
     },
     "stop_analysis": {
-    "en": "Stop analysis",
-    "es": "Frenar análisis",
-    "pt": "Parar análise"
+        "en": "Stop analysis",
+        "es": "Frenar análisis",
+        "pt": "Parar análise"
     },
     "storm": {
         "en": "Storm",
@@ -3194,7 +4233,7 @@
         "en": "No summary is available.",
         "es": "No hay resumen disponible.",
         "pt": "Não há resumo disponível."
-        },
+    },
     "sunday": {
         "en": "Sunday",
         "es": "Domingo",
@@ -3214,6 +4253,11 @@
         "en": "Rate of change",
         "es": "Tasa de cambio",
         "pt": "Taxa de variação"
+    },
+    "technical_detail": {
+        "en": "Technical detail",
+        "es": "Detalle técnico",
+        "pt": "Detalhe técnico"
     },
     "temp_avg_min_max": {
         "en": "Average, minimum and maximum daily temperatures",
@@ -3254,7 +4298,7 @@
         "en": "thousands of seeds/ha",
         "es": "miles de sem/ha",
         "pt": "milhares de sem/ha"
-        },
+    },
     "thursday": {
         "en": "Thursday",
         "es": "Jueves",
@@ -3290,15 +4334,15 @@
         "es": "Benchmarking",
         "pt": "Benchmarking"
     },
-    "title_indice_promedio": {
-        "en": "Mean and variability index",
-        "es": "Índice promedio y variabilidad",
-        "pt": "Índice de média e variabilidade"
-    },
     "title_diferencia_tasa_cambio": {
         "en": "Difference & change rate",
         "es": "Diferencia y tasa de cambio",
         "pt": "Diferença e taxa de mudança"
+    },
+    "title_indice_promedio": {
+        "en": "Mean and variability index",
+        "es": "Índice promedio y variabilidad",
+        "pt": "Índice de média e variabilidade"
     },
     "title_recorridas": {
         "en": "Field Visits",
@@ -3309,6 +4353,11 @@
         "en": "Yield",
         "es": "Rindes",
         "pt": "Rendimento"
+    },
+    "tolerance": {
+        "en": "Tolerance",
+        "es": "Tolerancia",
+        "pt": "Tolerância"
     },
     "tooltip_raw": {
         "en": "The data used to create the graph was previously filtered using the cloud mask provided by the European Space Agency (ESA). This process ensures the elimination of data influenced by cloudiness, thus guaranteeing the precision and reliability of the results presented.",
@@ -3330,20 +4379,65 @@
         "es": "Total",
         "pt": "Total"
     },
+    "total_applied": {
+        "en": "Total applied",
+        "es": "Total aplicado",
+        "pt": "Total aplicado"
+    },
     "total_precipitation": {
         "en": "Total precipitation for the analysis period:",
         "es": "Precipitaciones totales para el periodo de análisis:",
         "pt": "Precipitações totais para o período de análise:"
     },
+    "total_prescribed": {
+        "en": "Total prescribed",
+        "es": "Total prescrito",
+        "pt": "Total prescrito"
+    },
     "total_price_usd_for_reported_quantity": {
         "en": "Total price in USD corresponding to the reported quantity.",
         "es": "Precio total en USD correspondiente a la cantidad informada.",
         "pt": "Preço total em USD correspondente à quantidade informada."
-        },
+    },
+    "total_production": {
+        "en": "Total production",
+        "es": "Producción total",
+        "pt": "Produção total"
+    },
+    "total_production_note": {
+        "en": "Class mean yield × class area. Applies the mean yield to the whole class area, as if it had been fully harvested.",
+        "es": "Rinde medio de la clase × superficie de la clase. Aplica el rinde medio a toda la superficie de la clase, como si se hubiera cosechado completa.",
+        "pt": "Rendimento médio da classe × área da classe. Aplica o rendimento médio a toda a área da classe, como se tivesse sido colhida por completo."
+    },
     "total_surface": {
         "en": "Total area",
         "es": "Superficie total",
         "pt": "Área total"
+    },
+    "transition_band": {
+        "en": "Transition band",
+        "es": "Franja de transición",
+        "pt": "Faixa de transição"
+    },
+    "transition_band_caption": {
+        "en": "Transition band: {m} m",
+        "es": "Franja de transición: {m} m",
+        "pt": "Faixa de transição: {m} m"
+    },
+    "transition_band_caption_none": {
+        "en": "No transition band",
+        "es": "Sin franja de transición",
+        "pt": "Sem faixa de transição"
+    },
+    "transition_band_note": {
+        "en": "Band next to each dose change where the machine is still adjusting to the new dose. It ends where quality is back to the same as in the rest of the field (less than 2 percentage points apart).",
+        "es": "Franja junto a cada cambio de dosis donde la máquina todavía se está ajustando a la nueva dosis. Termina donde la calidad vuelve a ser la misma que en el resto del lote (menos de 2 puntos porcentuales de diferencia).",
+        "pt": "Faixa junto a cada mudança de dose onde a máquina ainda está se ajustando à nova dose. Termina onde a qualidade volta a ser a mesma do restante do talhão (menos de 2 pontos percentuais de diferença)."
+    },
+    "transitions_and_speed": {
+        "en": "Dose changes and speed",
+        "es": "Cambios de dosis y velocidad",
+        "pt": "Mudanças de dose e velocidade"
     },
     "treatment": {
         "en": "Treatment",
@@ -3354,11 +4448,56 @@
         "en": "Treatment reported",
         "es": "Tratamiento informado",
         "pt": "Tratamento informado"
-        },
+    },
     "treatments_count": {
         "en": "Number of treatments",
         "es": "Cantidad de tratamientos",
         "pt": "Quantidade de tratamentos"
+    },
+    "trend": {
+        "en": "Trend",
+        "es": "Tendencia",
+        "pt": "Tendência"
+    },
+    "trend_curve": {
+        "en": "Trend curve",
+        "es": "Curva de tendencia",
+        "pt": "Curva de tendência"
+    },
+    "trial_excluded": {
+        "en": "Trial (excluded)",
+        "es": "Ensayo (excluido)",
+        "pt": "Ensaio (excluído)"
+    },
+    "trial_points_excluded": {
+        "en": "in trial polygons (excluded)",
+        "es": "en polígonos de ensayo (excluidos)",
+        "pt": "em polígonos de ensaio (excluídos)"
+    },
+    "trial_polygon_analysis_not_available": {
+        "en": "The dashboard does not include the analysis of trial polygons. This functionality will be available in the coming weeks.",
+        "es": "El tablero no contempla el análisis de polígonos de ensayo. Esta funcionalidad estara disponible en las proximas semanas.",
+        "pt": "O painel não contempla a análise de polígonos de teste. Esta funcionalidade estará disponível nas próximas semanas."
+    },
+    "trial_polygon_many": {
+        "en": "{n} trial polygons",
+        "es": "{n} polígonos de ensayo",
+        "pt": "{n} polígonos de ensaio"
+    },
+    "trial_polygon_one": {
+        "en": "1 trial polygon",
+        "es": "1 polígono de ensayo",
+        "pt": "1 polígono de ensaio"
+    },
+    "trial_without_true_replicates_differences_not_verifiable": {
+        "en": "The trial does not have true replicates; the differences shown cannot be verified.",
+        "es": "El ensayo no cuenta con repeticiones verdaderas, las diferencias mostradas no son verificables.",
+        "pt": "O ensaio não possui repetições verdadeiras; as diferenças apresentadas não podem ser verificadas."
+    },
+    "trials": {
+        "en": "Trials",
+        "es": "Ensayos",
+        "pt": "Ensaios"
     },
     "trials_analysis": {
         "en": "Trials analysis",
@@ -3370,25 +4509,10 @@
         "es": "Permite analizar ensayos agronómicos mediante estadísticas descriptivas, ANOVA y pruebas de Tukey, complementadas con mapas, boxplots y curvas de dosis óptima agronómica y económica.",
         "pt": "Permite analisar ensaios agronômicos por meio de estatísticas descritivas, ANOVA e testes de Tukey, complementados por mapas, boxplots e curvas de dose ótima agronômica e econômica."
     },
-    "trial_polygon_analysis_not_available": {
-        "en": "The dashboard does not include the analysis of trial polygons. This functionality will be available in the coming weeks.",
-        "es": "El tablero no contempla el análisis de polígonos de ensayo. Esta funcionalidad estara disponible en las proximas semanas.",
-        "pt": "O painel não contempla a análise de polígonos de teste. Esta funcionalidade estará disponível nas próximas semanas."
-    },
-    "trial_without_true_replicates_differences_not_verifiable": {
-        "en": "The trial does not have true replicates; the differences shown cannot be verified.",
-        "es": "El ensayo no cuenta con repeticiones verdaderas, las diferencias mostradas no son verificables.",
-        "pt": "O ensaio não possui repetições verdadeiras; as diferenças apresentadas não podem ser verificadas."
-    },
-    "trend": {
-        "en": "Trend",
-        "es": "Tendencia",
-        "pt": "Tendência"
-    },
-    "trend_curve": {
-        "en": "Trend curve",
-        "es": "Curva de tendencia",
-        "pt": "Curva de tendência"
+    "trials_note": {
+        "en": "The compared layer's trial polygons were excluded from the whole analysis: {polys}, {ha} ha and {points} yield points. Trial analysis in this report is coming soon; meanwhile, use the Trials dashboard.",
+        "es": "Se excluyeron de todo el análisis los polígonos de ensayo de la capa comparada: {polys}, {ha} ha y {points} puntos de rinde. El análisis de ensayos en este reporte estará disponible próximamente; mientras tanto, se recomienda usar el tablero de Ensayos.",
+        "pt": "Os polígonos de ensaio da camada comparada foram excluídos de toda a análise: {polys}, {ha} ha e {points} pontos de rendimento. A análise de ensaios neste relatório estará disponível em breve; enquanto isso, recomenda-se usar o painel de Ensaios."
     },
     "true_color": {
         "en": "True Color",
@@ -3409,12 +4533,12 @@
         "en": "No Tukey analysis is available.",
         "es": "No hay analisis Tukey disponible.",
         "pt": "Não há análise de Tukey disponível."
-        },
+    },
     "two_variables": {
         "en": "Two variables",
         "es": "Dos variables",
         "pt": "Duas variáveis"
-        },
+    },
     "type_crop": {
         "en": "Crop Group",
         "es": "Grupo de Cultivo",
@@ -3425,10 +4549,25 @@
         "es": "Solo puedes seleccionar un grupo de cultivos",
         "pt": "Você só pode selecionar um grupo de culturas"
     },
+    "ukmo_seamless": {
+        "en": "United Kingdom",
+        "es": "Reino Unido",
+        "pt": "Reino Unido"
+    },
     "uncropped_area": {
         "en": "Uncropped area",
         "es": "Superficie sin cultivar",
         "pt": "Área sem cultivo"
+    },
+    "under_applied_area": {
+        "en": "Under-applied",
+        "es": "Subaplicada",
+        "pt": "Subaplicada"
+    },
+    "under_mean_dose": {
+        "en": "Mean under-applied dose",
+        "es": "Dosis media subaplicada",
+        "pt": "Dose média subaplicada"
     },
     "unified": {
         "en": "Unified",
@@ -3436,20 +4575,20 @@
         "pt": "Unificado"
     },
     "unique_values_in_lab": {
-        "en": "Unique values in laboratory:", 
-        "es": "Valores únicos en laboratorio:", 
+        "en": "Unique values in laboratory:",
+        "es": "Valores únicos en laboratorio:",
         "pt": "Valores únicos no laboratório:"
     },
     "unique_values_in_points": {
-        "en": "Unique values in points:", 
-        "es": "Valores únicos en puntos:", 
+        "en": "Unique values in points:",
+        "es": "Valores únicos en puntos:",
         "pt": "Valores únicos nos pontos:"
     },
     "unit": {
         "en": "Unit",
         "es": "Unidad",
         "pt": "Unidade"
-        },
+    },
     "unit_of_analysis": {
         "en": "Processing unit",
         "es": "Unidad de procesamiento",
@@ -3459,7 +4598,7 @@
         "en": "Unit reported",
         "es": "Unidad informada",
         "pt": "Unidade informada"
-        },
+    },
     "unnamed": {
         "en": "Unnamed",
         "es": "Sin nombre",
@@ -3474,7 +4613,7 @@
         "en": "USD/bag",
         "es": "USD/bolsa",
         "pt": "USD/saco"
-        },
+    },
     "used_dates": {
         "en": "Selected dates",
         "es": "Fechas utilizadas",
@@ -3519,7 +4658,7 @@
         "en": "Valid cells grid",
         "es": "Grilla de celdas válidas",
         "pt": "Grade de células válidas"
-        },
+    },
     "value_already_exists": {
         "en": "The value already exists.",
         "es": "El valor ya existe.",
@@ -3535,10 +4674,15 @@
         "es": "Valores para",
         "pt": "Valores para"
     },
-    "varianza": {
-        "en": "Variance",
-        "es": "Varianza",
-        "pt": "Variância"
+    "variability_by_class": {
+        "en": "Variability by class",
+        "es": "Variabilidad por clase",
+        "pt": "Variabilidade por classe"
+    },
+    "variability_explained": {
+        "en": "Variability explained (η²)",
+        "es": "Variabilidad explicada (η²)",
+        "pt": "Variabilidade explicada (η²)"
     },
     "variable": {
         "en": "Variable",
@@ -3561,14 +4705,19 @@
         "pt": "Variáveis"
     },
     "variables_to_interpolate": {
-        "en": "Variables to interpolate", 
-        "es": "Variables a interpolar", 
+        "en": "Variables to interpolate",
+        "es": "Variables a interpolar",
         "pt": "Variáveis para interpolar"
     },
     "variables_to_interpolate_warning": {
-        "en": "Select at least one variable to continue.", 
-        "es": "Seleccioná al menos una variable para continuar.", 
+        "en": "Select at least one variable to continue.",
+        "es": "Seleccioná al menos una variable para continuar.",
         "pt": "Selecione pelo menos uma variável para continuar."
+    },
+    "varianza": {
+        "en": "Variance",
+        "es": "Varianza",
+        "pt": "Variância"
     },
     "veg_corn": {
         "en": "Vegetative (V1 to VT)",
@@ -3610,6 +4759,11 @@
         "es": "Recorridas",
         "pt": "Vistorias"
     },
+    "warning_datasync_manual_import_layers": {
+        "en": "These layers could not be imported into 360. Please download them and import them manually via datasync:",
+        "es": "Estas capas no se pudieron importar en 360. Descargalas e importalas manualmente via datasync:",
+        "pt": "Estas camadas nao puderam ser importadas no 360. Baixe-as e importe manualmente via datasync:"
+    },
     "warning_fs": {
         "en": "No fields have been found that match the parameters selected in the filter. We suggest you adjust the parameters to obtain other results.",
         "es": "No se han encontrado lotes que coincidan con los parámetros seleccionados en el filtro. Le sugerimos ajustar los parámetros para obtener otros resultados.",
@@ -3630,35 +4784,485 @@
         "es": "El archivo geoespacial no contiene geometría válida.",
         "pt": "O arquivo geoespacial não contém geometria válida."
     },
+    "warning_no_complete_fields_to_run": {
+        "en": "There are no complete fields to run. Check the selected layers and class column.",
+        "es": "No hay lotes completos para ejecutar. Revisá las capas y la columna de clase seleccionadas.",
+        "pt": "Não há talhões completos para executar. Verifique as camadas e a coluna de classe selecionadas."
+    },
     "warning_seeding_date": {
         "en": "The selected plot does not have a sowing date assigned, please assign a date in 360 and try again",
         "es": "El lote seleccionado no posee fecha de siembra asignada, por favor asigne una fecha en 360 y vuelva a intentarlo",
         "pt": "O lote selecionado não possui data de plantio atribuída, por favor atribua uma data no 360 e tente novamente"
-    },
-    "warning_no_complete_fields_to_run": {
-    "en": "There are no complete fields to run. Check the selected layers and class column.",
-    "es": "No hay lotes completos para ejecutar. Revisá las capas y la columna de clase seleccionadas.",
-    "pt": "Não há talhões completos para executar. Verifique as camadas e a coluna de classe selecionadas."
     },
     "water_classes": {
         "en": "Water classes",
         "es": "Clases de agua",
         "pt": "Classes de agua"
     },
-    "warning_datasync_manual_import_layers": {
-        "en": "These layers could not be imported into 360. Please download them and import them manually via datasync:",
-        "es": "Estas capas no se pudieron importar en 360. Descargalas e importalas manualmente via datasync:",
-        "pt": "Estas camadas nao puderam ser importadas no 360. Baixe-as e importe manualmente via datasync:"
-        },
     "water_detected": {
         "en": "Water detected",
         "es": "Agua detectada",
         "pt": "Água detectada"
     },
+    "water_year_acum_hoy": {
+        "en": "Accumulated today",
+        "es": "Acumulado hoy",
+        "pt": "Acumulado hoje"
+    },
+    "water_year_anios": {
+        "en": "years",
+        "es": "años",
+        "pt": "anos"
+    },
+    "water_year_backfill": {
+        "en": "Downloading the farm historical series (first time, it may take a few minutes)…",
+        "es": "Descargando la serie histórica del establecimiento (primera vez, puede tardar unos minutos)…",
+        "pt": "Baixando a série histórica do estabelecimento (primeira vez, pode levar alguns minutos)…"
+    },
+    "water_year_backfill_fail": {
+        "en": "The farm historical series could not be downloaded.",
+        "es": "No se pudo descargar la serie histórica del establecimiento.",
+        "pt": "Não foi possível baixar a série histórica do estabelecimento."
+    },
+    "water_year_backfill_wait": {
+        "en": "The historical series is still downloading. Please try again in a few minutes.",
+        "es": "La serie histórica todavía se está descargando. Volvé a intentar en unos minutos.",
+        "pt": "A série histórica ainda está sendo baixada. Tente novamente em alguns minutos."
+    },
+    "water_year_balance": {
+        "en": "Rain − ET0 (mm)",
+        "es": "Lluvia − ET0 (mm)",
+        "pt": "Chuva − ET0 (mm)"
+    },
+    "water_year_band_normal": {
+        "en": "Normal (P33–P66)",
+        "es": "Normal (P33–P66)",
+        "pt": "Normal (P33–P66)"
+    },
+    "water_year_band_p10_p90": {
+        "en": "P10–P90 range",
+        "es": "Rango P10–P90",
+        "pt": "Faixa P10–P90"
+    },
+    "water_year_campania_leg": {
+        "en": "Season {c}",
+        "es": "Campaña {c}",
+        "pt": "Safra {c}"
+    },
+    "water_year_chart_cum": {
+        "en": "Season accumulated rain vs. 1991–2020 reference",
+        "es": "Lluvia acumulada de la campaña frente a la referencia 1991–2020",
+        "pt": "Chuva acumulada da safra vs. referência 1991–2020"
+    },
+    "water_year_chart_cum2": {
+        "en": "This season's rain compared with {ini}–{fin}",
+        "es": "Lluvia de esta campaña comparada con {ini}–{fin}",
+        "pt": "Chuva desta safra comparada com {ini}–{fin}"
+    },
+    "water_year_chart_hist": {
+        "en": "Total rain by season",
+        "es": "Lluvia total por campaña",
+        "pt": "Chuva total por safra"
+    },
+    "water_year_cierra_c": {
+        "en": "Ends {c}",
+        "es": "Cierra {c}",
+        "pt": "Termina {c}"
+    },
+    "water_year_cierre_leg": {
+        "en": "Most likely end<br><b>~{mm} mm</b>",
+        "es": "Cierre más probable<br><b>~{mm} mm</b>",
+        "pt": "Fechamento mais provável<br><b>~{mm} mm</b>"
+    },
+    "water_year_cierre_prob": {
+        "en": "<b>~{mm} mm</b><br>most likely end",
+        "es": "<b>~{mm} mm</b><br>cierre más probable",
+        "pt": "<b>~{mm} mm</b><br>fechamento mais provável"
+    },
+    "water_year_class_final": {
+        "en": "Classification",
+        "es": "Clasificación",
+        "pt": "Classificação"
+    },
+    "water_year_class_to_date": {
+        "en": "Classification to date",
+        "es": "Clasificación a la fecha",
+        "pt": "Classificação até a data"
+    },
+    "water_year_data_note": {
+        "en": "ERA5 arrives ~5 days late and the last ~10 days are preliminary. Reference 1991–2020",
+        "es": "ERA5 llega con ~5 días de atraso y los últimos ~10 días son preliminares. Referencia 1991–2020",
+        "pt": "O ERA5 chega com ~5 dias de atraso e os últimos ~10 dias são preliminares. Referência 1991–2020"
+    },
+    "water_year_data_to": {
+        "en": "ERA5 data up to",
+        "es": "Datos ERA5 al",
+        "pt": "Dados ERA5 até"
+    },
+    "water_year_datos_extra": {
+        "en": "Extra data",
+        "es": "Datos extra",
+        "pt": "Dados extras"
+    },
+    "water_year_desde_mm": {
+        "en": "{c} from {mm} mm",
+        "es": "{c} desde {mm} mm",
+        "pt": "{c} a partir de {mm} mm"
+    },
+    "water_year_ene_dic": {
+        "en": "January–December",
+        "es": "Enero–diciembre",
+        "pt": "Janeiro–dezembro"
+    },
+    "water_year_enso_campaign": {
+        "en": "Season phase",
+        "es": "Fase de la campaña",
+        "pt": "Fase da safra"
+    },
+    "water_year_enso_help": {
+        "en": "ENSO phase from the latest published RONI season ({tri}: {anom} °C){prov}. El Niño ≥ +0.5 °C, La Niña ≤ −0.5 °C for 5 consecutive seasons.",
+        "es": "Fase ENSO según el último trimestre RONI publicado ({tri}: {anom} °C){prov}. Niño ≥ +0,5 °C, Niña ≤ −0,5 °C durante 5 trimestres seguidos.",
+        "pt": "Fase ENSO pelo último trimestre RONI publicado ({tri}: {anom} °C){prov}. El Niño ≥ +0,5 °C, La Niña ≤ −0,5 °C por 5 trimestres seguidos."
+    },
+    "water_year_enso_last": {
+        "en": "Latest RONI season",
+        "es": "Último trimestre RONI",
+        "pt": "Último trimestre RONI"
+    },
+    "water_year_enso_line": {
+        "en": "ENSO now: <b>{fase}</b>. In {fase} years ({ini}–{fin}), {k} of {n} seasons ended <b>{c}</b>.",
+        "es": "ENSO hoy: <b>{fase}</b>. En los años con fase {fase} ({ini}–{fin}), {k} de {n} campañas cerraron <b>{c}</b>.",
+        "pt": "ENSO hoje: <b>{fase}</b>. Nos anos de fase {fase} ({ini}–{fin}), {k} de {n} safras terminaram <b>{c}</b>."
+    },
+    "water_year_enso_pending": {
+        "en": "{t} not yet published",
+        "es": "trimestre {t} aún no publicado",
+        "pt": "trimestre {t} ainda não publicado"
+    },
+    "water_year_enso_table_caption": {
+        "en": "Reference seasons by phase and tercile. Probability smoothed with Laplace's rule: (cases + 1) / (n + 3). With few cases per phase, read with caution.",
+        "es": "Campañas de referencia por fase y tercil. Probabilidad suavizada con la regla de Laplace: (casos + 1) / (n + 3). Con pocos casos por fase, leer con cautela.",
+        "pt": "Safras de referência por fase e tercil. Probabilidade suavizada pela regra de Laplace: (casos + 1) / (n + 3). Com poucos casos por fase, ler com cautela."
+    },
+    "water_year_enso_title": {
+        "en": "ENSO (RONI) and season rain",
+        "es": "ENSO (RONI) y lluvia de la campaña",
+        "pt": "ENSO (RONI) e chuva da safra"
+    },
+    "water_year_esc_point": {
+        "en": "As in",
+        "es": "Como en",
+        "pt": "Como em"
+    },
+    "water_year_esc_title": {
+        "en": "Where the season would end if from now on it rained as in each year {ini}–{fin}",
+        "es": "Dónde cerraría la campaña si de acá en adelante lloviera como en cada año {ini}–{fin}",
+        "pt": "Onde a safra terminaria se daqui em diante chovesse como em cada ano {ini}–{fin}"
+    },
+    "water_year_esp_caption": {
+        "en": "ESP scenarios: the rain that followed this same date in each of the {n} reference years is added to the accumulated total. Final total: P10 {p10} · median {p50} · P90 {p90} mm.",
+        "es": "Escenarios ESP: a lo acumulado se le suma la lluvia que siguió a esta misma fecha en cada uno de los {n} años de referencia. Total final: P10 {p10} · mediana {p50} · P90 {p90} mm.",
+        "pt": "Cenários ESP: ao acumulado soma-se a chuva que ocorreu após esta mesma data em cada um dos {n} anos de referência. Total final: P10 {p10} · mediana {p50} · P90 {p90} mm."
+    },
+    "water_year_esp_fan": {
+        "en": "ESP scenarios (P10–P90)",
+        "es": "Escenarios ESP (P10–P90)",
+        "pt": "Cenários ESP (P10–P90)"
+    },
+    "water_year_esp_median": {
+        "en": "Median scenario",
+        "es": "Escenario mediano",
+        "pt": "Cenário mediano"
+    },
+    "water_year_esp_title": {
+        "en": "How could the season end?",
+        "es": "¿Cómo puede cerrar la campaña?",
+        "pt": "Como a safra pode terminar?"
+    },
+    "water_year_esp_title_c": {
+        "en": "How could the {c} season end?",
+        "es": "¿Cómo puede cerrar la campaña {c}?",
+        "pt": "Como a safra {c} pode terminar?"
+    },
+    "water_year_falta_para": {
+        "en": "Rain needed to end {c}",
+        "es": "Para cerrar {c} faltan",
+        "pt": "Para terminar {c} faltam"
+    },
+    "water_year_faltan_mm": {
+        "en": "{mm} mm to go",
+        "es": "faltan {mm} mm",
+        "pt": "faltam {mm} mm"
+    },
+    "water_year_habitual_mm": {
+        "en": "With usual rain: ~{mm} mm",
+        "es": "Si llueve lo habitual: ~{mm} mm",
+        "pt": "Se chover o habitual: ~{mm} mm"
+    },
+    "water_year_hist_table": {
+        "en": "Table by season",
+        "es": "Tabla por campaña",
+        "pt": "Tabela por safra"
+    },
+    "water_year_hoy_mm": {
+        "en": "Today: {mm} mm",
+        "es": "Hoy: {mm} mm",
+        "pt": "Hoje: {mm} mm"
+    },
+    "water_year_humedo": {
+        "en": "Wet",
+        "es": "Húmedo",
+        "pt": "Úmido"
+    },
+    "water_year_jul_jun": {
+        "en": "July–June (season)",
+        "es": "Julio–junio (campaña)",
+        "pt": "Julho–junho (safra)"
+    },
+    "water_year_lim_humedo": {
+        "en": "Wet threshold (P66)",
+        "es": "Límite húmedo (P66)",
+        "pt": "Limite úmido (P66)"
+    },
+    "water_year_lim_humedo_bar": {
+        "en": "Wet threshold",
+        "es": "Límite húmedo",
+        "pt": "Limite úmido"
+    },
+    "water_year_lim_seco": {
+        "en": "Dry threshold (P33)",
+        "es": "Límite seco (P33)",
+        "pt": "Limite seco (P33)"
+    },
+    "water_year_lim_seco_bar": {
+        "en": "Dry threshold",
+        "es": "Límite seco",
+        "pt": "Limite seco"
+    },
+    "water_year_lo_que_viene": {
+        "en": "What may come<br>(8 in 10 years)",
+        "es": "Lo que puede venir<br>(8 de cada 10 años)",
+        "pt": "O que pode vir<br>(8 de cada 10 anos)"
+    },
+    "water_year_method": {
+        "en": "Method, assumptions and limitations",
+        "es": "Método, supuestos y limitaciones",
+        "pt": "Método, premissas e limitações"
+    },
+    "water_year_neutro": {
+        "en": "Neutral",
+        "es": "Neutro",
+        "pt": "Neutro"
+    },
+    "water_year_nina": {
+        "en": "La Niña",
+        "es": "Niña",
+        "pt": "La Niña"
+    },
+    "water_year_nino": {
+        "en": "El Niño",
+        "es": "Niño",
+        "pt": "El Niño"
+    },
+    "water_year_normal": {
+        "en": "Normal",
+        "es": "Normal",
+        "pt": "Normal"
+    },
+    "water_year_outlook_exp": {
+        "en": "Season outlook and cumulative rain",
+        "es": "Cierre de campaña y lluvia acumulada",
+        "pt": "Fechamento da safra e chuva acumulada"
+    },
+    "water_year_outside_ref": {
+        "en": "outside reference",
+        "es": "fuera de la referencia",
+        "pt": "fora da referência"
+    },
+    "water_year_para_cerrar": {
+        "en": "To end {c} it would need {mm} mm more, which happened in {k} of {n}.",
+        "es": "Para cerrar {c} harían falta {mm} mm más, y eso pasó en {k} de {n}.",
+        "pt": "Para terminar {c} seriam necessários mais {mm} mm, o que aconteceu em {k} de {n}."
+    },
+    "water_year_paso_en": {
+        "en": "Happened in {k} of {n} years",
+        "es": "Pasó en {k} de {n} años",
+        "pt": "Aconteceu em {k} de {n} anos"
+    },
+    "water_year_pct_help": {
+        "en": "Share of reference seasons this season exceeds at the same date.",
+        "es": "Proporción de campañas de referencia que la campaña supera a la misma fecha.",
+        "pt": "Proporção de safras de referência que esta safra supera na mesma data."
+    },
+    "water_year_percentile": {
+        "en": "Percentile",
+        "es": "Percentil",
+        "pt": "Percentil"
+    },
+    "water_year_phase": {
+        "en": "Phase",
+        "es": "Fase",
+        "pt": "Fase"
+    },
+    "water_year_prob_end": {
+        "en": "Prob. of ending",
+        "es": "Prob. de cerrar",
+        "pt": "Prob. de terminar"
+    },
+    "water_year_probable": {
+        "en": "Most likely it ends <b>{c}</b>: it happened in {k} of {n} years ({ini}–{fin}).",
+        "es": "Lo más probable es que cierre <b>{c}</b>: pasó en {k} de {n} años ({ini}–{fin}).",
+        "pt": "O mais provável é que termine <b>{c}</b>: aconteceu em {k} de {n} anos ({ini}–{fin})."
+    },
+    "water_year_provisional": {
+        "en": "provisional",
+        "es": "provisoria",
+        "pt": "provisória"
+    },
+    "water_year_rain": {
+        "en": "Rain (mm)",
+        "es": "Lluvia (mm)",
+        "pt": "Chuva (mm)"
+    },
+    "water_year_rain_to_date": {
+        "en": "Accumulated rain",
+        "es": "Lluvia acumulada",
+        "pt": "Chuva acumulada"
+    },
+    "water_year_rango_8_10": {
+        "en": "Between {a} and {b} mm in 8 out of 10 years",
+        "es": "Entre {a} y {b} mm en 8 de cada 10 años",
+        "pt": "Entre {a} e {b} mm em 8 de cada 10 anos"
+    },
+    "water_year_reference": {
+        "en": "Reference",
+        "es": "Referencia",
+        "pt": "Referência"
+    },
+    "water_year_retry": {
+        "en": "Retry",
+        "es": "Reintentar",
+        "pt": "Tentar novamente"
+    },
+    "water_year_roni_fail": {
+        "en": "The RONI index could not be retrieved: ENSO analysis is skipped.",
+        "es": "No se pudo obtener el índice RONI: se omite el análisis ENSO.",
+        "pt": "Não foi possível obter o índice RONI: a análise ENSO é omitida."
+    },
+    "water_year_seco": {
+        "en": "Dry",
+        "es": "Seco",
+        "pt": "Seco"
+    },
+    "water_year_spei_extra": {
+        "en": "SPEI (rain − evapotranspiration)",
+        "es": "SPEI (lluvia − evapotranspiración)",
+        "pt": "SPEI (chuva − evapotranspiração)"
+    },
+    "water_year_spei_help": {
+        "en": "Standardized index of the rain − ET0 balance.",
+        "es": "Índice estandarizado del balance lluvia − ET0.",
+        "pt": "Índice padronizado do balanço chuva − ET0."
+    },
+    "water_year_spi_help": {
+        "en": "Standardized precipitation index.",
+        "es": "Índice estandarizado de precipitación.",
+        "pt": "Índice padronizado de precipitação."
+    },
+    "water_year_suele_hasta": {
+        "en": "Usual rain until {f}",
+        "es": "Lo que suele llover hasta el {f}",
+        "pt": "O que costuma chover até {f}"
+    },
+    "water_year_suele_llover": {
+        "en": "Usual rain for the rest of the season",
+        "es": "Suele llover en lo que resta",
+        "pt": "Costuma chover no restante"
+    },
+    "water_year_superado": {
+        "en": "already reached",
+        "es": "ya superado",
+        "pt": "já superado"
+    },
+    "water_year_title": {
+        "en": "Season water status",
+        "es": "Estado hídrico de la campaña",
+        "pt": "Situação hídrica da safra"
+    },
+    "water_year_total_final": {
+        "en": "Season total rain (mm)",
+        "es": "Lluvia total de la campaña (mm)",
+        "pt": "Chuva total da safra (mm)"
+    },
+    "water_year_total_mm": {
+        "en": "Total: {mm} mm",
+        "es": "Total: {mm} mm",
+        "pt": "Total: {mm} mm"
+    },
+    "water_year_venimos": {
+        "en": "So far {c}",
+        "es": "Venimos {c}",
+        "pt": "Até agora {c}"
+    },
+    "water_year_vs_median": {
+        "en": "vs. median",
+        "es": "vs. mediana",
+        "pt": "vs. mediana"
+    },
+    "water_year_vs_median_full": {
+        "en": "{mm} mm vs. the median to date ({med} mm, years {ini}–{fin})",
+        "es": "{mm} mm respecto de la mediana a esta fecha ({med} mm, años {ini}–{fin})",
+        "pt": "{mm} mm em relação à mediana até esta data ({med} mm, anos {ini}–{fin})"
+    },
+    "water_year_window": {
+        "en": "Window",
+        "es": "Ventana",
+        "pt": "Janela"
+    },
+    "water_year_ya_llovio": {
+        "en": "Rain so far",
+        "es": "Ya llovió",
+        "pt": "Já choveu"
+    },
+    "water_year_ya_supero_humedo": {
+        "en": "Already above the wet threshold: it ends Wet",
+        "es": "Ya superó el límite húmedo: cierra Húmedo",
+        "pt": "Já superou o limite úmido: termina Úmido"
+    },
+    "water_year_ya_supero_seco": {
+        "en": "Already above the dry threshold: it cannot end Dry",
+        "es": "Ya superó el límite seco: no puede cerrar Seco",
+        "pt": "Já superou o limite seco: não pode terminar Seco"
+    },
+    "water_year_zona_humedo": {
+        "en": "Wet zone",
+        "es": "Zona húmeda",
+        "pt": "Zona úmida"
+    },
+    "water_year_zona_normal": {
+        "en": "Normal zone",
+        "es": "Zona normal",
+        "pt": "Zona normal"
+    },
+    "water_year_zona_seco": {
+        "en": "Dry zone",
+        "es": "Zona seca",
+        "pt": "Zona seca"
+    },
     "weather": {
         "en": "Weather",
         "es": "Clima",
         "pt": "Clima"
+    },
+    "weather_and_phenology": {
+        "en": "Weather & Phenology",
+        "es": "Clima y Fenología",
+        "pt": "Clima e Fenologia"
+    },
+    "weather_dashboard_description": {
+        "en": "Weather forecast, historical climate data and atmospheric demand by farm.",
+        "es": "Pronóstico del tiempo, histórico climático y demanda ambiental por establecimiento.",
+        "pt": "Previsão do tempo, histórico climático e demanda ambiental por fazenda."
     },
     "weather_forecast": {
         "en": "Weather Forecast",
@@ -3680,6 +5284,16 @@
         "es": "Precipitaciones acumuladas semanalmente:",
         "pt": "Precipitações acumuladas semanalmente:"
     },
+    "weighted_production": {
+        "en": "Weighted production",
+        "es": "Producción ponderada",
+        "pt": "Produção ponderada"
+    },
+    "weighted_production_note": {
+        "en": "Class mean yield × class harvested area. Only what was actually harvested counts: the unharvested area adds no production.",
+        "es": "Rinde medio de la clase × superficie cosechada de la clase. Solo cuenta lo efectivamente cosechado: la superficie no cosechada no suma producción.",
+        "pt": "Rendimento médio da classe × área colhida da classe. Só conta o efetivamente colhido: a área não colhida não soma produção."
+    },
     "weighted_yield": {
         "en": "Weighted Yield",
         "es": "Rendimiento Ponderado",
@@ -3695,15 +5309,60 @@
         "es": "Viento",
         "pt": "Vento"
     },
+    "wind_dir_e": {
+        "en": "E",
+        "es": "E",
+        "pt": "L"
+    },
+    "wind_dir_n": {
+        "en": "N",
+        "es": "N",
+        "pt": "N"
+    },
+    "wind_dir_ne": {
+        "en": "NE",
+        "es": "NE",
+        "pt": "NE"
+    },
+    "wind_dir_nw": {
+        "en": "NW",
+        "es": "NO",
+        "pt": "NO"
+    },
+    "wind_dir_s": {
+        "en": "S",
+        "es": "S",
+        "pt": "S"
+    },
+    "wind_dir_se": {
+        "en": "SE",
+        "es": "SE",
+        "pt": "SE"
+    },
+    "wind_dir_sw": {
+        "en": "SW",
+        "es": "SO",
+        "pt": "SO"
+    },
+    "wind_dir_w": {
+        "en": "W",
+        "es": "O",
+        "pt": "O"
+    },
     "without_zone": {
         "en": "Without zone",
         "es": "Sin ambiente",
         "pt": "Sem ambiente"
-        },
+    },
     "work_date": {
         "en": "Work date",
         "es": "Fecha de la labor",
         "pt": "Data da operação"
+    },
+    "working_width": {
+        "en": "Working width",
+        "es": "Ancho de labor",
+        "pt": "Largura de trabalho"
     },
     "workspace": {
         "en": "Work Space",
@@ -3726,8 +5385,8 @@
         "pt": "Sim"
     },
     "yield": {
-        "en": "Yield", 
-        "es": "Rinde", 
+        "en": "Yield",
+        "es": "Rinde",
         "pt": "Colheita"
     },
     "yield_2": {
@@ -3781,9 +5440,9 @@
         "pt": "Camadas sem híbridos/variedades"
     },
     "yield_map": {
-    "en": "Yield map", 
-    "es": "Mapa de rinde", 
-    "pt": "Mapa de rendimento"
+        "en": "Yield map",
+        "es": "Mapa de rinde",
+        "pt": "Mapa de rendimento"
     },
     "yield_scale": {
         "en": "Yield from scale",
@@ -3800,469 +5459,14 @@
         "es": "ambiente",
         "pt": "ambiente"
     },
-    "zones": {
-        "en": "Zones",
-        "es": "Ambientes",
-        "pt": "Ambientes"
-    },
     "zone_type": {
         "en": "Zone type",
         "es": "Tipo de ambiente",
         "pt": "Tipo de ambiente"
     },
-    "compared_layer": {
-        "en": "Compared layer",
-        "es": "Capa comparada",
-        "pt": "Camada comparada"
-    },
-    "class_area": {
-        "en": "Area",
-        "es": "Superficie",
-        "pt": "Superfície"
-    },
-    "harvested_area": {
-        "en": "Harvested area",
-        "es": "Sup. cosechada",
-        "pt": "Área colhida"
-    },
-    "harvested": {
-        "en": "Harvested",
-        "es": "Cosechada",
-        "pt": "Colhida"
-    },
-    "not_harvested": {
-        "en": "Not harvested",
-        "es": "No cosechada",
-        "pt": "Não colhida"
-    },
-    "harvested_area_by_class": {
-        "en": "Harvested area by class",
-        "es": "Superficie cosechada por clase",
-        "pt": "Área colhida por classe"
-    },
-    "total_production": {
-        "en": "Total production",
-        "es": "Producción total",
-        "pt": "Produção total"
-    },
-    "weighted_production": {
-        "en": "Weighted production",
-        "es": "Producción ponderada",
-        "pt": "Produção ponderada"
-    },
-    "field_mean": {
-        "en": "Field mean",
-        "es": "Media lote",
-        "pt": "Média talhão"
-    },
-    "relative_yield_by_class": {
-        "en": "Relative yield by class",
-        "es": "Rinde relativo por clase",
-        "pt": "Rendimento relativo por classe"
-    },
-    "mean_yield_by_class": {
-        "en": "Mean yield by class",
-        "es": "Rinde medio por clase",
-        "pt": "Rendimento médio por classe"
-    },
-    "gridded_values": {
-        "en": "Gridded values",
-        "es": "Valores grillados",
-        "pt": "Valores em grade"
-    },
-    "gridded_values_note": {
-        "en": "ANOVA, the Tukey test and the boxplot run on gridded values: the field is split into {grid:.0f} m cells and each replicate is the mean yield of a class's points inside a cell.",
-        "es": "El ANOVA, el test de Tukey y el boxplot se calculan sobre valores grillados: el lote se divide en celdas de {grid:.0f} m y cada réplica es el rinde medio de los puntos de una clase dentro de una celda.",
-        "pt": "A ANOVA, o teste de Tukey e o boxplot são calculados sobre valores em grade: o talhão é dividido em células de {grid:.0f} m e cada réplica é o rendimento médio dos pontos de uma classe dentro de uma célula."
-    },
-    "relative_yield_note": {
-        "en": "Percent difference between the class mean yield and the field mean yield: (class mean ÷ field mean − 1) × 100. Positive: the class yielded above the field average; negative: below.",
-        "es": "Diferencia porcentual entre el rinde medio de la clase y el rinde medio del lote: (rinde medio de la clase ÷ rinde medio del lote − 1) × 100. Positivo: la clase rindió por encima del promedio del lote; negativo: por debajo.",
-        "pt": "Diferença percentual entre o rendimento médio da classe e o rendimento médio do talhão: (média da classe ÷ média do talhão − 1) × 100. Positivo: a classe rendeu acima da média do talhão; negativo: abaixo."
-    },
-    "total_production_note": {
-        "en": "Class mean yield × class area. Applies the mean yield to the whole class area, as if it had been fully harvested.",
-        "es": "Rinde medio de la clase × superficie de la clase. Aplica el rinde medio a toda la superficie de la clase, como si se hubiera cosechado completa.",
-        "pt": "Rendimento médio da classe × área da classe. Aplica o rendimento médio a toda a área da classe, como se tivesse sido colhida por completo."
-    },
-    "weighted_production_note": {
-        "en": "Class mean yield × class harvested area. Only what was actually harvested counts: the unharvested area adds no production.",
-        "es": "Rinde medio de la clase × superficie cosechada de la clase. Solo cuenta lo efectivamente cosechado: la superficie no cosechada no suma producción.",
-        "pt": "Rendimento médio da classe × área colhida da classe. Só conta o efetivamente colhido: a área não colhida não soma produção."
-    },
-    "variability_explained": {
-        "en": "Variability explained (η²)",
-        "es": "Variabilidad explicada (η²)",
-        "pt": "Variabilidade explicada (η²)"
-    },
-    "anova_p_value": {
-        "en": "ANOVA p-value",
-        "es": "p-valor ANOVA",
-        "pt": "p-valor ANOVA"
-    },
-    "variability_by_class": {
-        "en": "Variability by class",
-        "es": "Variabilidad por clase",
-        "pt": "Variabilidade por classe"
-    },
-    "pairwise_comparisons": {
-        "en": "Tukey HSD",
-        "es": "Tukey HSD",
-        "pt": "Tukey HSD"
-    },
-    "difference": {
-        "en": "Difference",
-        "es": "Diferencia",
-        "pt": "Diferença"
-    },
-    "ci95": {
-        "en": "95% CI",
-        "es": "IC 95%",
-        "pt": "IC 95%"
-    },
-    "p_adjusted": {
-        "en": "Adjusted p",
-        "es": "p ajustado",
-        "pt": "p ajustado"
-    },
-    "significant_difference": {
-        "en": "Significant",
-        "es": "Significativa",
-        "pt": "Significativa"
-    },
-    "anova_method": {
-        "en": "One-way ANOVA + Tukey HSD, {grid:.0f} m grid replicates",
-        "es": "ANOVA de un factor + Tukey HSD, réplicas en grilla de {grid:.0f} m",
-        "pt": "ANOVA de um fator + Tukey HSD, réplicas em grade de {grid:.0f} m"
-    },
-    "replicates": {
-        "en": "Replicates",
-        "es": "Réplicas",
-        "pt": "Réplicas"
-    },
-    "f_statistic": {
-        "en": "F (df)",
-        "es": "F (gl)",
-        "pt": "F (gl)"
-    },
-    "conclusion": {
-        "en": "Conclusion",
-        "es": "Conclusión",
-        "pt": "Conclusão"
-    },
-    "significant_conclusion": {
-        "en": "Significant differences between classes (p < {alpha})",
-        "es": "Diferencias significativas entre clases (p < {alpha})",
-        "pt": "Diferenças significativas entre classes (p < {alpha})"
-    },
-    "not_significant_conclusion": {
-        "en": "No significant differences between classes (p ≥ {alpha})",
-        "es": "Sin diferencias significativas entre clases (p ≥ {alpha})",
-        "pt": "Sem diferenças significativas entre classes (p ≥ {alpha})"
-    },
-    "anova_unavailable": {
-        "en": "Not enough data (2 classes with 2 replicates needed)",
-        "es": "Datos insuficientes (se necesitan 2 clases con 2 réplicas)",
-        "pt": "Dados insuficientes (são necessárias 2 classes com 2 réplicas)"
-    },
-    "points_used": {
-        "en": "Yield points",
-        "es": "Puntos de rinde",
-        "pt": "Pontos de rendimento"
-    },
-    "points_outside": {
-        "en": "outside the compared layer",
-        "es": "fuera de la capa comparada",
-        "pt": "fora da camada comparada"
-    },
-    "trial_points_excluded": {
-        "en": "in trial polygons (excluded)",
-        "es": "en polígonos de ensayo (excluidos)",
-        "pt": "em polígonos de ensaio (excluídos)"
-    },
-    "trial_excluded": {
-        "en": "Trial (excluded)",
-        "es": "Ensayo (excluido)",
-        "pt": "Ensaio (excluído)"
-    },
-    "trials": {
-        "en": "Trials",
-        "es": "Ensayos",
-        "pt": "Ensaios"
-    },
-    "trial_polygon_one": {
-        "en": "1 trial polygon",
-        "es": "1 polígono de ensayo",
-        "pt": "1 polígono de ensaio"
-    },
-    "trial_polygon_many": {
-        "en": "{n} trial polygons",
-        "es": "{n} polígonos de ensayo",
-        "pt": "{n} polígonos de ensaio"
-    },
-    "trials_note": {
-        "en": "The compared layer's trial polygons were excluded from the whole analysis: {polys}, {ha} ha and {points} yield points. Trial analysis in this report is coming soon; meanwhile, use the Trials dashboard.",
-        "es": "Se excluyeron de todo el análisis los polígonos de ensayo de la capa comparada: {polys}, {ha} ha y {points} puntos de rinde. El análisis de ensayos en este reporte estará disponible próximamente; mientras tanto, se recomienda usar el tablero de Ensayos.",
-        "pt": "Os polígonos de ensaio da camada comparada foram excluídos de toda a análise: {polys}, {ha} ha e {points} pontos de rendimento. A análise de ensaios neste relatório estará disponível em breve; enquanto isso, recomenda-se usar o painel de Ensaios."
-    },
-    "boxplot_caption": {
-        "en": "Replicates: {grid:.0f} m grid",
-        "es": "Réplicas: grilla de {grid:.0f} m",
-        "pt": "Réplicas: grade de {grid:.0f} m"
-    },
-    "harvest_coverage": {
-        "en": "Harvest coverage by class",
-        "es": "Cobertura de cosecha por clase",
-        "pt": "Cobertura de colheita por classe"
-    },
-    "header_width": {
-        "en": "Header width",
-        "es": "Ancho de plataforma",
-        "pt": "Largura da plataforma"
-    },
-    "others": {
-        "en": "Others",
-        "es": "Otros",
-        "pt": "Outros"
-    },
-    "letters_caption": {
-        "en": "Letters: Tukey HSD (α = {alpha})",
-        "es": "Letras: Tukey HSD (α = {alpha})",
-        "pt": "Letras: Tukey HSD (α = {alpha})"
-    },
-    "advanced_statistics": {
-        "en": "Advanced statistical analysis",
-        "es": "Análisis estadístico avanzado",
-        "pt": "Análise estatística avançada"
-    },
-    "harvested_vs_not": {
-        "en": "Harvested / not harvested",
-        "es": "Cosechada / no cosechada",
-        "pt": "Colhida / não colhida"
-    },
-    "layer_mean_yield": {
-        "en": "Mean yield (layer)",
-        "es": "Rinde medio (capa)",
-        "pt": "Rendimento médio (camada)"
-    },
-    "relative_yield": {
-        "en": "Relative yield",
-        "es": "Rinde relativo",
-        "pt": "Rendimento relativo"
-    },
-    "no_class": {
-        "en": "No class",
-        "es": "Sin clase",
-        "pt": "Sem classe"
-    },
-    "applied_layer": {
-        "en": "As-applied layer",
-        "es": "Capa aplicada",
-        "pt": "Camada aplicada"
-    },
-    "prescription": {
-        "en": "Prescription",
-        "es": "Prescripción",
-        "pt": "Prescrição"
-    },
-    "tolerance": {
-        "en": "Tolerance",
-        "es": "Tolerancia",
-        "pt": "Tolerância"
-    },
-    "operation_date": {
-        "en": "Operation date",
-        "es": "Fecha de labor",
-        "pt": "Data da operação"
-    },
-    "working_width": {
-        "en": "Working width",
-        "es": "Ancho de labor",
-        "pt": "Largura de trabalho"
-    },
-    "prescribed_area": {
-        "en": "Prescribed area",
-        "es": "Sup. prescrita",
-        "pt": "Área prescrita"
-    },
-    "applied_area": {
-        "en": "Applied area",
-        "es": "Sup. aplicada",
-        "pt": "Área aplicada"
-    },
-    "coverage": {
-        "en": "Coverage",
-        "es": "Cobertura",
-        "pt": "Cobertura"
-    },
-    "under_applied_area": {
-        "en": "Under-applied",
-        "es": "Subaplicada",
-        "pt": "Subaplicada"
-    },
-    "accepted_area": {
-        "en": "Accepted",
-        "es": "Aceptada",
-        "pt": "Aceita"
-    },
-    "over_applied_area": {
-        "en": "Over-applied",
-        "es": "Sobreaplicada",
-        "pt": "Sobreaplicada"
-    },
-    "prescribed_dose": {
-        "en": "Prescribed dose",
-        "es": "Dosis prescrita",
-        "pt": "Dose prescrita"
-    },
-    "applied_dose": {
-        "en": "Applied dose",
-        "es": "Dosis aplicada",
-        "pt": "Dose aplicada"
-    },
-    "mean_applied_dose": {
-        "en": "Mean applied dose",
-        "es": "Dosis media aplicada",
-        "pt": "Dose média aplicada"
-    },
-    "deviation": {
-        "en": "Deviation",
-        "es": "Desvío",
-        "pt": "Desvio"
-    },
-    "mean_deviation": {
-        "en": "Mean deviation",
-        "es": "Desvío medio",
-        "pt": "Desvio médio"
-    },
-    "total_prescribed": {
-        "en": "Total prescribed",
-        "es": "Total prescrito",
-        "pt": "Total prescrito"
-    },
-    "total_applied": {
-        "en": "Total applied",
-        "es": "Total aplicado",
-        "pt": "Total aplicado"
-    },
-    "under_mean_dose": {
-        "en": "Mean under-applied dose",
-        "es": "Dosis media subaplicada",
-        "pt": "Dose média subaplicada"
-    },
-    "over_mean_dose": {
-        "en": "Mean over-applied dose",
-        "es": "Dosis media sobreaplicada",
-        "pt": "Dose média sobreaplicada"
-    },
-    "operation_quality": {
-        "en": "Operation quality",
-        "es": "Calidad de labor",
-        "pt": "Qualidade da operação"
-    },
-    "share_by_quality": {
-        "en": "Share by quality",
-        "es": "Porcentaje por calidad",
-        "pt": "Percentual por qualidade"
-    },
-    "dose_transitions": {
-        "en": "Dose changes",
-        "es": "Cambios de dosis",
-        "pt": "Mudanças de dose"
-    },
-    "quality_by_distance": {
-        "en": "Quality by distance to the dose change",
-        "es": "Calidad según distancia al cambio de dosis",
-        "pt": "Qualidade por distância à mudança de dose"
-    },
-    "distance_to_change": {
-        "en": "Distance to the dose change (m)",
-        "es": "Distancia al cambio de dosis (m)",
-        "pt": "Distância à mudança de dose (m)"
-    },
-    "share_of_area": {
-        "en": "Area (%)",
-        "es": "Superficie (%)",
-        "pt": "Área (%)"
-    },
-    "transition_band": {
-        "en": "Transition band",
-        "es": "Franja de transición",
-        "pt": "Faixa de transição"
-    },
-    "transition_band_caption": {
-        "en": "Transition band: {m} m",
-        "es": "Franja de transición: {m} m",
-        "pt": "Faixa de transição: {m} m"
-    },
-    "transition_band_caption_none": {
-        "en": "No transition band",
-        "es": "Sin franja de transición",
-        "pt": "Sem faixa de transição"
-    },
-    "transitions_and_speed": {
-        "en": "Dose changes and speed",
-        "es": "Cambios de dosis y velocidad",
-        "pt": "Mudanças de dose e velocidade"
-    },
-    "transition_band_note": {
-        "en": "Band next to each dose change where the machine is still adjusting to the new dose. It ends where quality is back to the same as in the rest of the field (less than 2 percentage points apart).",
-        "es": "Franja junto a cada cambio de dosis donde la máquina todavía se está ajustando a la nueva dosis. Termina donde la calidad vuelve a ser la misma que en el resto del lote (menos de 2 puntos porcentuales de diferencia).",
-        "pt": "Faixa junto a cada mudança de dose onde a máquina ainda está se ajustando à nova dose. Termina onde a qualidade volta a ser a mesma do restante do talhão (menos de 2 pontos percentuais de diferença)."
-    },
-    "speed_quality_note": {
-        "en": "Computed only with the data outside the transition band, so the deviation caused by dose changes is not attributed to speed.",
-        "es": "Se calcula solo con los datos por fuera de la franja de transición, para no atribuirle a la velocidad el desvío que generan los cambios de dosis.",
-        "pt": "Calculada apenas com os dados fora da faixa de transição, para não atribuir à velocidade o desvio gerado pelas mudanças de dose."
-    },
-    "speed_quality_note_all": {
-        "en": "Computed with all the data: there is no transition band to set apart.",
-        "es": "Se calcula con todos los datos: no hay franja de transición que separar.",
-        "pt": "Calculada com todos os dados: não há faixa de transição a separar."
-    },
-    "quality_vs_speed": {
-        "en": "Operation quality by speed",
-        "es": "Calidad de labor según velocidad",
-        "pt": "Qualidade da operação por velocidade"
-    },
-    "speed_quality_title": {
-        "en": "Quality and mean deviation by speed",
-        "es": "Calidad y desvío medio según velocidad",
-        "pt": "Qualidade e desvio médio por velocidade"
-    },
-    "speed_band": {
-        "en": "Speed (km/h)",
-        "es": "Velocidad (km/h)",
-        "pt": "Velocidade (km/h)"
-    },
-    "recommended_range": {
-        "en": "Recommended range",
-        "es": "Rango recomendado",
-        "pt": "Faixa recomendada"
-    },
-    "speed_range_caption": {
-        "en": "Recommended range: {range} km/h",
-        "es": "Rango recomendado: {range} km/h",
-        "pt": "Faixa recomendada: {range} km/h"
-    },
-    "photo": {
-        "en": "Photo",
-        "es": "Foto",
-        "pt": "Foto"
-    },
-    "sample_detail": {
-        "en": "Detail by sample",
-        "es": "Detalle por muestra",
-        "pt": "Detalhe por amostra"
-    },
-    "coordinates": {
-        "en": "Coordinates",
-        "es": "Coordenadas",
-        "pt": "Coordenadas"
-    },
-    "outside_fields": {
-        "en": "Outside fields",
-        "es": "Fuera de lote",
-        "pt": "Fora dos talhões"
+    "zones": {
+        "en": "Zones",
+        "es": "Ambientes",
+        "pt": "Ambientes"
     }
 }
