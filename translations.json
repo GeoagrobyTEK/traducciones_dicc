@@ -444,6 +444,11 @@
         "es": "Valores separados por comas",
         "pt": "Valores separados por vírgulas"
     },
+    "compared_dates": {
+        "en": "Compared dates",
+        "es": "Fechas comparadas",
+        "pt": "Datas comparadas"
+    },
     "compared_layer": {
         "en": "Compared layer",
         "es": "Capa comparada",
@@ -1799,6 +1804,11 @@
         "es": "Hectáreas por",
         "pt": "Hectares por"
     },
+    "hectares_by_zone": {
+        "en": "Hectares by zone",
+        "es": "Hectáreas por zona",
+        "pt": "Hectares por zona"
+    },
     "hectares_per_date": {
         "en": "Hectares per seeding date",
         "es": "Hectáreas por fecha de siembra",
@@ -1929,6 +1939,26 @@
         "es": "Columna identificadora en la capa de puntos:",
         "pt": "Coluna identificadora na camada de pontos de amostragem:"
     },
+    "image_date": {
+        "en": "Image date",
+        "es": "Fecha de imagen",
+        "pt": "Data da imagem"
+    },
+    "image_period": {
+        "en": "Image period",
+        "es": "Período de imágenes",
+        "pt": "Período das imagens"
+    },
+    "images_difference": {
+        "en": "Difference between {end} and {start}",
+        "es": "Diferencia entre {end} y {start}",
+        "pt": "Diferença entre {end} e {start}"
+    },
+    "images_mean": {
+        "en": "Mean of the images from {start} to {end}",
+        "es": "Promedio de imágenes del {start} al {end}",
+        "pt": "Média das imagens de {start} a {end}"
+    },
     "include": {
         "en": "Include",
         "es": "Incluir",
@@ -1943,6 +1973,21 @@
         "en": "Index",
         "es": "Índice",
         "pt": "Índice"
+    },
+    "index_by_zone": {
+        "en": "{index} by zone",
+        "es": "{index} por zona",
+        "pt": "{index} por zona"
+    },
+    "index_distribution_in_field": {
+        "en": "Distribution of {index} in the field",
+        "es": "Distribución de {index} en el lote",
+        "pt": "Distribuição de {index} no talhão"
+    },
+    "index_histogram_by_zone_caption": {
+        "en": "Hectares by value of the satellite image; the color is the zone they are in. Dashed lines: approximate cut between zones.",
+        "es": "Hectáreas según el valor de la imagen satelital; el color es la zona en la que están. Líneas cortadas: corte aproximado entre zonas.",
+        "pt": "Hectares conforme o valor da imagem de satélite; a cor é a zona em que estão. Linhas tracejadas: corte aproximado entre zonas."
     },
     "index_zones": {
         "en": "Index Zones",
@@ -2228,6 +2273,11 @@
         "en": "Layer Selection",
         "es": "Selección de Capa",
         "pt": "Seleção de Camada"
+    },
+    "layer_source": {
+        "en": "Source",
+        "es": "Origen",
+        "pt": "Origem"
     },
     "layer_to_compare": {
         "en": "Layer to compare",
@@ -3889,6 +3939,46 @@
         "es": "Análisis basado en satélites",
         "pt": "Análise baseada em satélites"
     },
+    "satellite_image": {
+        "en": "Satellite image",
+        "es": "Imagen satelital",
+        "pt": "Imagem de satélite"
+    },
+    "satellite_image_clouds": {
+        "en": "No satellite image: there are no cloud-free pixels on those dates.",
+        "es": "Sin imagen satelital: no hay píxeles sin nubes en esas fechas.",
+        "pt": "Sem imagem de satélite: não há pixels sem nuvens nessas datas."
+    },
+    "satellite_image_error": {
+        "en": "The satellite image could not be obtained.",
+        "es": "No se pudo obtener la imagen satelital.",
+        "pt": "Não foi possível obter a imagem de satélite."
+    },
+    "satellite_image_index": {
+        "en": "No satellite image: the index is not available for this sensor.",
+        "es": "Sin imagen satelital: el índice no está disponible para este sensor.",
+        "pt": "Sem imagem de satélite: o índice não está disponível para este sensor."
+    },
+    "satellite_image_no_date": {
+        "en": "No satellite image: the layer has no image date.",
+        "es": "Sin imagen satelital: la capa no tiene fecha de imagen.",
+        "pt": "Sem imagem de satélite: a camada não tem data de imagem."
+    },
+    "satellite_image_no_index": {
+        "en": "No satellite image: the layer doesn't say which index it uses.",
+        "es": "Sin imagen satelital: la capa no indica qué índice usa.",
+        "pt": "Sem imagem de satélite: a camada não indica qual índice usa."
+    },
+    "satellite_image_other_scale": {
+        "en": "The image's values don't match the ones stored in the layer.",
+        "es": "Los valores de la imagen no coinciden con los guardados en la capa.",
+        "pt": "Os valores da imagem não coincidem com os guardados na camada."
+    },
+    "satellite_image_sensor": {
+        "en": "No satellite image: it is only available for Sentinel-2 and Landsat.",
+        "es": "Sin imagen satelital: solo está disponible para Sentinel-2 y Landsat.",
+        "pt": "Sem imagem de satélite: só está disponível para Sentinel-2 e Landsat."
+    },
     "saturday": {
         "en": "Saturday",
         "es": "Sábado",
@@ -5509,9 +5599,24 @@
         "es": "Tipo de ambiente",
         "pt": "Tipo de ambiente"
     },
+    "zoned_area": {
+        "en": "Zoned area",
+        "es": "Superficie zonificada",
+        "pt": "Área zoneada"
+    },
     "zones": {
         "en": "Zones",
         "es": "Ambientes",
         "pt": "Ambientes"
+    },
+    "zones_count": {
+        "en": "Number of zones",
+        "es": "Cantidad de zonas",
+        "pt": "Quantidade de zonas"
+    },
+    "zones_map": {
+        "en": "Zones map",
+        "es": "Mapa de zonas",
+        "pt": "Mapa de zonas"
     }
 }
