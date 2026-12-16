@@ -3685,9 +3685,9 @@
         "pt": "em {a}"
     },
     "rain_source_error": {
-        "en": "CHIRPS could not be read: the mean of the models is shown.",
-        "es": "No se pudo leer CHIRPS: se muestra el promedio de modelos.",
-        "pt": "Não foi possível ler o CHIRPS: é mostrada a média dos modelos."
+        "en": "CHIRPS could not be read: rainfall is built from ERA5 and the mean of the models.",
+        "es": "No se pudo leer CHIRPS: la lluvia se arma con ERA5 y el promedio de modelos.",
+        "pt": "Não foi possível ler o CHIRPS: a chuva é calculada com ERA5 e a média dos modelos."
     },
     "rain_source_final": {
         "en": "CHIRPS v3",
