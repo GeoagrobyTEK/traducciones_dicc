@@ -3669,6 +3669,51 @@
         "es": "Lluvia",
         "pt": "Chuva"
     },
+    "rain_source": {
+        "en": "Source",
+        "es": "Fuente",
+        "pt": "Fonte"
+    },
+    "rain_source_daily": {
+        "en": "Daily rainfall",
+        "es": "Lluvia diaria",
+        "pt": "Chuva diária"
+    },
+    "rain_source_day": {
+        "en": "on {a}",
+        "es": "el {a}",
+        "pt": "em {a}"
+    },
+    "rain_source_error": {
+        "en": "CHIRPS could not be read: the mean of the models is shown.",
+        "es": "No se pudo leer CHIRPS: se muestra el promedio de modelos.",
+        "pt": "Não foi possível ler o CHIRPS: é mostrada a média dos modelos."
+    },
+    "rain_source_final": {
+        "en": "CHIRPS v3",
+        "es": "CHIRPS v3",
+        "pt": "CHIRPS v3"
+    },
+    "rain_source_imerg": {
+        "en": "IMERG (satellite)",
+        "es": "IMERG (satélite)",
+        "pt": "IMERG (satélite)"
+    },
+    "rain_source_model": {
+        "en": "mean of the models",
+        "es": "promedio de modelos",
+        "pt": "média dos modelos"
+    },
+    "rain_source_prelim": {
+        "en": "CHIRPS v3 preliminary",
+        "es": "CHIRPS v3 preliminar",
+        "pt": "CHIRPS v3 preliminar"
+    },
+    "rain_source_range": {
+        "en": "from {a} to {b}",
+        "es": "del {a} al {b}",
+        "pt": "de {a} a {b}"
+    },
     "range": {
         "en": "Range",
         "es": "Rango",
