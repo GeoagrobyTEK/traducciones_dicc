@@ -224,6 +224,11 @@
         "es": "Promedio",
         "pt": "Média"
     },
+    "average_index": {
+        "en": "Average index",
+        "es": "Índice promedio",
+        "pt": "Índice médio"
+    },
     "average_index_map": {
         "en": "Average Index Map",
         "es": "Mapa de Índice Promedio",
@@ -1358,6 +1363,11 @@
         "en": "Fields without crops",
         "es": "Lotes sin cultivos",
         "pt": "Lotes sem cultivos"
+    },
+    "fields_without_data": {
+        "en": "Fields without data",
+        "es": "Lotes sin datos",
+        "pt": "Lotes sem dados"
     },
     "fields_without_harvest_date": {
         "en": "Fields without harvest date",
@@ -2499,6 +2509,11 @@
         "es": "Desvío medio",
         "pt": "Desvio médio"
     },
+    "mean_index_by_field": {
+        "en": "Mean {index} by field",
+        "es": "{index} promedio por lote",
+        "pt": "{index} médio por lote"
+    },
     "mean_masculine": {
         "en": "Mean",
         "es": "Medio",
@@ -3093,6 +3108,16 @@
         "en": "Percentages must be between 0 and 100.",
         "es": "Los porcentajes deben estar entre 0 y 100.",
         "pt": "As porcentagens devem estar entre 0 e 100."
+    },
+    "percentile": {
+        "en": "Percentile {n}",
+        "es": "Percentil {n}",
+        "pt": "Percentil {n}"
+    },
+    "period_images": {
+        "en": "Images in the period",
+        "es": "Imágenes del período",
+        "pt": "Imagens do período"
     },
     "permanent_water": {
         "en": "Permanent water",
@@ -4814,6 +4839,11 @@
         "es": "Variabilidad por clase",
         "pt": "Variabilidade por classe"
     },
+    "variability_by_field": {
+        "en": "{index} variability by field",
+        "es": "Variabilidad de {index} por lote",
+        "pt": "Variabilidade de {index} por lote"
+    },
     "variability_explained": {
         "en": "Variability explained (η²)",
         "es": "Variabilidad explicada (η²)",
@@ -5418,6 +5448,11 @@
         "en": "Weekly accumulated precipitation:",
         "es": "Precipitaciones acumuladas semanalmente:",
         "pt": "Precipitações acumuladas semanalmente:"
+    },
+    "weighted_by_area": {
+        "en": "weighted by area",
+        "es": "ponderado por superficie",
+        "pt": "ponderado por superfície"
     },
     "weighted_production": {
         "en": "Weighted production",
