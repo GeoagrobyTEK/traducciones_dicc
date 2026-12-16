@@ -1994,6 +1994,11 @@
         "es": "Distribución de {index} en el lote",
         "pt": "Distribuição de {index} no talhão"
     },
+    "index_histogram_by_area_caption": {
+        "en": "Hectares by value of the satellite image; the color is the zone they are in.",
+        "es": "Hectáreas según el valor de la imagen satelital; el color es la zona en la que están.",
+        "pt": "Hectares conforme o valor da imagem de satélite; a cor é a zona em que estão."
+    },
     "index_histogram_by_zone_caption": {
         "en": "Hectares by value of the satellite image; the color is the zone they are in. Dashed lines: approximate cut between zones.",
         "es": "Hectáreas según el valor de la imagen satelital; el color es la zona en la que están. Líneas cortadas: corte aproximado entre zonas.",
@@ -2978,6 +2983,11 @@
         "en": "No significant differences between classes (p ≥ {alpha})",
         "es": "Sin diferencias significativas entre clases (p ≥ {alpha})",
         "pt": "Sem diferenças significativas entre classes (p ≥ {alpha})"
+    },
+    "note": {
+        "en": "Notes",
+        "es": "Notas",
+        "pt": "Notas"
     },
     "number_of_quantiles": {
         "en": "Number of quantiles",
@@ -5643,6 +5653,11 @@
         "en": "Zones",
         "es": "Ambientes",
         "pt": "Ambientes"
+    },
+    "zones_attribute": {
+        "en": "Zones by",
+        "es": "Zonas según",
+        "pt": "Zonas por"
     },
     "zones_count": {
         "en": "Number of zones",
