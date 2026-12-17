@@ -199,6 +199,11 @@
         "es": "De la siembra a la cosecha o el fin de ciclo de cada lote",
         "pt": "Da semeadura à colheita ou ao fim do ciclo de cada talhão"
     },
+    "area_ha": {
+        "en": "Area\n(ha)",
+        "es": "Superficie\n(ha)",
+        "pt": "Área\n(ha)"
+    },
     "area_under_curve": {
         "en": "Area under the curve",
         "es": "Área bajo la curva",
@@ -1644,6 +1649,11 @@
         "es": "Canadian Weather Service - Canadá",
         "pt": "Canadian Weather Service - Canadá"
     },
+    "general_dose": {
+        "en": "General field dose",
+        "es": "Dosis lote general",
+        "pt": "Dose talhão geral"
+    },
     "general_information": {
         "en": "General information",
         "es": "Información general",
@@ -2053,6 +2063,11 @@
         "en": "Images used",
         "es": "Imágenes usadas",
         "pt": "Imagens usadas"
+    },
+    "in_trials": {
+        "en": "in trials",
+        "es": "en ensayos",
+        "pt": "em ensaios"
     },
     "include": {
         "en": "Include",
@@ -2669,6 +2684,11 @@
         "es": "Mié",
         "pt": "Qua"
     },
+    "millions_of": {
+        "en": "millions of {unit}",
+        "es": "millones de {unit}",
+        "pt": "milhões de {unit}"
+    },
     "minimo": {
         "en": "Minimum",
         "es": "Mínimo",
@@ -3053,6 +3073,11 @@
         "en": "There are no visits for the filters selected in the sidebar.",
         "es": "No hay recorridas para los filtros seleccionados en el sidebar.",
         "pt": "Não há vistorias para os filtros selecionados na barra lateral."
+    },
+    "no_zone": {
+        "en": "No zone",
+        "es": "Sin zona",
+        "pt": "Sem zona"
     },
     "none_selected": {
         "en": "— (not selected) —",
@@ -3623,6 +3648,11 @@
         "en": "Platform Width",
         "es": "Ancho de Labor",
         "pt": "Largura da Plataforma"
+    },
+    "plots": {
+        "en": "Plots",
+        "es": "Parcelas",
+        "pt": "Parcelas"
     },
     "pod_filling_canola": {
         "en": "Flowering to Pod filling (BBCH 60–70)",
@@ -4339,6 +4369,16 @@
         "es": "Superficie (%)",
         "pt": "Área (%)"
     },
+    "share_of_input": {
+        "en": "% of the input's total",
+        "es": "% del total del insumo",
+        "pt": "% do total do insumo"
+    },
+    "share_of_total": {
+        "en": "% of total",
+        "es": "% del total",
+        "pt": "% do total"
+    },
     "shp_zip_warning": {
         "en": "No .shp or .geojson file found inside the ZIP.",
         "es": "No se encontró ningún .shp ni .geojson dentro del ZIP.",
@@ -4609,6 +4649,11 @@
         "es": "El lote",
         "pt": "O talhão"
     },
+    "thousands_of": {
+        "en": "thousands of {unit}",
+        "es": "miles de {unit}",
+        "pt": "milhares de {unit}"
+    },
     "thousands_of_seeds_per_ha": {
         "en": "thousands of seeds/ha",
         "es": "miles de sem/ha",
@@ -4673,6 +4718,11 @@
         "en": "Tolerance",
         "es": "Tolerancia",
         "pt": "Tolerância"
+    },
+    "tonnes": {
+        "en": "t",
+        "es": "tn",
+        "pt": "t"
     },
     "tooltip_raw": {
         "en": "The data used to create the graph was previously filtered using the cloud mask provided by the European Space Agency (ESA). This process ensures the elimination of data influenced by cloudiness, thus guaranteeing the precision and reliability of the results presented.",
@@ -4779,10 +4829,25 @@
         "es": "Curva de tendencia",
         "pt": "Curva de tendência"
     },
+    "trial_area": {
+        "en": "Trial area",
+        "es": "Superficie en ensayos",
+        "pt": "Área em ensaios"
+    },
+    "trial_dose": {
+        "en": "Trial dose",
+        "es": "Dosis ensayos",
+        "pt": "Dose ensaios"
+    },
     "trial_excluded": {
         "en": "Trial (excluded)",
         "es": "Ensayo (excluido)",
         "pt": "Ensaio (excluído)"
+    },
+    "trial_plots": {
+        "en": "Trial plots",
+        "es": "Parcelas de ensayo",
+        "pt": "Parcelas de ensaio"
     },
     "trial_points_excluded": {
         "en": "in trial polygons (excluded)",
@@ -5803,6 +5868,11 @@
         "en": "zone",
         "es": "ambiente",
         "pt": "ambiente"
+    },
+    "zone_column": {
+        "en": "Original zone",
+        "es": "Zona original",
+        "pt": "Zona original"
     },
     "zone_type": {
         "en": "Zone type",
