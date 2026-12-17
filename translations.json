@@ -4,6 +4,11 @@
         "es": "Una variable",
         "pt": "Uma variável"
     },
+    "above": {
+        "en": "Above",
+        "es": "Por encima",
+        "pt": "Acima"
+    },
     "accepted_area": {
         "en": "Accepted",
         "es": "Aceptada",
@@ -189,6 +194,16 @@
         "es": "Area",
         "pt": "Area"
     },
+    "area_from_sowing": {
+        "en": "From sowing to harvest or end of season in each field",
+        "es": "De la siembra a la cosecha o el fin de ciclo de cada lote",
+        "pt": "Da semeadura à colheita ou ao fim do ciclo de cada talhão"
+    },
+    "area_under_curve": {
+        "en": "Area under the curve",
+        "es": "Área bajo la curva",
+        "pt": "Área sob a curva"
+    },
     "area_within_field": {
         "en": "Area within field",
         "es": "Superficie dentro del lote",
@@ -268,6 +283,11 @@
         "en": "Maximum/Minimum Band",
         "es": "Banda Máximo/Mínimo",
         "pt": "Banda Máximo/Mínimo"
+    },
+    "below": {
+        "en": "Below",
+        "es": "Por debajo",
+        "pt": "Abaixo"
     },
     "benefit": {
         "en": "Benefit",
@@ -554,6 +574,11 @@
         "es": "Cultivo",
         "pt": "Cultura"
     },
+    "crop_average": {
+        "en": "Crop average",
+        "es": "Promedio del cultivo",
+        "pt": "Média da cultura"
+    },
     "crop_barley": {
         "en": "Barley",
         "es": "Cebada",
@@ -723,6 +748,11 @@
         "en": "Dashboards",
         "es": "Tableros",
         "pt": "Painéis"
+    },
+    "data": {
+        "en": "Data",
+        "es": "Datos",
+        "pt": "Dados"
     },
     "data_by_sample": {
         "en": "Data by sample",
@@ -1349,6 +1379,11 @@
         "es": "Ofrece una visión detallada de planes de siembra (lotes, cultivos, híbrido/variedad y fecha de siembra) registrados en la capa “Lotes” de la plataforma 360. Facilita el seguimiento del progreso de labores de siembra mediante el análisis de fechas de siembra.",
         "pt": "Oferece uma visão detalhada dos planos de semeadura (talhões, culturas, híbrido/variedade e data de semeadura) registrados na camada “Talhões” da plataforma 360. Facilita o acompanhamento do progresso das atividades de semeadura por meio da análise das datas de semeadura."
     },
+    "fields_just_sown": {
+        "en": "Fields just sown",
+        "es": "Lotes recién sembrados",
+        "pt": "Talhões recém-semeados"
+    },
     "fields_to_analyze": {
         "en": "Fields to analyze",
         "es": "Lotes a analizar",
@@ -1709,6 +1744,11 @@
         "es": "Agrupar",
         "pt": "Agrupar"
     },
+    "group_area": {
+        "en": "average area {area} ({difference} vs. crop)",
+        "es": "área promedio {area} ({difference} vs. cultivo)",
+        "pt": "área média {area} ({difference} vs. cultura)"
+    },
     "group_color": {
         "en": "Group by color",
         "es": "Agrupar por color",
@@ -1718,6 +1758,11 @@
         "en": "Grouping selector",
         "es": "Selector de agrupamiento",
         "pt": "Seletor de agrupamento"
+    },
+    "harvest": {
+        "en": "Harvest",
+        "es": "Cosecha",
+        "pt": "Colheita"
     },
     "harvest_coverage": {
         "en": "Harvest coverage by class",
@@ -2334,6 +2379,11 @@
         "es": "Subí el archivo que contiene los datos a interpolar",
         "pt": "Envie o arquivo que contém os dados para interpolar"
     },
+    "location": {
+        "en": "Location",
+        "es": "Ubicación",
+        "pt": "Localização"
+    },
     "logout": {
         "en": "Logout",
         "es": "Cerrar Sesión",
@@ -2478,6 +2528,11 @@
         "en": "Maximum area to clean (ha)",
         "es": "Superficie máxima a limpiar (ha)",
         "pt": "Área máxima a limpar (ha)"
+    },
+    "max_date": {
+        "en": "Max. on",
+        "es": "Fecha máx.",
+        "pt": "Data máx."
     },
     "max_value_must_be_greater": {
         "en": "The maximum value must be greater than the minimum. Adjust it before continuing.",
@@ -3058,6 +3113,11 @@
         "en": "Operator",
         "es": "Operador",
         "pt": "Operador"
+    },
+    "other_fields": {
+        "en": "The other fields",
+        "es": "Los demás lotes",
+        "pt": "Os demais talhões"
     },
     "others": {
         "en": "Others",
@@ -4029,6 +4089,11 @@
         "es": "Campaña",
         "pt": "Safra"
     },
+    "season_end": {
+        "en": "Season end",
+        "es": "Fin ciclo",
+        "pt": "Fim ciclo"
+    },
     "seasonal_water": {
         "en": "Seasonal water",
         "es": "Agua estacional",
@@ -4193,6 +4258,21 @@
         "en": "Time series of ET0 and VPD",
         "es": "Serie temporal de ET0 y VPD",
         "pt": "Série temporal de ET0 e VPD"
+    },
+    "series_and_heatmap": {
+        "en": "{index} series and heatmap",
+        "es": "Serie de {index} y mapa de calor",
+        "pt": "Série de {index} e mapa de calor"
+    },
+    "series_period": {
+        "en": "Series",
+        "es": "Serie",
+        "pt": "Série"
+    },
+    "series_period_value": {
+        "en": "From {start} (first sowing) to {end}",
+        "es": "Del {start} (primera siembra) al {end}",
+        "pt": "De {start} (primeira semeadura) a {end}"
     },
     "share_by_quality": {
         "en": "Share by quality",
@@ -4399,6 +4479,11 @@
         "es": "Tormenta",
         "pt": "Tempestade"
     },
+    "summary_by_field": {
+        "en": "Summary by field",
+        "es": "Resumen por lote",
+        "pt": "Resumo por talhão"
+    },
     "summary_not_available": {
         "en": "No summary is available.",
         "es": "No hay resumen disponible.",
@@ -4463,6 +4548,11 @@
         "en": "Text to search within",
         "es": "Texto a buscar dentro de",
         "pt": "Texto a procurar dentro de"
+    },
+    "the_field": {
+        "en": "The field",
+        "es": "El lote",
+        "pt": "O talhão"
     },
     "thousands_of_seeds_per_ha": {
         "en": "thousands of seeds/ha",
@@ -4774,6 +4864,11 @@
         "es": "Sin nombre",
         "pt": "Sem nome"
     },
+    "until": {
+        "en": "Until",
+        "es": "Hasta",
+        "pt": "Até"
+    },
     "upper_fence": {
         "en": "Upper fence",
         "es": "Límite superior",
@@ -4933,6 +5028,16 @@
         "en": "Field Visits",
         "es": "Recorridas",
         "pt": "Vistorias"
+    },
+    "vs_crop": {
+        "en": "vs. crop",
+        "es": "vs. cultivo",
+        "pt": "vs. cultura"
+    },
+    "vs_hybrid": {
+        "en": "vs. hybrid/var.",
+        "es": "vs. híbrido/var.",
+        "pt": "vs. híbrido/var."
     },
     "warning_datasync_manual_import_layers": {
         "en": "These layers could not be imported into 360. Please download them and import them manually via datasync:",
@@ -5528,6 +5633,11 @@
         "en": "W",
         "es": "O",
         "pt": "O"
+    },
+    "without_hybrid": {
+        "en": "No hybrid/variety",
+        "es": "Sin híbrido/variedad",
+        "pt": "Sem híbrido/variedade"
     },
     "without_zone": {
         "en": "Without zone",
