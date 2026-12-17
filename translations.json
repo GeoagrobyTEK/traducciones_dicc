@@ -394,6 +394,11 @@
         "es": "Clases",
         "pt": "Classes"
     },
+    "classes_count": {
+        "en": "Number of classes",
+        "es": "Cantidad de clases",
+        "pt": "Quantidade de classes"
+    },
     "classes_with_single_polygon": {
         "en": "Classes with a single polygon",
         "es": "Clases con un solo polígono",
@@ -413,6 +418,11 @@
         "en": "Clear",
         "es": "Despejado",
         "pt": "Limpo"
+    },
+    "clouds": {
+        "en": "Clouds",
+        "es": "Nubes",
+        "pt": "Nuvens"
     },
     "cloudy": {
         "en": "Cloudy",
@@ -729,6 +739,11 @@
         "es": "Valores diarios",
         "pt": "Valores diários"
     },
+    "das": {
+        "en": "DAS",
+        "es": "dds",
+        "pt": "DAS"
+    },
     "dashboard_benchmarking_description": {
         "en": "Allows performing an evolutionary and comparative analysis of plots uploaded to the 360 platform, using the NDVI index as a source.",
         "es": "Permite hacer un análisis evolutivo y comparativo de lotes cargados en la plataforma 360, tomando como fuente el índice NDVI.",
@@ -833,6 +848,11 @@
         "en": "The maximum range allowed is 365 days.",
         "es": "El rango máximo permitido es de 365 días.",
         "pt": "O intervalo máximo permitido é de 365 dias."
+    },
+    "dates_without_image": {
+        "en": "Dates without image",
+        "es": "Fechas sin imagen",
+        "pt": "Datas sem imagem"
     },
     "datos_interpolar": {
         "en": "Data to interpolate",
@@ -1859,6 +1879,11 @@
         "es": "Hectáreas por",
         "pt": "Hectares por"
     },
+    "hectares_by_class": {
+        "en": "Hectares by class",
+        "es": "Hectáreas por clase",
+        "pt": "Hectares por classe"
+    },
     "hectares_by_zone": {
         "en": "Hectares by zone",
         "es": "Hectáreas por zona",
@@ -2004,6 +2029,11 @@
         "es": "Período de imágenes",
         "pt": "Período das imagens"
     },
+    "images": {
+        "en": "Images",
+        "es": "Imágenes",
+        "pt": "Imagens"
+    },
     "images_difference": {
         "en": "Difference between {end} and {start}",
         "es": "Diferencia entre {end} y {start}",
@@ -2013,6 +2043,16 @@
         "en": "Mean of the images from {start} to {end}",
         "es": "Promedio de imágenes del {start} al {end}",
         "pt": "Média das imagens de {start} a {end}"
+    },
+    "images_of_clear": {
+        "en": "{shown} of {clear} cloud-free",
+        "es": "{shown} de {clear} sin nubes",
+        "pt": "{shown} de {clear} sem nuvens"
+    },
+    "images_used": {
+        "en": "Images used",
+        "es": "Imágenes usadas",
+        "pt": "Imagens usadas"
     },
     "include": {
         "en": "Include",
@@ -2028,6 +2068,11 @@
         "en": "Index",
         "es": "Índice",
         "pt": "Índice"
+    },
+    "index_by_class": {
+        "en": "{index} by class",
+        "es": "{index} por clase",
+        "pt": "{index} por classe"
     },
     "index_by_zone": {
         "en": "{index} by zone",
@@ -2578,6 +2623,11 @@
         "en": "Mean",
         "es": "Medio",
         "pt": "Média"
+    },
+    "mean_of_images": {
+        "en": "Mean of the {n} images",
+        "es": "Promedio de las {n} imágenes",
+        "pt": "Média das {n} imagens"
     },
     "mean_yield_by_class": {
         "en": "Mean yield by class",
@@ -3183,6 +3233,11 @@
         "en": "Percentile {n}",
         "es": "Percentil {n}",
         "pt": "Percentil {n}"
+    },
+    "percentile_scale": {
+        "en": "{index} - Percentile {low} - {high} scale",
+        "es": "{index} - Escala percentil {low} - {high}",
+        "pt": "{index} - Escala percentil {low} - {high}"
     },
     "period_images": {
         "en": "Images in the period",
