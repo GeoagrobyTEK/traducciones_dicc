@@ -372,7 +372,7 @@
     "class": {
         "en": "Class",
         "es": "Clases",
-        "pt": "Lições"
+        "pt": "Classes"
     },
     "class_area": {
         "en": "Area",
@@ -416,7 +416,7 @@
     },
     "cleaning_option": {
         "en": "Statistical cleaning by the Savitzky–Golay method",
-        "es": "Limpieza estadistica por el método Savitzky–Golay ",
+        "es": "Limpieza estadística por el método Savitzky–Golay",
         "pt": "Limpeza estatística pelo método Savitzky–Golay"
     },
     "clear": {
@@ -433,6 +433,11 @@
         "en": "Cloudy",
         "es": "Nublado",
         "pt": "Nublado"
+    },
+    "cluster": {
+        "en": "Cluster",
+        "es": "Clúster",
+        "pt": "Cluster"
     },
     "coef_de_var": {
         "en": "Coef. of Var.",
@@ -1732,7 +1737,7 @@
     "grain_filling_corn": {
         "en": "Grain filling (R2 to R5)",
         "es": "Llenado de granos (R2 a R5)",
-        "pt": " enchimento de grãos (R2 a R5)"
+        "pt": "Enchimento de grãos (R2 a R5)"
     },
     "grain_filling_sorghum": {
         "en": "Grain filling",
@@ -1872,7 +1877,7 @@
     "heatmap_title": {
         "en": "Annual water detections by field",
         "es": "Cantidad anual de detecciones de agua en superficie por lote",
-        "pt": "Quantidade anual de detecções de agua na superfície por lote"
+        "pt": "Quantidade anual de detecções de água na superfície por lote"
     },
     "heatmap_yield": {
         "en": "Heatmap by Yield",
@@ -2525,7 +2530,7 @@
         "pt": "O mapa apresenta os pixels onde a presença de água superficial foi detectada pelo menos uma vez durante o período coberto pelo banco de dados."
     },
     "map_select_fields": {
-        "en": "Map of Selected FIelds",
+        "en": "Map of Selected Fields",
         "es": "Mapa de Lotes Seleccionados",
         "pt": "Mapa dos Lotes Selecionados"
     },
@@ -2881,7 +2886,7 @@
     },
     "ndvi_heatmap": {
         "en": "NDVI Heatmap",
-        "es": "Heatmap de NDVI ",
+        "es": "Heatmap de NDVI",
         "pt": "Heatmap NDVI"
     },
     "ndvi_integral": {
@@ -4047,7 +4052,7 @@
     "remaining_time": {
         "en": "Approximate remaining time: ",
         "es": "Tiempo restante aproximado: ",
-        "pt": "Tempo restante aproximado"
+        "pt": "Tempo restante aproximado: "
     },
     "remove_outliers_variable": {
         "en": "Remove extreme outliers (±3σ) for this variable",
@@ -5197,7 +5202,7 @@
     "water_classes": {
         "en": "Water classes",
         "es": "Clases de agua",
-        "pt": "Classes de agua"
+        "pt": "Classes de água"
     },
     "water_detected": {
         "en": "Water detected",
@@ -5797,7 +5802,7 @@
     "yield": {
         "en": "Yield",
         "es": "Rinde",
-        "pt": "Colheita"
+        "pt": "Rendimento"
     },
     "yield_2": {
         "en": "Yield",
@@ -5857,7 +5862,7 @@
     "yield_scale": {
         "en": "Yield from scale",
         "es": "Rinde de balanza",
-        "pt": "Rendimento com scala"
+        "pt": "Rendimento de balança"
     },
     "zone": {
         "en": "Zone",
