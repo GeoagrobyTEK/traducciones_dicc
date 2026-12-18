@@ -195,9 +195,9 @@
         "pt": "Area"
     },
     "area_from_sowing": {
-        "en": "From sowing to harvest or end of season in each field",
-        "es": "De la siembra a la cosecha o el fin de ciclo de cada lote",
-        "pt": "Da semeadura à colheita ou ao fim do ciclo de cada talhão"
+        "en": "From sowing to harvest, end of season or end date in each field",
+        "es": "De la siembra a la cosecha, el fin de ciclo o la fecha final de cada lote",
+        "pt": "Da semeadura à colheita, ao fim do ciclo ou à data final de cada talhão"
     },
     "area_ha": {
         "en": "Area\n(ha)",
