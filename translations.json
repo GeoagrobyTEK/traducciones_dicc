@@ -1579,6 +1579,11 @@
         "es": "mm/h",
         "pt": "mm/h"
     },
+    "forecast_chart_model_range": {
+        "en": "models: {a}–{b} mm",
+        "es": "modelos: {a}–{b} mm",
+        "pt": "modelos: {a}–{b} mm"
+    },
     "forecast_chart_presion": {
         "en": "{v} hPa",
         "es": "{v} hPa",
