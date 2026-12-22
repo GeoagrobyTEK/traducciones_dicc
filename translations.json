@@ -4549,10 +4549,20 @@
         "es": "Mínima medida (SMN)",
         "pt": "Mínima medida (SMN)"
     },
+    "smn_station_model": {
+        "en": "SMN (measured at the nearest station)",
+        "es": "SMN (medido en la estación más cercana)",
+        "pt": "SMN (medido na estação mais próxima)"
+    },
     "smn_station_name": {
         "en": "Dotted lines: measured at the SMN station {n}, {km} km from the farm and {m} m above sea level.",
         "es": "Líneas punteadas: medido en la estación {n} del SMN, a {km} km del establecimiento y {m} m de altura.",
         "pt": "Linhas pontilhadas: medido na estação {n} do SMN, a {km} km do estabelecimento e {m} m de altitude."
+    },
+    "smn_station_no_dates": {
+        "en": "No SMN station within {km} km has data for these dates.",
+        "es": "Ninguna estación del SMN a menos de {km} km tiene datos para estas fechas.",
+        "pt": "Nenhuma estação do SMN a menos de {km} km tem dados para estas datas."
     },
     "smn_station_none": {
         "en": "No SMN station within {km} km has data for these dates (only the last 365 days are available).",
