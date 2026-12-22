@@ -3899,6 +3899,126 @@
         "es": "R5 a R7 (Madurez)",
         "pt": "R5 até R7 (Maturação)"
     },
+    "radar_sat_directions": {
+        "en": "N,NE,E,SE,S,SW,W,NW",
+        "es": "N,NE,E,SE,S,SO,O,NO",
+        "pt": "N,NE,L,SE,S,SO,O,NO"
+    },
+    "radar_sat_error_radar": {
+        "en": "The radar is not available right now. Please try again in a few minutes.",
+        "es": "El radar no está disponible en este momento. Probá de nuevo en unos minutos.",
+        "pt": "O radar não está disponível no momento. Tente novamente em alguns minutos."
+    },
+    "radar_sat_error_satellite": {
+        "en": "The satellite is not available right now. Please try again in a few minutes.",
+        "es": "El satélite no está disponible en este momento. Probá de nuevo en unos minutos.",
+        "pt": "O satélite não está disponível no momento. Tente novamente em alguns minutos."
+    },
+    "radar_sat_geocolor": {
+        "en": "natural color",
+        "es": "color natural",
+        "pt": "cor natural"
+    },
+    "radar_sat_hail": {
+        "en": "probable hail",
+        "es": "probable granizo",
+        "pt": "provável granizo"
+    },
+    "radar_sat_heavy": {
+        "en": "heavy rain",
+        "es": "lluvia fuerte",
+        "pt": "chuva forte"
+    },
+    "radar_sat_infrared": {
+        "en": "infrared",
+        "es": "infrarrojo",
+        "pt": "infravermelho"
+    },
+    "radar_sat_light": {
+        "en": "light rain",
+        "es": "lluvia débil",
+        "pt": "chuva fraca"
+    },
+    "radar_sat_loading": {
+        "en": "Loading radar and satellite...",
+        "es": "Cargando radar y satélite...",
+        "pt": "Carregando radar e satélite..."
+    },
+    "radar_sat_max_echo": {
+        "en": "Strongest echo within {r} km: {v} dBZ ({i})",
+        "es": "Eco máximo a menos de {r} km: {v} dBZ ({i})",
+        "pt": "Eco máximo a menos de {r} km: {v} dBZ ({i})"
+    },
+    "radar_sat_moderate": {
+        "en": "moderate rain",
+        "es": "lluvia moderada",
+        "pt": "chuva moderada"
+    },
+    "radar_sat_no_echo": {
+        "en": "No echoes within {r} km",
+        "es": "Sin ecos a menos de {r} km",
+        "pt": "Sem ecos a menos de {r} km"
+    },
+    "radar_sat_no_satellite": {
+        "en": "No satellite",
+        "es": "Sin satélite",
+        "pt": "Sem satélite"
+    },
+    "radar_sat_no_strong": {
+        "en": "No strong echoes (≥ {d} dBZ) on the map",
+        "es": "Sin ecos fuertes (≥ {d} dBZ) en el mapa",
+        "pt": "Sem ecos fortes (≥ {d} dBZ) no mapa"
+    },
+    "radar_sat_note": {
+        "en": "The radar measures reflectivity (dBZ), not millimeters. Near each radar, some echoes may be terrain, birds or insects. The dashed circles are the range of the radars that see the farm.",
+        "es": "El radar mide reflectividad (dBZ), no milímetros. Cerca de cada radar algunos ecos pueden ser del terreno, aves o insectos. Los círculos punteados son el alcance de los radares que ven el establecimiento.",
+        "pt": "O radar mede refletividade (dBZ), não milímetros. Perto de cada radar, alguns ecos podem ser do terreno, aves ou insetos. Os círculos tracejados são o alcance dos radares que veem o estabelecimento."
+    },
+    "radar_sat_note_satellite": {
+        "en": "In infrared, colored cloud tops are the coldest and highest: they indicate the strongest storms.",
+        "es": "En infrarrojo, los topes de nube con color son los más fríos y altos: indican las tormentas más intensas.",
+        "pt": "No infravermelho, os topos de nuvem coloridos são os mais frios e altos: indicam as tempestades mais intensas."
+    },
+    "radar_sat_out_of_range": {
+        "en": "Out of range of the Argentine radars: only the satellite is shown.",
+        "es": "Fuera del alcance de los radares argentinos: se muestra solo el satélite.",
+        "pt": "Fora do alcance dos radares argentinos: mostra-se apenas o satélite."
+    },
+    "radar_sat_pause": {
+        "en": "Pause",
+        "es": "Pausar",
+        "pt": "Pausar"
+    },
+    "radar_sat_play": {
+        "en": "Play",
+        "es": "Reproducir",
+        "pt": "Reproduzir"
+    },
+    "radar_sat_radar": {
+        "en": "Radar",
+        "es": "Radar",
+        "pt": "Radar"
+    },
+    "radar_sat_satellite": {
+        "en": "Satellite",
+        "es": "Satélite",
+        "pt": "Satélite"
+    },
+    "radar_sat_strong": {
+        "en": "Nearest strong echo (≥ {d} dBZ): {km} km to the {dir}",
+        "es": "Eco fuerte más cercano (≥ {d} dBZ): a {km} km al {dir}",
+        "pt": "Eco forte mais próximo (≥ {d} dBZ): a {km} km a {dir}"
+    },
+    "radar_sat_tab": {
+        "en": "Radar and satellite",
+        "es": "Radar y satélite",
+        "pt": "Radar e satélite"
+    },
+    "radar_sat_weak": {
+        "en": "very weak",
+        "es": "muy débil",
+        "pt": "muito fraco"
+    },
     "rain": {
         "en": "Rain",
         "es": "Lluvia",
