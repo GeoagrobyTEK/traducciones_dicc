@@ -4519,6 +4519,36 @@
         "es": "Significativa",
         "pt": "Significativa"
     },
+    "smn_station_error": {
+        "en": "The SMN station data could not be read right now.",
+        "es": "No se pudieron leer los datos de la estación del SMN en este momento.",
+        "pt": "Não foi possível ler os dados da estação do SMN no momento."
+    },
+    "smn_station_max": {
+        "en": "Measured maximum (SMN)",
+        "es": "Máxima medida (SMN)",
+        "pt": "Máxima medida (SMN)"
+    },
+    "smn_station_min": {
+        "en": "Measured minimum (SMN)",
+        "es": "Mínima medida (SMN)",
+        "pt": "Mínima medida (SMN)"
+    },
+    "smn_station_name": {
+        "en": "Dotted lines: measured at the SMN station {n}, {km} km from the farm and {m} m above sea level.",
+        "es": "Líneas punteadas: medido en la estación {n} del SMN, a {km} km del establecimiento y {m} m de altura.",
+        "pt": "Linhas pontilhadas: medido na estação {n} do SMN, a {km} km do estabelecimento e {m} m de altitude."
+    },
+    "smn_station_none": {
+        "en": "No SMN station within {km} km has data for these dates (only the last 365 days are available).",
+        "es": "Ninguna estación del SMN a menos de {km} km tiene datos para estas fechas (solo están disponibles los últimos 365 días).",
+        "pt": "Nenhuma estação do SMN a menos de {km} km tem dados para estas datas (só estão disponíveis os últimos 365 dias)."
+    },
+    "smn_station_summary": {
+        "en": "Mean difference of the models from the measured values: minimum {min} °C, maximum {max} °C. Days with a minimum below {t} °C: {a} measured, {b} according to the models (out of {d} days compared).",
+        "es": "Diferencia media de los modelos con lo medido: mínima {min} °C, máxima {max} °C. Días con mínima menor a {t} °C: {a} medidos, {b} según los modelos (sobre {d} días comparados).",
+        "pt": "Diferença média dos modelos em relação ao medido: mínima {min} °C, máxima {max} °C. Dias com mínima abaixo de {t} °C: {a} medidos, {b} segundo os modelos (em {d} dias comparados)."
+    },
     "smoothing": {
         "en": "Smoothing",
         "es": "Suavizado",
