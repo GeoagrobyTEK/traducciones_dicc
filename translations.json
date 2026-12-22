@@ -3899,6 +3899,11 @@
         "es": "R5 a R7 (Madurez)",
         "pt": "R5 até R7 (Maturação)"
     },
+    "radar_sat_cold_tops": {
+        "en": "Cloud tops: higher and colder →",
+        "es": "Topes de nube: más altos y fríos →",
+        "pt": "Topos de nuvem: mais altos e frios →"
+    },
     "radar_sat_directions": {
         "en": "N,NE,E,SE,S,SW,W,NW",
         "es": "N,NE,E,SE,S,SO,O,NO",
@@ -3980,9 +3985,9 @@
         "pt": "O radar mede refletividade (dBZ), não milímetros. Perto de cada radar, alguns ecos podem ser do terreno, aves ou insetos. Os círculos tracejados são o alcance dos radares que veem o estabelecimento."
     },
     "radar_sat_note_estimated": {
-        "en": "The \"Estimated\" frames move the last radar image as the echoes were moving: they do not foresee storms that form, grow or fade, and beyond 30 minutes they are only a guide.",
-        "es": "Los cuadros \"Estimado\" mueven la última imagen del radar según venían avanzando los ecos: no anticipan tormentas que se forman, crecen o se disipan, y después de los 30 minutos son solo orientativos.",
-        "pt": "Os quadros \"Estimado\" movem a última imagem do radar conforme os ecos vinham avançando: não antecipam tempestades que se formam, crescem ou se dissipam, e depois de 30 minutos são apenas uma orientação."
+        "en": "The \"Estimated\" frames move the last radar and infrared images as the echoes and clouds were moving: they do not foresee storms that form, grow or fade, and beyond 30 minutes they are only a guide.",
+        "es": "Los cuadros \"Estimado\" mueven la última imagen del radar y del infrarrojo según venían avanzando los ecos y las nubes: no anticipan tormentas que se forman, crecen o se disipan, y después de los 30 minutos son solo orientativos.",
+        "pt": "Os quadros \"Estimado\" movem a última imagem do radar e do infravermelho conforme os ecos e as nuvens vinham avançando: não antecipam tempestades que se formam, crescem ou se dissipam, e depois de 30 minutos são apenas uma orientação."
     },
     "radar_sat_note_satellite": {
         "en": "In infrared, colored cloud tops are the coldest and highest: they indicate the strongest storms.",
