@@ -3595,9 +3595,9 @@
         "pt": "normal"
     },
     "phenology_rain_note": {
-        "en": "Rain in the critical period: without «≈», recorded rain; with «≈», normal rain for those dates (middle third of {ini}–{fin}, ERA5: 1 in 3 years falls below and 1 in 3 above). It is not a forecast.",
-        "es": "Lluvia en el período crítico: sin «≈», lluvia registrada; con «≈», lluvia normal para esas fechas (tercil central de {ini}–{fin}, ERA5: 1 de cada 3 años cae por debajo y 1 de cada 3 por encima). No es un pronóstico.",
-        "pt": "Chuva no período crítico: sem «≈», chuva registrada; com «≈», chuva normal para essas datas (tercil central de {ini}–{fin}, ERA5: 1 em cada 3 anos fica abaixo e 1 em cada 3 acima). Não é uma previsão."
+        "en": "Rain in the critical period: without «≈», recorded rain; with «≈», normal rain for those dates (middle third of {ini}–{fin}, ERA5 + CHIRPS: 1 in 3 years falls below and 1 in 3 above). It is not a forecast.",
+        "es": "Lluvia en el período crítico: sin «≈», lluvia registrada; con «≈», lluvia normal para esas fechas (tercil central de {ini}–{fin}, ERA5 + CHIRPS: 1 de cada 3 años cae por debajo y 1 de cada 3 por encima). No es un pronóstico.",
+        "pt": "Chuva no período crítico: sem «≈», chuva registrada; com «≈», chuva normal para essas datas (tercil central de {ini}–{fin}, ERA5 + CHIRPS: 1 em cada 3 anos fica abaixo e 1 em cada 3 acima). Não é uma previsão."
     },
     "phenology_rain_pc": {
         "en": "Rain in the critical period (mm)",
