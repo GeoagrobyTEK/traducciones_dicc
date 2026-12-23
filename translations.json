@@ -3934,6 +3934,16 @@
         "es": "color natural",
         "pt": "cor natural"
     },
+    "radar_sat_gif": {
+        "en": "Download GIF",
+        "es": "Descargar GIF",
+        "pt": "Baixar GIF"
+    },
+    "radar_sat_gif_error": {
+        "en": "The GIF could not be created",
+        "es": "No se pudo crear el GIF",
+        "pt": "Não foi possível criar o GIF"
+    },
     "radar_sat_hail": {
         "en": "probable hail",
         "es": "probable granizo",
