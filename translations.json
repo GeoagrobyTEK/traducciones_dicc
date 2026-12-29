@@ -9,6 +9,16 @@
         "es": "Por encima",
         "pt": "Acima"
     },
+    "absorb_patches": {
+        "en": "Absorb patches up to (m²)",
+        "es": "Absorber manchas de hasta (m²)",
+        "pt": "Absorver manchas de até (m²)"
+    },
+    "absorb_patches_help": {
+        "en": "Every patch of this size or smaller joins the neighbouring zone it shares the most border with; 0 = no absorption. If greater than 0, one majority smoothing pass is done first: each cell takes the majority zone of its 3 × 3 neighbourhood. A full cell measures {area} m².",
+        "es": "Cada mancha de este tamaño o más chica se une al ambiente vecino con el que comparte más borde; 0 = sin absorción. Si es mayor que 0, antes se hace una pasada de suavizado por mayoría: cada celda toma el ambiente mayoritario de su entorno de 3 × 3. Una celda completa mide {area} m².",
+        "pt": "Cada mancha deste tamanho ou menor se une ao ambiente vizinho com o qual compartilha mais borda; 0 = sem absorção. Se for maior que 0, antes é feita uma passagem de suavização por maioria: cada célula assume o ambiente majoritário da sua vizinhança 3 × 3. Uma célula completa mede {area} m²."
+    },
     "accepted_area": {
         "en": "Accepted",
         "es": "Aceptada",
@@ -69,6 +79,16 @@
         "es": "El valor indicado representa, en términos porcentuales, la proporción de la superficie del lote en la que se ha detectado la presencia de agua en superficie.",
         "pt": "O valor indicado representa, em termos percentuais, a proporção da área do lote onde foi detectada a presença de água na superfície."
     },
+    "already_loaded": {
+        "en": "Already loaded: generate the polygons again for another upload.",
+        "es": "Ya se cargó: generá los polígonos de nuevo para otra carga.",
+        "pt": "Já foi carregado: gere os polígonos novamente para outro envio."
+    },
+    "alternative_not_eligible": {
+        "en": "This alternative does not meet the recommendation criteria: {reasons}.",
+        "es": "Esta alternativa no cumple los criterios de recomendación: {reasons}.",
+        "pt": "Esta alternativa não atende aos critérios de recomendação: {reasons}."
+    },
     "altimetry": {
         "en": "Altimetry",
         "es": "Altimetría",
@@ -78,6 +98,26 @@
         "en": "Allows creating altimetry maps based on the SRTM (Shuttle Radar Topography Mission) Digital Elevation Model",
         "es": "Permite crear mapas de altimetría, basados en el Modelo Digital de Elevación SRTM (Shuttle Radar Topography Mission).",
         "pt": "Permite criar mapas de altimetria, com base no Modelo Digital de Elevação SRTM (Shuttle Radar Topography Mission)."
+    },
+    "altitude": {
+        "en": "Altitude",
+        "es": "Altitud",
+        "pt": "Altitude"
+    },
+    "ambientaciones": {
+        "en": "Agricultural management zones",
+        "es": "Ambientaciones agrícolas",
+        "pt": "Zonas de manejo agrícola"
+    },
+    "ambientaciones_descripcion_apps": {
+        "en": "Combine continuous variables from different layers and seasons to generate management zones using interpolation, spatial PCA and Fuzzy C-Means clustering.",
+        "es": "Integrá variables continuas de distintas capas y campañas para generar ambientes mediante interpolación, PCA espacial y clasificación Fuzzy C-Means.",
+        "pt": "Combine variáveis contínuas de diferentes camadas e safras para gerar zonas de manejo com interpolação, PCA espacial e classificação Fuzzy C-Means."
+    },
+    "ambiguous_columns": {
+        "en": "Ambiguous match: {columns}",
+        "es": "Asignación ambigua: {columns}",
+        "pt": "Associação ambígua: {columns}"
     },
     "amendment": {
         "en": "Amendment",
@@ -103,6 +143,11 @@
         "en": "Analysis of the interaction between variables",
         "es": "Analisis de la intereaccion entre variables",
         "pt": "Análise da interação entre variáveis"
+    },
+    "and": {
+        "en": "and",
+        "es": "y",
+        "pt": "e"
     },
     "annual_distribution": {
         "en": "Annual distribution of detections of surface with water presence",
@@ -204,6 +249,11 @@
         "es": "Superficie\n(ha)",
         "pt": "Área\n(ha)"
     },
+    "area_subarea": {
+        "en": "Area / Subarea",
+        "es": "Área / Subárea",
+        "pt": "Área / Subárea"
+    },
     "area_under_curve": {
         "en": "Area under the curve",
         "es": "Área bajo la curva",
@@ -213,6 +263,11 @@
         "en": "Area within field",
         "es": "Superficie dentro del lote",
         "pt": "Área dentro do talhão"
+    },
+    "ari_help": {
+        "en": "Agreement between runs: 1 = always the same result.",
+        "es": "Coincidencia entre inicios: 1 = siempre el mismo resultado.",
+        "pt": "Concordância entre inicializações: 1 = sempre o mesmo resultado."
     },
     "atmospheric_demand": {
         "en": "Atmospheric demand",
@@ -238,6 +293,16 @@
         "en": "Available images",
         "es": "Imágenes disponibles",
         "pt": "Imagens disponíveis"
+    },
+    "available_layers": {
+        "en": "Available layers for {field}",
+        "es": "Capas disponibles para {field}",
+        "pt": "Camadas disponíveis para {field}"
+    },
+    "available_layers_help": {
+        "en": "Productivity, yield and sowing maps from every season of the workspace that overlap the field; yield maps only with more than {overlap}% overlap.",
+        "es": "Mapas de productividad, rinde y siembra de todas las campañas del espacio de trabajo que se superponen con el lote; las de rinde, con más de {overlap} % de superposición.",
+        "pt": "Mapas de produtividade, rendimento e semeadura de todas as safras do espaço de trabalho que se sobrepõem ao talhão; os de rendimento, com mais de {overlap}% de sobreposição."
     },
     "average": {
         "en": "Average",
@@ -284,6 +349,11 @@
         "es": "Rinde Medio Húmedo",
         "pt": "Rendimento Médio Úmido"
     },
+    "axis_variance": {
+        "en": "Axis variance",
+        "es": "Varianza del eje",
+        "pt": "Variância do eixo"
+    },
     "band_max_min": {
         "en": "Maximum/Minimum Band",
         "es": "Banda Máximo/Mínimo",
@@ -303,6 +373,21 @@
         "en": "V6 to Flower Bud",
         "es": "V6 a Botón Floral",
         "pt": "V6 até Botão Floral"
+    },
+    "biplot_caption": {
+        "en": "Each point is a cell (up to {cells}) and each diamond the centre of a zone. The arrows point where each variable grows: their length shows how much of the variable these axes display, and the angle between two arrows, their correlation (close = positive, perpendicular = none, opposite = negative).",
+        "es": "Cada punto es una celda (hasta {cells}) y cada rombo el centro de un ambiente. Las flechas apuntan hacia donde crece cada variable: su largo indica cuánto de la variable muestran estos ejes, y el ángulo entre dos flechas, su correlación (cercanas = positiva, perpendiculares = ninguna, opuestas = negativa).",
+        "pt": "Cada ponto é uma célula (até {cells}) e cada losango o centro de um ambiente. As setas apontam para onde cada variável cresce: o comprimento indica quanto da variável esses eixos mostram, e o ângulo entre duas setas, sua correlação (próximas = positiva, perpendiculares = nenhuma, opostas = negativa)."
+    },
+    "border_smoothing": {
+        "en": "Boundary smoothing (m)",
+        "es": "Suavizado de límites (m)",
+        "pt": "Suavização de limites (m)"
+    },
+    "border_smoothing_help": {
+        "en": "Rounds the lines shared between zones and keeps the exact outline of the field; 0 = no smoothing. With more metres the boundaries are rounder, but more area changes zone. With {size} m cells, {size} m (one cell) is recommended.",
+        "es": "Redondea las líneas compartidas entre ambientes y conserva el contorno exacto del lote; 0 = sin suavizar. Con más metros los límites quedan más redondeados, pero más superficie cambia de ambiente. Con celdas de {size} m se recomienda {size} m (una celda).",
+        "pt": "Arredonda as linhas compartilhadas entre ambientes e mantém o contorno exato do talhão; 0 = sem suavização. Com mais metros os limites ficam mais arredondados, mas mais área muda de ambiente. Com células de {size} m, recomenda-se {size} m (uma célula)."
     },
     "box_y_cv": {
         "en": "Boxplot and coefficient of variation by field",
@@ -329,6 +414,16 @@
         "es": "Cortes (separados por coma). Ej: 10, 20, 30, 45",
         "pt": "Divisões (separadas por vírgula). Ex: 10, 20, 30, 45"
     },
+    "buffered_cells": {
+        "en": "Cells with {metres} m buffer",
+        "es": "Celdas con buffer de {metres} m",
+        "pt": "Células com buffer de {metres} m"
+    },
+    "building_polygons": {
+        "en": "Building polygons…",
+        "es": "Construyendo polígonos…",
+        "pt": "Construindo polígonos…"
+    },
     "by_field": {
         "en": "By field",
         "es": "Por lote",
@@ -349,20 +444,65 @@
         "es": "Costo calculado para DOE",
         "pt": "Custo calculado para DOE"
     },
+    "calculating_zones": {
+        "en": "Calculating zones…",
+        "es": "Calculando ambientes…",
+        "pt": "Calculando ambientes…"
+    },
+    "cells": {
+        "en": "Cells",
+        "es": "Celdas",
+        "pt": "Células"
+    },
+    "cells_with_ndvi": {
+        "en": "Cells with NDVI",
+        "es": "Celdas con NDVI",
+        "pt": "Células com NDVI"
+    },
+    "centres": {
+        "en": "Centres",
+        "es": "Centros",
+        "pt": "Centros"
+    },
     "check_comma_separated_numbers": {
         "en": "Check that the numbers are comma-separated.",
         "es": "Revisá que los números se encuentren separados por coma.",
         "pt": "Verifique se os números estão separados por vírgula."
+    },
+    "checking_seeding": {
+        "en": "Checking altimetry and organic matter of the sowing layers…",
+        "es": "Verificando altimetría y materia orgánica de las capas de siembra…",
+        "pt": "Verificando altimetria e matéria orgânica das camadas de semeadura…"
+    },
+    "choose_and_generate": {
+        "en": "Choose the options and press Generate polygons to see and download the final zones.",
+        "es": "Elegí las opciones y pulsá Generar polígonos para ver y descargar los ambientes finales.",
+        "pt": "Escolha as opções e pressione Gerar polígonos para ver e baixar os ambientes finais."
+    },
+    "choose_field": {
+        "en": "Select a field in the sidebar.",
+        "es": "Seleccioná un lote en el panel lateral.",
+        "pt": "Selecione um talhão no painel lateral."
     },
     "choose_identifier_column": {
         "en": "Choose the identifier column in each table that allows linking each sampling point with its laboratory analysis (e.g., `ID`).",
         "es": "Elegí la columna identificadora en cada tabla que permita relacionar cada punto de muestreo con su análisis de laboratorio (por ej. `ID`).",
         "pt": "Escolha a coluna identificadora em cada tabela que permita relacionar cada ponto de amostragem com sua análise de laboratório (por exemplo, `ID`)."
     },
+    "choose_layers": {
+        "en": "Choose one or more layers",
+        "es": "Elegí una o más capas",
+        "pt": "Escolha uma ou mais camadas"
+    },
     "choose_option": {
         "en": "Choose an option",
         "es": "Elije una opción",
         "pt": "Escolha uma opção"
+    },
+    "chosen_variables": {
+        "en": "Chosen variables: {first} and {last}.",
+        "es": "Variables elegidas: {first} y {last}.",
+        "pt": "Variáveis escolhidas: {first} e {last}."
     },
     "ci95": {
         "en": "95% CI",
@@ -414,6 +554,16 @@
         "es": "Clases con un solo polígono en este ambiente",
         "pt": "Classes com um único polígono neste ambiente"
     },
+    "classification_certainty": {
+        "en": "Classification certainty",
+        "es": "Certeza de la clasificación",
+        "pt": "Certeza da classificação"
+    },
+    "classified_area": {
+        "en": "Classified area",
+        "es": "Superficie clasificada",
+        "pt": "Área classificada"
+    },
     "cleaning_option": {
         "en": "Statistical cleaning by the Savitzky–Golay method",
         "es": "Limpieza estadística por el método Savitzky–Golay",
@@ -423,6 +573,11 @@
         "en": "Clear",
         "es": "Despejado",
         "pt": "Limpo"
+    },
+    "cloud_mask": {
+        "en": "Cloud mask",
+        "es": "Máscara de nubes",
+        "pt": "Máscara de nuvens"
     },
     "clouds": {
         "en": "Clouds",
@@ -449,6 +604,11 @@
         "es": "Paleta de colores",
         "pt": "Paleta de Cores"
     },
+    "colors_ranking": {
+        "en": "Colour ranks the zones by their mean {variable}: from red (lowest) to green (highest); zone numbers are nominal.",
+        "es": "El color ordena los ambientes por su {variable} medio: de rojo (menor) a verde (mayor); los números de ambiente son nominales.",
+        "pt": "A cor ordena os ambientes pelo {variable} médio: de vermelho (menor) a verde (maior); os números dos ambientes são nominais."
+    },
     "colour": {
         "en": "Colour",
         "es": "Color",
@@ -458,6 +618,11 @@
         "en": "Column",
         "es": "Columna",
         "pt": "Coluna"
+    },
+    "column_read": {
+        "en": "Column read",
+        "es": "Columna leída",
+        "pt": "Coluna lida"
     },
     "column_to_analyze_layer": {
         "en": "Column to analyze the layer",
@@ -539,6 +704,16 @@
         "es": "Curvas de nivel",
         "pt": "Linhas de contorno"
     },
+    "contributes": {
+        "en": "Provides",
+        "es": "Aporta",
+        "pt": "Fornece"
+    },
+    "contributes_help": {
+        "en": "Variable the layer can bring to the zoning. For sowing layers, their matched altitude and organic matter; «—» = none.",
+        "es": "Variable que la capa puede aportar a la ambientación. En las de siembra, la altitud y la materia orgánica que tienen matcheadas; «—» = ninguna.",
+        "pt": "Variável que a camada pode fornecer ao zoneamento. Nas de semeadura, a altitude e a matéria orgânica associadas; «—» = nenhuma."
+    },
     "control": {
         "en": "Control",
         "es": "Testigo",
@@ -578,6 +753,11 @@
         "en": "Could not load the selected field.",
         "es": "No se pudo cargar el lote seleccionado.",
         "pt": "Não foi possível carregar o talhão selecionado."
+    },
+    "could_not_show": {
+        "en": "Could not show {what}.",
+        "es": "No se pudo mostrar {what}.",
+        "pt": "Não foi possível mostrar {what}."
     },
     "coverage": {
         "en": "Coverage",
@@ -699,6 +879,11 @@
         "es": "cuadrante",
         "pt": "quadrante"
     },
+    "cumulative": {
+        "en": "Cumulative",
+        "es": "Acumulada",
+        "pt": "Acumulada"
+    },
     "custom": {
         "en": "Custom",
         "es": "Personalizado",
@@ -804,6 +989,11 @@
         "es": "Datos por modelo",
         "pt": "Dados por modelo"
     },
+    "data_origin": {
+        "en": "Data source",
+        "es": "Origen de los datos",
+        "pt": "Origem dos dados"
+    },
     "data_preview": {
         "en": "Data preview",
         "es": "Vista previa de los datos",
@@ -904,6 +1094,11 @@
         "es": "Intervalo entre curvas de nivel (m)",
         "pt": "Intervalo entre curvas de nível (m)"
     },
+    "dem_processing": {
+        "en": "elevation model processing",
+        "es": "procesamiento del modelo de elevación",
+        "pt": "processamento do modelo de elevação"
+    },
     "density": {
         "en": "Density",
         "es": "Densidad",
@@ -954,6 +1149,16 @@
         "es": "Desvío estándar",
         "pt": "Desvio padrão"
     },
+    "detail_by_count": {
+        "en": "Detail by number of zones",
+        "es": "Detalle por cantidad de ambientes",
+        "pt": "Detalhe por quantidade de ambientes"
+    },
+    "detail_by_count_help": {
+        "en": "Each tab shows an already calculated number of zones: switching tabs does not reload the page.",
+        "es": "Cada pestaña muestra una cantidad de ambientes ya calculada: cambiar de pestaña no recarga la página.",
+        "pt": "Cada aba mostra uma quantidade de ambientes já calculada: mudar de aba não recarrega a página."
+    },
     "detection_count": {
         "en": "Detection count",
         "es": "Cantidad de detecciones",
@@ -973,6 +1178,16 @@
         "en": "Deviation",
         "es": "Desvío",
         "pt": "Desvio"
+    },
+    "deviations_hover": {
+        "en": "deviations from the field",
+        "es": "desvíos respecto del lote",
+        "pt": "desvios em relação ao talhão"
+    },
+    "deviations_vs_field": {
+        "en": "Deviations<br>vs. field",
+        "es": "Desvíos<br>vs. lote",
+        "pt": "Desvios<br>vs. talhão"
     },
     "diferencia": {
         "en": "Difference",
@@ -1069,6 +1284,11 @@
         "es": "Dominio",
         "pt": "Domínio"
     },
+    "done_in": {
+        "en": "{done} in {seconds} s",
+        "es": "{done} en {seconds} s",
+        "pt": "{done} em {seconds} s"
+    },
     "donut_chart": {
         "en": "Donut",
         "es": "Dona",
@@ -1124,6 +1344,16 @@
         "es": "Permite la descarga del mapa de detección de agua superficial en formato GeoJSON, representado como polígonos.",
         "pt": "Permite o download do mapa de detecção de água superficial em formato GeoJSON, representado como polígonos."
     },
+    "download_zoning": {
+        "en": "Download zoning",
+        "es": "Descargar ambientación",
+        "pt": "Baixar zoneamento"
+    },
+    "download_zoning_help": {
+        "en": "Final polygons in GeoJSON (WGS 84), with the zone (class) and the area in hectares (area_ha) of each one.",
+        "es": "Polígonos finales en GeoJSON (WGS 84), con el ambiente (class) y la superficie en hectáreas (area_ha) de cada uno.",
+        "pt": "Polígonos finais em GeoJSON (WGS 84), com o ambiente (class) e a área em hectares (area_ha) de cada um."
+    },
     "drizzle": {
         "en": "Drizzle",
         "es": "Llovizna",
@@ -1139,10 +1369,80 @@
         "es": "ECMWF Union - Unión Europea",
         "pt": "ECMWF Union - União Europeia"
     },
+    "ee_altitude_cells": {
+        "en": "altitude calculation by cell ({model})",
+        "es": "cálculo de altitud por celda ({model})",
+        "pt": "cálculo de altitude por célula ({model})"
+    },
+    "ee_build_credential": {
+        "en": "building the Google credential",
+        "es": "construcción de la credencial de Google",
+        "pt": "criação da credencial do Google"
+    },
+    "ee_check_access": {
+        "en": "Earth Engine access check",
+        "es": "verificación de acceso a Earth Engine",
+        "pt": "verificação de acesso ao Earth Engine"
+    },
+    "ee_flagged_project": {
+        "en": "the project pointed out by Google",
+        "es": "el proyecto señalado por Google",
+        "pt": "indicado pelo Google"
+    },
+    "ee_iam_hint": {
+        "en": "IAM: check serviceusage.services.use for the service account in {project} (role that includes it: roles/serviceusage.serviceUsageConsumer)",
+        "es": "IAM: verificá serviceusage.services.use para la cuenta de servicio en {project} (rol que lo incluye: roles/serviceusage.serviceUsageConsumer)",
+        "pt": "IAM: verifique serviceusage.services.use para a conta de serviço no projeto {project} (papel que o inclui: roles/serviceusage.serviceUsageConsumer)"
+    },
+    "ee_initialize": {
+        "en": "Earth Engine initialisation",
+        "es": "inicialización de Earth Engine",
+        "pt": "inicialização do Earth Engine"
+    },
+    "ee_missing_secret_field": {
+        "en": "field {field} is missing in the secret",
+        "es": "falta el campo {field} en el secreto",
+        "pt": "falta o campo {field} no segredo"
+    },
+    "ee_ndvi_cells": {
+        "en": "NDVI calculation by cell ({method})",
+        "es": "cálculo de NDVI por celda ({method})",
+        "pt": "cálculo de NDVI por célula ({method})"
+    },
+    "ee_preparation": {
+        "en": "Earth Engine preparation",
+        "es": "preparación de Earth Engine",
+        "pt": "preparação do Earth Engine"
+    },
+    "ee_read_secret": {
+        "en": "reading the AWS secret",
+        "es": "lectura del secreto de AWS",
+        "pt": "leitura do segredo da AWS"
+    },
+    "ee_reserved_detail": {
+        "en": "details withheld",
+        "es": "detalle reservado",
+        "pt": "detalhe reservado"
+    },
+    "ee_scene_search": {
+        "en": "Sentinel-2 scene search",
+        "es": "búsqueda de escenas Sentinel-2",
+        "pt": "busca de cenas Sentinel-2"
+    },
+    "ee_unexpected_answer": {
+        "en": "Unexpected answer when checking access.",
+        "es": "Respuesta inesperada al comprobar acceso.",
+        "pt": "Resposta inesperada ao verificar o acesso."
+    },
     "elevation_m": {
         "en": "Elevation (m)",
         "es": "Elevación (m)",
         "pt": "Elevação (m)"
+    },
+    "elevation_model_option": {
+        "en": "{model} · digital elevation model",
+        "es": "{model} · modelo digital de elevación",
+        "pt": "{model} · modelo digital de elevação"
     },
     "end": {
         "en": "End",
@@ -1189,6 +1489,11 @@
         "es": "Ingrese una cantidad mayor que cero para calcular el costo unitario.",
         "pt": "Insira uma quantidade maior que zero para calcular o custo unitário."
     },
+    "entropy_help": {
+        "en": "0 = crisp assignment of the cells, 1 = fully fuzzy.",
+        "es": "0 = asignación nítida de las celdas, 1 = totalmente difusa.",
+        "pt": "0 = atribuição nítida das células, 1 = totalmente difusa."
+    },
     "enviromental_demand": {
         "en": "Environmental demand",
         "es": "Demanda ambiental",
@@ -1204,15 +1509,65 @@
         "es": "Intervalos iguales",
         "pt": "Intervalos iguais"
     },
+    "error_360_ranking": {
+        "en": "360 ranks the zones by productivity: yield or NDVI is needed.",
+        "es": "360 ordena los ambientes por productividad: se necesita el rinde o el NDVI.",
+        "pt": "O 360 ordena os ambientes por produtividade: é necessário o rendimento ou o NDVI."
+    },
+    "error_360_zones": {
+        "en": "360 accepts up to {max} zones.",
+        "es": "360 admite hasta {max} ambientes.",
+        "pt": "O 360 aceita até {max} ambientes."
+    },
     "error_checking_status": {
         "en": "Error checking status.",
         "es": "Error consultando estado",
         "pt": "Erro ao consultar o status."
     },
+    "error_constant_scores": {
+        "en": "The scores are constant or their variation cannot be numerically resolved",
+        "es": "Los scores son constantes o su variación no es numéricamente resoluble",
+        "pt": "Os scores são constantes ou sua variação não é numericamente resolúvel"
+    },
+    "error_coverage": {
+        "en": "Only {observed}% of the cells have data of their own in every variable, not counting the interpolated ones (at least {minimum}% is needed). Cells with data by variable: {shares}. Choose another layer or remove the variable with the least data.",
+        "es": "Solo el {observed} % de las celdas tiene datos propios de todas las variables, sin contar lo interpolado (se necesita al menos el {minimum} %). Celdas con datos por variable: {shares}. Elegí otra capa o quitá la variable con menos datos.",
+        "pt": "Apenas {observed}% das células têm dados próprios de todas as variáveis, sem contar o interpolado (é necessário pelo menos {minimum}%). Células com dados por variável: {shares}. Escolha outra camada ou retire a variável com menos dados."
+    },
+    "error_dense_neighbourhood": {
+        "en": "There are too many neighbouring cells for the spatial PCA.",
+        "es": "Hay demasiadas celdas vecinas para el PCA espacial.",
+        "pt": "Há células vizinhas demais para o PCA espacial."
+    },
+    "error_explained_variance": {
+        "en": "The available axes explain {explained}%, less than {target}%; check the data of the variables",
+        "es": "Los ejes disponibles explican {explained}%, menos del {target}%; revisá los datos de las variables",
+        "pt": "Os eixos disponíveis explicam {explained}%, menos que {target}%; verifique os dados das variáveis"
+    },
+    "error_few_profiles": {
+        "en": "There are not enough distinct profiles to initialise",
+        "es": "No hay suficientes perfiles distintos para inicializar",
+        "pt": "Não há perfis distintos suficientes para inicializar"
+    },
+    "error_few_variables": {
+        "en": "Fewer than two variables with variation are left; use a univariate classification",
+        "es": "Quedan menos de dos variables con variación; usá clasificación univariada",
+        "pt": "Restam menos de duas variáveis com variação; use uma classificação univariada"
+    },
+    "error_field_too_large": {
+        "en": "The field is too large for the {size} m grid.",
+        "es": "El lote es demasiado grande para la grilla de {size} m.",
+        "pt": "O talhão é grande demais para a grade de {size} m."
+    },
     "error_generating_maps": {
         "en": "Error generating the maps.",
         "es": "Error al generar los mapas.",
         "pt": "Erro ao gerar os mapas."
+    },
+    "error_invalid_boundary": {
+        "en": "The boundary must contain valid, non-empty polygons.",
+        "es": "El límite debe contener polígonos válidos y no vacíos.",
+        "pt": "O limite deve conter polígonos válidos e não vazios."
     },
     "error_invalid_status_response": {
         "en": "Invalid status response",
@@ -1223,6 +1578,41 @@
         "en": "Select start and end date",
         "es": "Seleccione una fecha de inicio y fin",
         "pt": "Selecione uma data de início e término"
+    },
+    "error_no_axes": {
+        "en": "There are no spatial axes numerically different from zero",
+        "es": "No hay ejes espaciales numéricamente distintos de cero",
+        "pt": "Não há eixos espaciais numericamente diferentes de zero"
+    },
+    "error_no_cell_inside": {
+        "en": "No {size} m cell falls inside the field.",
+        "es": "Ninguna celda de {size} m queda dentro del lote.",
+        "pt": "Nenhuma célula de {size} m fica dentro do talhão."
+    },
+    "error_no_crs": {
+        "en": "The field does not declare its source CRS.",
+        "es": "El lote no declara su CRS de origen.",
+        "pt": "O talhão não declara seu CRS de origem."
+    },
+    "error_no_intersection": {
+        "en": "The grid does not intersect the field area.",
+        "es": "La grilla no intersecta la superficie del lote.",
+        "pt": "A grade não intersecta a área do talhão."
+    },
+    "error_no_polygon_area": {
+        "en": "The boundary has no polygon area.",
+        "es": "El límite no tiene superficie poligonal.",
+        "pt": "O limite não tem área poligonal."
+    },
+    "error_no_spatial_links": {
+        "en": "There are no spatial links: the spatial PCA cannot be estimated",
+        "es": "No hay vínculos espaciales: no se puede estimar PCA espacial",
+        "pt": "Não há vínculos espaciais: não é possível estimar o PCA espacial"
+    },
+    "error_no_valid_run": {
+        "en": "No run produced a numerically valid fit",
+        "es": "Ningún inicio produjo un ajuste numéricamente válido",
+        "pt": "Nenhuma inicialização produziu um ajuste numericamente válido"
     },
     "error_reading": {
         "en": "Error reading the geospatial ZIP:",
@@ -1238,6 +1628,16 @@
         "en": "Error starting the process in Lambda.",
         "es": "Error al iniciar el proceso en Lambda.",
         "pt": "Erro ao iniciar o processo no Lambda."
+    },
+    "error_three_cells": {
+        "en": "At least three cells with data in every layer are needed",
+        "es": "Se necesitan al menos tres celdas con datos en todas las capas",
+        "pt": "São necessárias pelo menos três células com dados em todas as camadas"
+    },
+    "error_too_many_cells": {
+        "en": "There are too many cells to evaluate every number of zones.",
+        "es": "Hay demasiadas celdas para evaluar todas las cantidades de ambientes.",
+        "pt": "Há células demais para avaliar todas as quantidades de ambientes."
     },
     "establishment": {
         "en": "Establishment",
@@ -1284,6 +1684,11 @@
         "es": "Vista Previa Experimental",
         "pt": "Pré-visualização Experimental"
     },
+    "explained_variance": {
+        "en": "Explained variance (%)",
+        "es": "Varianza explicada (%)",
+        "pt": "Variância explicada (%)"
+    },
     "extreme_max": {
         "en": "Days with average temperatures above 35°C:",
         "es": "Días con temperaturas promedio superiores a 35°C:",
@@ -1313,6 +1718,11 @@
         "en": "F (df)",
         "es": "F (gl)",
         "pt": "F (gl)"
+    },
+    "failed_stage": {
+        "en": "Failed stage",
+        "es": "Etapa con error",
+        "pt": "Etapa com erro"
     },
     "false_color": {
         "en": "False Color",
@@ -1393,6 +1803,16 @@
         "en": "The selected field was not found.",
         "es": "No se encontró el lote seleccionado.",
         "pt": "O talhão selecionado não foi encontrado."
+    },
+    "field_pct": {
+        "en": "% of field",
+        "es": "% del lote",
+        "pt": "% do talhão"
+    },
+    "field_share": {
+        "en": "Share of field",
+        "es": "Porcentaje del lote",
+        "pt": "Porcentagem do talhão"
     },
     "fields": {
         "en": "Fields",
@@ -1684,10 +2104,20 @@
         "es": "Generar Mapa de Diferencia",
         "pt": "Gerar Mapa de Diferença"
     },
+    "generate_polygons": {
+        "en": "Generate polygons",
+        "es": "Generar polígonos",
+        "pt": "Gerar polígonos"
+    },
     "generating_maps": {
         "en": "Generating the maps...",
         "es": "Generando los mapas...",
         "pt": "Gerando os mapas..."
+    },
+    "generating_maps_and_zones": {
+        "en": "Generating maps and zones…",
+        "es": "Generando mapas y ambientes…",
+        "pt": "Gerando mapas e ambientes…"
     },
     "generic_points": {
         "en": "Generic points",
@@ -1739,6 +2169,51 @@
         "es": "Estadísticas boxplot global",
         "pt": "Estatísticas de boxplot global"
     },
+    "google_api_disabled": {
+        "en": "Earth Engine API disabled",
+        "es": "API de Earth Engine deshabilitada",
+        "pt": "API do Earth Engine desativada"
+    },
+    "google_api_not_enabled": {
+        "en": "Earth Engine API not enabled for the project",
+        "es": "API de Earth Engine no habilitada para el proyecto",
+        "pt": "API do Earth Engine não habilitada para o projeto"
+    },
+    "google_invalid_grant": {
+        "en": "invalid_grant: Google rejected the service account credential",
+        "es": "invalid_grant: Google rechazó la credencial de la cuenta de servicio",
+        "pt": "invalid_grant: o Google rejeitou a credencial da conta de serviço"
+    },
+    "google_invalid_jwt": {
+        "en": "Google rejected the JWT signature of the service account",
+        "es": "Google rechazó la firma JWT de la cuenta de servicio",
+        "pt": "O Google rejeitou a assinatura JWT da conta de serviço"
+    },
+    "google_missing_permission": {
+        "en": "the project does not grant the required permission",
+        "es": "el proyecto no concede el permiso requerido",
+        "pt": "o projeto não concede a permissão necessária"
+    },
+    "google_no_access": {
+        "en": "account or project without access to Earth Engine",
+        "es": "cuenta o proyecto sin acceso a Earth Engine",
+        "pt": "conta ou projeto sem acesso ao Earth Engine"
+    },
+    "google_not_registered": {
+        "en": "project not registered for Earth Engine",
+        "es": "proyecto no registrado para Earth Engine",
+        "pt": "projeto não registrado no Earth Engine"
+    },
+    "google_permission_denied": {
+        "en": "PERMISSION_DENIED: insufficient Google permission",
+        "es": "PERMISSION_DENIED: permiso de Google insuficiente",
+        "pt": "PERMISSION_DENIED: permissão do Google insuficiente"
+    },
+    "google_quota": {
+        "en": "Earth Engine quota exceeded",
+        "es": "se excedió la cuota de Earth Engine",
+        "pt": "cota do Earth Engine excedida"
+    },
     "grain_filling_corn": {
         "en": "Grain filling (R2 to R5)",
         "es": "Llenado de granos (R2 a R5)",
@@ -1763,6 +2238,26 @@
         "en": "Grain value (USD/t)",
         "es": "Valor del grano (USD/t)",
         "pt": "Valor do grão (USD/t)"
+    },
+    "green_band": {
+        "en": "The green band marks the {pct}% margin above the best value.",
+        "es": "La banda verde marca el margen del {pct} % sobre el mejor valor.",
+        "pt": "A faixa verde marca a margem de {pct}% sobre o melhor valor."
+    },
+    "grey_cells": {
+        "en": "Grey = cells without every variable.",
+        "es": "Gris = celdas sin todas las variables.",
+        "pt": "Cinza = células sem todas as variáveis."
+    },
+    "grey_low_tail": {
+        "en": "In grey, headlands and low spots, which are not clustered.",
+        "es": "En gris, las cabeceras y bajos, que no se agrupan.",
+        "pt": "Em cinza, as cabeceiras e baixadas, que não são agrupadas."
+    },
+    "grey_without_seasons": {
+        "en": "In grey, without data from two seasons: {pct}% of the field.",
+        "es": "En gris, sin datos de dos campañas: {pct} % del lote.",
+        "pt": "Em cinza, sem dados de duas safras: {pct}% do talhão."
     },
     "grid_boxplot_statistics": {
         "en": "Grid boxplot statistics",
@@ -1918,6 +2413,26 @@
         "en": "Hectares per harvest date",
         "es": "Hectáreas por fecha de cosecha",
         "pt": "Hectares por data de colheita"
+    },
+    "help_altimetry": {
+        "en": "Earth Engine digital elevation models (NASA SRTM 30 m or Google GEM-15 15 m, bare earth), or sowing layers with matched altitude. The models are downloaded when the maps are generated, like NDVI.",
+        "es": "Modelos digitales de elevación de Earth Engine (SRTM 30 m de NASA o GEM-15 15 m de Google, terreno desnudo), o capas de siembra con la altitud matcheada. Los modelos se descargan al generar los mapas, como el NDVI.",
+        "pt": "Modelos digitais de elevação do Earth Engine (SRTM 30 m da NASA ou GEM-15 15 m do Google, terreno nu), ou camadas de semeadura com a altitude associada. Os modelos são baixados ao gerar os mapas, como o NDVI."
+    },
+    "help_organic_matter": {
+        "en": "Sowing layers with matched organic matter.",
+        "es": "Capas de siembra con la materia orgánica matcheada.",
+        "pt": "Camadas de semeadura com a matéria orgânica associada."
+    },
+    "help_productivity": {
+        "en": "Productivity maps: they provide the mean NDVI of the Sentinel-2 dates in their metadata. Where clouds cover a date, the mean is corrected with the level difference between dates.",
+        "es": "Mapas de productividad: aportan el NDVI promedio de las fechas Sentinel-2 de su metadata. Donde las nubes tapan alguna fecha, el promedio se corrige con la diferencia de nivel entre fechas.",
+        "pt": "Mapas de produtividade: fornecem o NDVI médio das datas Sentinel-2 dos seus metadados. Onde as nuvens cobrem alguma data, a média é corrigida pela diferença de nível entre as datas."
+    },
+    "help_yield": {
+        "en": "Yield layers that overlap the field by more than {overlap}%. Spatial outliers are removed from every layer (high DFFIT in the Moran plot, with neighbours closer than {radius} m); each layer is then scaled from 0 to 1 and all of them are averaged as relative yield. Where a layer is missing, the mean is corrected with the level difference between layers.",
+        "es": "Capas de rinde con más de {overlap} % de superposición con el lote. De cada capa se quitan los puntos atípicos espaciales (DFFIT alto en el gráfico de Moran, con los vecinos a menos de {radius} m); luego se escala de 0 a 1 y todas se promedian como rinde relativo. Donde falta alguna capa, el promedio se corrige con la diferencia de nivel entre capas.",
+        "pt": "Camadas de rendimento com mais de {overlap}% de sobreposição com o talhão. De cada camada são removidos os pontos atípicos espaciais (DFFIT alto no gráfico de Moran, com vizinhos a menos de {radius} m); depois ela é escalada de 0 a 1 e todas são combinadas pela média como rendimento relativo. Onde falta alguma camada, a média é corrigida pela diferença de nível entre camadas."
     },
     "herbicide": {
         "en": "Herbicide",
@@ -2124,6 +2639,11 @@
         "es": "Zonas por índice",
         "pt": "Zonas por índice"
     },
+    "indicators_by_count": {
+        "en": "Indicators by number of zones",
+        "es": "Indicadores por cantidad de ambientes",
+        "pt": "Indicadores por quantidade de ambientes"
+    },
     "individual_results_not_available_for_environment": {
         "en": "No individual results are available for this environment.",
         "es": "No hay resultados individuales disponibles para este ambiente.",
@@ -2173,6 +2693,21 @@
         "en": "Interpolated Areas",
         "es": "Áreas Interpoladas",
         "pt": "Áreas Interpoladas"
+    },
+    "interpolated_maps": {
+        "en": "Interpolated maps",
+        "es": "Mapas interpolados",
+        "pt": "Mapas interpolados"
+    },
+    "interpolated_maps_help": {
+        "en": "Every layer is averaged on a common (UTM) grid of {size} × {size} m clipped to the field: {cells} cells with area inside the field, {observed}% with data of their own in every variable. Cells without data are filled with thin_plate_spline RBF, as in Interpolations, with local neighbours and values limited to the observed range; with that, {complete}% has a value in all of them and enters the PCA. The title of each map shows how much was interpolated. NDVI (Sentinel-2, on the dates of the metadata) and the elevation models are queried in Earth Engine over the field extended by {buffer} m; what has already been queried is reused for 24 hours in the session.",
+        "es": "Cada capa se promedia en una grilla común (UTM) de {size} × {size} m recortada al lote: {cells} celdas con superficie dentro del lote, {observed} % con datos propios de todas las variables. Las celdas sin datos se completan con RBF thin_plate_spline, como Interpolaciones, con vecinos locales y valores limitados al rango observado; con eso, {complete} % tiene valor en todas y entra en el PCA. El título de cada mapa indica cuánto se interpoló. El NDVI (Sentinel-2, en las fechas de la metadata) y los modelos de elevación se consultan en Earth Engine sobre el lote ampliado {buffer} m; lo ya consultado se reutiliza durante 24 horas en la sesión.",
+        "pt": "Cada camada é resumida pela média em uma grade comum (UTM) de {size} × {size} m recortada ao talhão: {cells} células com área dentro do talhão, {observed}% com dados próprios de todas as variáveis. As células sem dados são preenchidas com RBF thin_plate_spline, como em Interpolações, com vizinhos locais e valores limitados ao intervalo observado; com isso, {complete}% tem valor em todas e entra no PCA. O título de cada mapa indica quanto foi interpolado. O NDVI (Sentinel-2, nas datas dos metadados) e os modelos de elevação são consultados no Earth Engine sobre o talhão ampliado em {buffer} m; o que já foi consultado é reutilizado durante 24 horas na sessão."
+    },
+    "interpolated_share": {
+        "en": "{pct}% interpolated",
+        "es": "{pct} % interpolado",
+        "pt": "{pct}% interpolado"
     },
     "interpolation_parameters": {
         "en": "Interpolation parameters",
@@ -2394,10 +2929,25 @@
         "es": "Superficie de la capa",
         "pt": "Área da camada"
     },
+    "layer_count": {
+        "en": "{count} layers",
+        "es": "{count} capas",
+        "pt": "{count} camadas"
+    },
+    "layer_id": {
+        "en": "Layer ID",
+        "es": "ID capa",
+        "pt": "ID da camada"
+    },
     "layer_mean_yield": {
         "en": "Mean yield (layer)",
         "es": "Rinde medio (capa)",
         "pt": "Rendimento médio (camada)"
+    },
+    "layer_not_created": {
+        "en": "The file was uploaded, but 360 did not create the layer. You can import it manually from {url}",
+        "es": "El archivo se subió, pero 360 no creó la capa. Podés importarlo a mano desde {url}",
+        "pt": "O arquivo foi enviado, mas o 360 não criou a camada. Você pode importá-lo manualmente de {url}"
     },
     "layer_selection_title": {
         "en": "Layer Selection",
@@ -2424,6 +2974,11 @@
         "es": "Capas disponibles en GeoAgro 360",
         "pt": "Camadas disponíveis no GeoAgro 360"
     },
+    "layers_load_failed": {
+        "en": "The selected layers could not be loaded. Check the connection and try again.",
+        "es": "No se pudieron cargar las capas seleccionadas. Revisá la conexión y volvé a intentar.",
+        "pt": "Não foi possível carregar as camadas selecionadas. Verifique a conexão e tente novamente."
+    },
     "leaf_sorghum": {
         "en": "Emergence to 5 leaves",
         "es": "Emergencia a 5 hojas",
@@ -2433,6 +2988,31 @@
         "en": "Letters: Tukey HSD (α = {alpha})",
         "es": "Letras: Tukey HSD (α = {alpha})",
         "pt": "Letras: Tukey HSD (α = {alpha})"
+    },
+    "level_high": {
+        "en": "High",
+        "es": "Alta",
+        "pt": "Alta"
+    },
+    "level_low": {
+        "en": "Low",
+        "es": "Baja",
+        "pt": "Baixa"
+    },
+    "level_medium": {
+        "en": "Medium",
+        "es": "Media",
+        "pt": "Média"
+    },
+    "level_very_high": {
+        "en": "Very high",
+        "es": "Muy alta",
+        "pt": "Muito alta"
+    },
+    "level_very_low": {
+        "en": "Very low",
+        "es": "Muy baja",
+        "pt": "Muito baixa"
     },
     "link_sampling_points_with_lab_results": {
         "en": "Link sampling points with laboratory results",
@@ -2444,10 +3024,35 @@
         "es": "Cantidad de litros incluida en la presentación cuyo precio se informa.",
         "pt": "Quantidade de litros incluída na embalagem cujo preço é informado."
     },
+    "load_360": {
+        "en": "Load into 360",
+        "es": "Cargar en 360",
+        "pt": "Carregar no 360"
+    },
+    "load_360_help": {
+        "en": "Creates in 360, in the chosen season, a «Zones by productivity» layer with one multipolygon per zone. The level of each zone comes from its mean {variable}, the same order as its colours: {levels}.",
+        "es": "Crea en 360, en la campaña elegida, una capa «Ambientes según productividad» con un multipolígono por ambiente. El nivel de cada ambiente sale de su {variable} medio, el mismo orden que sus colores: {levels}.",
+        "pt": "Cria no 360, na safra escolhida, uma camada «Ambientes segundo a produtividade» com um multipolígono por ambiente. O nível de cada ambiente vem do seu {variable} médio, na mesma ordem das cores: {levels}."
+    },
+    "load_and_calculate": {
+        "en": "Load layers and calculate zones",
+        "es": "Cargar capas y calcular ambientes",
+        "pt": "Carregar camadas e calcular ambientes"
+    },
     "load_data": {
         "en": "Upload the file that contains the data to interpolate",
         "es": "Subí el archivo que contiene los datos a interpolar",
         "pt": "Envie o arquivo que contém os dados para interpolar"
+    },
+    "loading_layers": {
+        "en": "Loading layers…",
+        "es": "Cargando capas…",
+        "pt": "Carregando camadas…"
+    },
+    "loadings_title": {
+        "en": "Weight of each variable on the retained axes",
+        "es": "Peso de cada variable en los ejes retenidos",
+        "pt": "Peso de cada variável nos eixos retidos"
     },
     "location": {
         "en": "Location",
@@ -2458,6 +3063,11 @@
         "en": "Logout",
         "es": "Cerrar Sesión",
         "pt": "Sair"
+    },
+    "low_tail": {
+        "en": "Headlands and low spots ({cells} cells, {area} ha with very low NDVI) are left out of the clustering and go to the lowest zone.",
+        "es": "Las cabeceras y bajos ({cells} celdas, {area} ha con NDVI muy bajo) no entran en el agrupamiento y van al ambiente más bajo.",
+        "pt": "As cabeceiras e baixadas ({cells} células, {area} ha com NDVI muito baixo) não entram no agrupamento e vão para o ambiente mais baixo."
     },
     "low_temp": {
         "en": "Temperatures < 2°C",
@@ -2483,6 +3093,16 @@
         "en": "Machinery",
         "es": "Maquinaria",
         "pt": "Maquinário"
+    },
+    "management_polygons": {
+        "en": "Management polygons",
+        "es": "Polígonos de manejo",
+        "pt": "Polígonos de manejo"
+    },
+    "management_polygons_help": {
+        "en": "Cleans small patches, smooths the boundaries and generates the final polygons for the chosen number of zones.",
+        "es": "Limpia las manchas pequeñas, suaviza los límites y genera los polígonos finales de la cantidad de ambientes elegida.",
+        "pt": "Limpa as manchas pequenas, suaviza os limites e gera os polígonos finais da quantidade de ambientes escolhida."
     },
     "manual_breaks": {
         "en": "Manual breaks",
@@ -2554,6 +3174,26 @@
         "es": "Mapas",
         "pt": "Mapas"
     },
+    "maps_and_zones_generated": {
+        "en": "Maps and zones generated",
+        "es": "Mapas y ambientes generados",
+        "pt": "Mapas e ambientes gerados"
+    },
+    "maps_failed": {
+        "en": "The maps could not be generated",
+        "es": "No se pudieron generar los mapas",
+        "pt": "Não foi possível gerar os mapas"
+    },
+    "maps_failed_detail": {
+        "en": "The maps could not be generated: {error}",
+        "es": "No se pudieron generar los mapas: {error}",
+        "pt": "Não foi possível gerar os mapas: {error}"
+    },
+    "maps_generated": {
+        "en": "Maps generated",
+        "es": "Mapas generados",
+        "pt": "Mapas gerados"
+    },
     "mar": {
         "en": "Tue",
         "es": "Mar",
@@ -2604,6 +3244,21 @@
         "es": "Fecha máx.",
         "pt": "Data máx."
     },
+    "max_deviation": {
+        "en": "Maximum deviation of a stable area",
+        "es": "Desvío máximo de una zona estable",
+        "pt": "Desvio máximo de uma área estável"
+    },
+    "max_deviation_help": {
+        "en": "Standard deviation of the cell yield between seasons, as % of the field mean.",
+        "es": "Desvío estándar del rinde de la celda entre campañas, en % de la media del lote.",
+        "pt": "Desvio padrão do rendimento da célula entre safras, em % da média do talhão."
+    },
+    "max_membership": {
+        "en": "Maximum membership",
+        "es": "Pertenencia máxima",
+        "pt": "Pertinência máxima"
+    },
     "max_value_must_be_greater": {
         "en": "The maximum value must be greater than the minimum. Adjust it before continuing.",
         "es": "El valor máximo debe ser mayor que el mínimo. Ajustalo antes de continuar.",
@@ -2649,6 +3304,11 @@
         "es": "Medio",
         "pt": "Média"
     },
+    "mean_ndvi": {
+        "en": "Mean NDVI",
+        "es": "NDVI promedio",
+        "pt": "NDVI médio"
+    },
     "mean_of_images": {
         "en": "Mean of the {n} images",
         "es": "Promedio de las {n} imágenes",
@@ -2668,6 +3328,21 @@
         "en": "Median",
         "es": "Mediana",
         "pt": "Mediana"
+    },
+    "meets_filters": {
+        "en": "Meets the filters",
+        "es": "Cumple los filtros",
+        "pt": "Atende aos filtros"
+    },
+    "membership_caption": {
+        "en": "Fuzzy membership of the assigned zone: 1 = the cell clearly belongs to its zone; low values mark transitions, where the boundaries are less reliable.",
+        "es": "Pertenencia difusa al ambiente asignado: 1 = la celda pertenece claramente a su ambiente; los valores bajos marcan transiciones, donde los límites son menos confiables.",
+        "pt": "Pertinência difusa ao ambiente atribuído: 1 = a célula pertence claramente ao seu ambiente; valores baixos marcam transições, onde os limites são menos confiáveis."
+    },
+    "metadata_null": {
+        "en": "The API answered metadata: null for layer {layer}.",
+        "es": "La API respondió metadata: null para la capa {layer}.",
+        "pt": "A API respondeu metadata: null para a camada {layer}."
     },
     "meteofrance_seamless": {
         "en": "MeteoFrance - France",
@@ -2708,6 +3383,11 @@
         "en": "Minimum",
         "es": "Mínimo",
         "pt": "Mínimo"
+    },
+    "missing_field_columns": {
+        "en": "The field name and ID columns were not found.",
+        "es": "No se encontraron las columnas de nombre e ID de lote.",
+        "pt": "As colunas de nome e ID do talhão não foram encontradas."
     },
     "models_mean": {
         "en": "Average of climate models",
@@ -2869,6 +3549,11 @@
         "es": "Recurrencia",
         "pt": "Recorrência"
     },
+    "morans_i": {
+        "en": "Moran's I",
+        "es": "I de Moran",
+        "pt": "I de Moran"
+    },
     "morphological_cleaning": {
         "en": "Morphological cleaning",
         "es": "Limpieza morfológica",
@@ -2909,6 +3594,11 @@
         "es": "Integral de NDVI",
         "pt": "Integral do NDVI"
     },
+    "ndvi_processing": {
+        "en": "NDVI processing",
+        "es": "procesamiento de NDVI",
+        "pt": "processamento de NDVI"
+    },
     "ndvi_results": {
         "en": "Interpolated NDVI Results",
         "es": "Resultados de NDVI Interpolado",
@@ -2934,10 +3624,30 @@
         "es": "Serie Temporal NDVI Promedio",
         "pt": "Série Temporal Média de NDVI"
     },
+    "need_two_variables": {
+        "en": "At least two variables are needed to calculate zones.",
+        "es": "Para calcular ambientes se necesitan al menos dos variables.",
+        "pt": "São necessárias pelo menos duas variáveis para calcular ambientes."
+    },
     "no": {
         "en": "No",
         "es": "No",
         "pt": "Não"
+    },
+    "no_360_user": {
+        "en": "Your 360 user was not found: the zoning was not uploaded.",
+        "es": "No se encontró tu usuario de 360: no se cargó la ambientación.",
+        "pt": "Seu usuário do 360 não foi encontrado: o zoneamento não foi carregado."
+    },
+    "no_all_variables": {
+        "en": "Without every variable",
+        "es": "Sin todas las variables",
+        "pt": "Sem todas as variáveis"
+    },
+    "no_alternative_fitted": {
+        "en": "No alternative could be fitted. Check the data and parameters.",
+        "es": "Ninguna alternativa pudo ajustarse. Revisá los datos y parámetros.",
+        "pt": "Nenhuma alternativa pôde ser ajustada. Verifique os dados e parâmetros."
     },
     "no_associated_layers_found": {
         "en": "No associated layers found for the selected field.",
@@ -3014,6 +3724,11 @@
         "es": "No se encontró la columna de field id. Disponibles: {columns}",
         "pt": "A coluna de field id não foi encontrada. Disponíveis: {columns}"
     },
+    "no_fields": {
+        "en": "No fields available in this season.",
+        "es": "No hay lotes disponibles en esta campaña.",
+        "pt": "Não há talhões disponíveis nesta safra."
+    },
     "no_fields_available_for_filter": {
         "en": "No fields available for the current filter.",
         "es": "No hay lotes disponibles para el filtro actual.",
@@ -3059,10 +3774,25 @@
         "es": "No se encontraron imágenes disponibles en los últimos 365 días.",
         "pt": "Não foram encontradas imagens disponíveis nos últimos 365 dias."
     },
+    "no_layers_found": {
+        "en": "No layers were found in the seasons that answered correctly.",
+        "es": "No se encontraron capas en las campañas que respondieron correctamente.",
+        "pt": "Nenhuma camada foi encontrada nas safras que responderam corretamente."
+    },
+    "no_layers_of_type": {
+        "en": "No layers of this type",
+        "es": "Sin capas de este tipo",
+        "pt": "Sem camadas deste tipo"
+    },
     "no_low_temp": {
         "en": "No days with temperatures below 2°C were found",
         "es": "No se encontraron días con temperaturas menores a 2°C",
         "pt": "Não foram encontrados dias com temperaturas abaixo de 2°C"
+    },
+    "no_polygons": {
+        "en": "The solution did not generate polygons.",
+        "es": "La solución no generó polígonos.",
+        "pt": "A solução não gerou polígonos."
     },
     "no_previous_dates_in_window_45d": {
         "en": "No previous dates available within the ±45-day window.",
@@ -3074,10 +3804,30 @@
         "es": "Sin resultados para ambiente",
         "pt": "Sem resultados para ambiente"
     },
+    "no_scene": {
+        "en": "no scene",
+        "es": "sin escena",
+        "pt": "sem cena"
+    },
+    "no_season_queried": {
+        "en": "No season could be queried. Reload the page to try again.",
+        "es": "Ninguna campaña pudo consultarse. Recargá la página para volver a intentar.",
+        "pt": "Nenhuma safra pôde ser consultada. Recarregue a página para tentar novamente."
+    },
     "no_surface_water_lots": {
         "en": "No lots with surface water detected.",
         "es": "No se detectaron lotes con presencia de agua superficial.",
         "pt": "Não foram detectados lotes com presença de água superficial."
+    },
+    "no_two_seasons": {
+        "en": "Without two seasons",
+        "es": "Sin dos campañas",
+        "pt": "Sem duas safras"
+    },
+    "no_variable_data": {
+        "en": "No variable provided data in the cells. Check the layers and dates listed.",
+        "es": "Ninguna variable aportó datos en las celdas. Revisá las capas y las fechas indicadas.",
+        "pt": "Nenhuma variável forneceu dados nas células. Verifique as camadas e as datas indicadas."
     },
     "no_visits_for_selected_filters": {
         "en": "There are no visits for the filters selected in the sidebar.",
@@ -3089,10 +3839,25 @@
         "es": "Sin zona",
         "pt": "Sem zona"
     },
+    "none_fitted": {
+        "en": "No number of zones could be fitted. Check the remarks in the table.",
+        "es": "Ninguna cantidad de ambientes pudo ajustarse. Revisá las observaciones de la tabla.",
+        "pt": "Nenhuma quantidade de ambientes pôde ser ajustada. Verifique as observações da tabela."
+    },
+    "none_meets_filters": {
+        "en": "No alternative meets all the filters. Check the remarks in the table and choose a number of zones.",
+        "es": "Ninguna alternativa cumple todos los filtros. Revisá las observaciones de la tabla y elegí una cantidad de ambientes.",
+        "pt": "Nenhuma alternativa atende a todos os filtros. Verifique as observações da tabela e escolha uma quantidade de ambientes."
+    },
     "none_selected": {
         "en": "— (not selected) —",
         "es": "— (sin seleccionar) —",
         "pt": "— (não selecionado) —"
+    },
+    "normalized_entropy": {
+        "en": "Normalised entropy",
+        "es": "Entropía normalizada",
+        "pt": "Entropia normalizada"
     },
     "not_asigned": {
         "en": "-Not assigned-",
@@ -3114,20 +3879,130 @@
         "es": "Sin detecciones",
         "pt": "Nenhuma detecção"
     },
+    "not_eligible": {
+        "en": "Does not meet the recommendation criteria: {reasons}.",
+        "es": "No cumple los criterios de recomendación: {reasons}.",
+        "pt": "Não atende aos critérios de recomendação: {reasons}."
+    },
     "not_harvested": {
         "en": "Not harvested",
         "es": "No cosechada",
         "pt": "Não colhida"
+    },
+    "not_selected": {
+        "en": "Not selected",
+        "es": "Sin seleccionar",
+        "pt": "Sem seleção"
     },
     "not_significant_conclusion": {
         "en": "No significant differences between classes (p ≥ {alpha})",
         "es": "Sin diferencias significativas entre clases (p ≥ {alpha})",
         "pt": "Sem diferenças significativas entre classes (p ≥ {alpha})"
     },
+    "not_verified": {
+        "en": "Not verified",
+        "es": "Sin verificar",
+        "pt": "Não verificada"
+    },
     "note": {
         "en": "Notes",
         "es": "Notas",
         "pt": "Notas"
+    },
+    "note_bad_dates": {
+        "en": "{tag}: unrecognised dates: {dates}",
+        "es": "{tag}: fechas no reconocidas: {dates}",
+        "pt": "{tag}: datas não reconhecidas: {dates}"
+    },
+    "note_constant_variables": {
+        "en": "Constant variables were excluded: {variables}",
+        "es": "Se excluyeron variables constantes: {variables}",
+        "pt": "Variáveis constantes foram excluídas: {variables}"
+    },
+    "note_constant_yield": {
+        "en": "{tag}: {column} is constant ({value}); it was excluded from the relative yield.",
+        "es": "{tag}: {column} constante ({value}); se excluyó del rinde relativo.",
+        "pt": "{tag}: {column} constante ({value}); foi excluído do rendimento relativo."
+    },
+    "note_dem_failed": {
+        "en": "{model} · {stage}: {detail}. The altitude was not generated; the other variables are kept.",
+        "es": "{model} · {stage}: {detail}. No se generó la altitud; las otras variables se conservan.",
+        "pt": "{model} · {stage}: {detail}. A altitude não foi gerada; as outras variáveis são mantidas."
+    },
+    "note_disconnected": {
+        "en": "The network has {count} disconnected components",
+        "es": "La red tiene {count} componentes desconectados",
+        "pt": "A rede tem {count} componentes desconectados"
+    },
+    "note_islands": {
+        "en": "Some sites have no neighbours: their scores are projections without neighbour support",
+        "es": "Hay sitios sin vecinos: sus scores son proyecciones sin soporte vecinal",
+        "pt": "Há locais sem vizinhos: seus scores são projeções sem suporte de vizinhança"
+    },
+    "note_ndvi_failed": {
+        "en": "{day} · {stage}: {detail}. The NDVI map was not generated; the other variables are kept.",
+        "es": "{day} · {stage}: {detail}. No se generó el mapa NDVI; las otras variables se conservan.",
+        "pt": "{day} · {stage}: {detail}. O mapa de NDVI não foi gerado; as outras variáveis são mantidas."
+    },
+    "note_negative_axes": {
+        "en": "Axes with negative autocorrelation were retained; review before defining zones",
+        "es": "Se retuvieron ejes de autocorrelación negativa; revisar antes de definir ambientes",
+        "pt": "Foram retidos eixos com autocorrelação negativa; revise antes de definir ambientes"
+    },
+    "note_no_cell_points": {
+        "en": "{tag}: {column} has no points in active cells.",
+        "es": "{tag}: {column} sin puntos en celdas activas.",
+        "pt": "{tag}: {column} sem pontos em células ativas."
+    },
+    "note_no_dates": {
+        "en": "{tag}: no Sentinel-2 dates in the metadata.",
+        "es": "{tag}: sin fechas Sentinel-2 en la metadata.",
+        "pt": "{tag}: sem datas Sentinel-2 nos metadados."
+    },
+    "note_no_dates_error": {
+        "en": "{tag}: no Sentinel-2 dates. {error}",
+        "es": "{tag}: sin fechas Sentinel-2. {error}",
+        "pt": "{tag}: sem datas Sentinel-2. {error}"
+    },
+    "note_no_elevation": {
+        "en": "{model}: no elevation data in the grid.",
+        "es": "{model}: sin datos de elevación en la grilla.",
+        "pt": "{model}: sem dados de elevação na grade."
+    },
+    "note_no_ndvi": {
+        "en": "{day}: no valid NDVI in the grid ({method}).",
+        "es": "{day}: sin NDVI válido en la grilla ({method}).",
+        "pt": "{day}: sem NDVI válido na grade ({method})."
+    },
+    "note_no_ndvi_in_field": {
+        "en": "{day}: no valid NDVI inside the original field ({method}).",
+        "es": "{day}: sin NDVI válido dentro del lote original ({method}).",
+        "pt": "{day}: sem NDVI válido dentro do talhão original ({method})."
+    },
+    "note_no_points": {
+        "en": "{tag}: there are no points inside the field.",
+        "es": "{tag}: no hay puntos dentro del lote.",
+        "pt": "{tag}: não há pontos dentro do talhão."
+    },
+    "note_no_valid_values": {
+        "en": "{tag}: {column} has no valid values inside the field.",
+        "es": "{tag}: {column} sin valores válidos dentro del lote.",
+        "pt": "{tag}: {column} sem valores válidos dentro do talhão."
+    },
+    "note_no_yield": {
+        "en": "{tag}: no matched yield with valid data in the field.",
+        "es": "{tag}: ningún rendimiento matcheado con datos válidos en el lote.",
+        "pt": "{tag}: nenhum rendimento associado com dados válidos no talhão."
+    },
+    "note_rbf_support": {
+        "en": "{variable}: {count} cells without enough support for RBF (at least three non-aligned observations in the same part of the field are required).",
+        "es": "{variable}: {count} celdas sin soporte suficiente para RBF (se requieren al menos tres observaciones no alineadas en la misma parte del lote).",
+        "pt": "{variable}: {count} células sem suporte suficiente para RBF (são necessárias pelo menos três observações não alinhadas na mesma parte do talhão)."
+    },
+    "note_unmatched": {
+        "en": "{tag}: {variable} not matched.",
+        "es": "{tag}: {variable} sin matchear.",
+        "pt": "{tag}: {variable} sem associação."
     },
     "number_of_quantiles": {
         "en": "Number of quantiles",
@@ -3154,6 +4029,11 @@
         "es": "Número de recorridas",
         "pt": "Número de vistorias"
     },
+    "numbers_nominal": {
+        "en": "Zone numbers are nominal (they do not rank by productivity).",
+        "es": "Los números de ambiente son nominales (no ordenan por productividad).",
+        "pt": "Os números dos ambientes são nominais (não ordenam por produtividade)."
+    },
     "observation_almanac": {
         "en": "Observation almanac",
         "es": "Almanaque de observaciones",
@@ -3164,6 +4044,26 @@
         "es": "Línea de tiempo de observaciones",
         "pt": "Linha do tempo de observações"
     },
+    "observations": {
+        "en": "Remarks",
+        "es": "Observaciones",
+        "pt": "Observações"
+    },
+    "of_cells": {
+        "en": "of the cells",
+        "es": "de las celdas",
+        "pt": "das células"
+    },
+    "of_variance": {
+        "en": "of the variance",
+        "es": "de la varianza",
+        "pt": "da variância"
+    },
+    "one_layer": {
+        "en": "1 layer",
+        "es": "1 capa",
+        "pt": "1 camada"
+    },
     "ongoing": {
         "en": "On going",
         "es": "En curso",
@@ -3173,6 +4073,11 @@
         "en": "Only Without Date",
         "es": "Solo Sin Fecha",
         "pt": "Somente Sem Data"
+    },
+    "open_360": {
+        "en": "Open in 360",
+        "es": "Abrir en 360",
+        "pt": "Abrir no 360"
     },
     "open_generated_map": {
         "en": "Open generated map",
@@ -3189,6 +4094,11 @@
         "es": "Fecha de labor",
         "pt": "Data da operação"
     },
+    "operation_failed": {
+        "en": "The operation could not be completed. Check the connection and access settings.",
+        "es": "No se pudo completar la operación. Revisá la conexión y configuración de acceso.",
+        "pt": "Não foi possível concluir a operação. Verifique a conexão e as configurações de acesso."
+    },
     "operation_quality": {
         "en": "Operation quality",
         "es": "Calidad de labor",
@@ -3198,6 +4108,16 @@
         "en": "Operator",
         "es": "Operador",
         "pt": "Operador"
+    },
+    "organic_matter": {
+        "en": "Organic matter",
+        "es": "Materia orgánica",
+        "pt": "Matéria orgânica"
+    },
+    "original_classification": {
+        "en": "Original Fuzzy classification, before cleaning patches.",
+        "es": "Clasificación Fuzzy original, antes de limpiar manchas.",
+        "pt": "Classificação Fuzzy original, antes de limpar manchas."
     },
     "other_fields": {
         "en": "The other fields",
@@ -3229,6 +4149,21 @@
         "es": "Dosis media sobreaplicada",
         "pt": "Dose média sobreaplicada"
     },
+    "overlap": {
+        "en": "Overlap",
+        "es": "Superposición",
+        "pt": "Sobreposição"
+    },
+    "overlap_help": {
+        "en": "Overlap of the layer with the field, as reported by GeoAgro.",
+        "es": "Superposición de la capa con el lote informada por GeoAgro.",
+        "pt": "Sobreposição da camada com o talhão informada pela GeoAgro."
+    },
+    "overlap_pct": {
+        "en": "Overlap (%)",
+        "es": "Superposición (%)",
+        "pt": "Sobreposição (%)"
+    },
     "p_adjusted": {
         "en": "Adjusted p",
         "es": "p ajustado",
@@ -3243,6 +4178,21 @@
         "en": "Partly cloudy",
         "es": "Parcialmente nublado",
         "pt": "Parcialmente nublado"
+    },
+    "pca_caption": {
+        "en": "Spatial PCA (MULTISPATI): each axis combines the variance of the standardised variables with their autocorrelation between neighbouring cells. The dark bars are the retained axes; the sign of the loadings is relative. The position of the zones on these axes is shown further down.",
+        "es": "PCA espacial (MULTISPATI): cada eje combina la varianza de las variables estandarizadas con su autocorrelación entre celdas vecinas. Las barras oscuras son los ejes retenidos; el signo de las cargas es relativo. La ubicación de los ambientes en estos ejes se ve más abajo.",
+        "pt": "PCA espacial (MULTISPATI): cada eixo combina a variância das variáveis padronizadas com sua autocorrelação entre células vizinhas. As barras escuras são os eixos retidos; o sinal das cargas é relativo. A posição dos ambientes nesses eixos aparece mais abaixo."
+    },
+    "pca_loading": {
+        "en": "Loading",
+        "es": "Carga",
+        "pt": "Carga"
+    },
+    "pca_notes": {
+        "en": "PCA warnings",
+        "es": "Avisos del PCA",
+        "pt": "Avisos do PCA"
     },
     "pegging_peanut": {
         "en": "Pegging to Start of Filling",
@@ -3684,10 +4634,25 @@
         "es": "Puntos",
         "pt": "Pontos"
     },
+    "points_in_cells": {
+        "en": "Points in cells",
+        "es": "Puntos en celdas",
+        "pt": "Pontos em células"
+    },
+    "points_in_field": {
+        "en": "Points in the field",
+        "es": "Puntos en el lote",
+        "pt": "Pontos no talhão"
+    },
     "points_outside": {
         "en": "outside the compared layer",
         "es": "fuera de la capa comparada",
         "pt": "fora da camada comparada"
+    },
+    "points_removed": {
+        "en": "Removed by Moran",
+        "es": "Quitados por Moran",
+        "pt": "Removidos por Moran"
     },
     "points_used": {
         "en": "Yield points",
@@ -3703,6 +4668,11 @@
         "en": "Polygon map",
         "es": "Mapa de polígonos",
         "pt": "Mapa de polígonos"
+    },
+    "polygon_notes": {
+        "en": "Polygon warnings",
+        "es": "Avisos de los polígonos",
+        "pt": "Avisos dos polígonos"
     },
     "polygons": {
         "en": "Polygons",
@@ -3753,6 +4723,11 @@
         "en": "Precipitation record by periods",
         "es": "Registro de precipitaciones por periodos",
         "pt": "Registro de precipitações por períodos"
+    },
+    "preparing_grid": {
+        "en": "Preparing grid",
+        "es": "Preparando grilla",
+        "pt": "Preparando a grade"
     },
     "prescribed_area": {
         "en": "Prescribed area",
@@ -3824,6 +4799,11 @@
         "es": "Procesando mapa…",
         "pt": "Processando mapa…"
     },
+    "processing_notes": {
+        "en": "Processing warnings",
+        "es": "Avisos del procesamiento",
+        "pt": "Avisos do processamento"
+    },
     "production": {
         "en": "Production",
         "es": "Rinde Total",
@@ -3838,6 +4818,16 @@
         "en": "Productivity Map",
         "es": "Mapa de productividad",
         "pt": "Mapa de produtividade"
+    },
+    "profile_caption": {
+        "en": "Mean value of each variable by zone and share of cells. Colour compares with the field mean: green above, red below.",
+        "es": "Valor medio de cada variable por ambiente y porcentaje de celdas. El color compara con la media del lote: verde por encima, rojo por debajo.",
+        "pt": "Valor médio de cada variável por ambiente e porcentagem de células. A cor compara com a média do talhão: verde acima, vermelho abaixo."
+    },
+    "progress_summary": {
+        "en": "{done}/{total} layers, dates and models · {seconds} s",
+        "es": "{done}/{total} capas, fechas y modelos · {seconds} s",
+        "pt": "{done}/{total} camadas, datas e modelos · {seconds} s"
     },
     "promedio_entre": {
         "en": "mean between",
@@ -3883,6 +4873,16 @@
         "en": "Quantity",
         "es": "Cantidad",
         "pt": "Quantidade"
+    },
+    "query_error": {
+        "en": "query error",
+        "es": "error de consulta",
+        "pt": "erro de consulta"
+    },
+    "querying_seasons": {
+        "en": "Querying {count} seasons…",
+        "es": "Consultando {count} campañas…",
+        "pt": "Consultando {count} safras…"
     },
     "r1_soybean": {
         "en": "V3 to R1 (Flowering)",
@@ -4119,6 +5119,61 @@
         "es": "Mapa crudo",
         "pt": "Mapa bruto"
     },
+    "reason_coincident_centers": {
+        "en": "coincident centres",
+        "es": "centros coincidentes",
+        "pt": "centros coincidentes"
+    },
+    "reason_empty_classes": {
+        "en": "empty zones",
+        "es": "ambientes vacíos",
+        "pt": "ambientes vazios"
+    },
+    "reason_few_profiles": {
+        "en": "too few distinct profiles",
+        "es": "pocos perfiles distintos",
+        "pt": "poucos perfis distintos"
+    },
+    "reason_few_valid_runs": {
+        "en": "less than {pct}% of valid runs",
+        "es": "menos del {pct} % de inicios válidos",
+        "pt": "menos de {pct}% de inicializações válidas"
+    },
+    "reason_invalid_xie_beni": {
+        "en": "invalid Xie–Beni index",
+        "es": "índice Xie–Beni inválido",
+        "pt": "índice Xie–Beni inválido"
+    },
+    "reason_not_converged": {
+        "en": "did not converge",
+        "es": "no convergió",
+        "pt": "não convergiu"
+    },
+    "reason_small_class": {
+        "en": "some zone has less than {pct}% of the cells",
+        "es": "algún ambiente con menos del {pct} % de las celdas",
+        "pt": "algum ambiente com menos de {pct}% das células"
+    },
+    "reason_stability_not_evaluable": {
+        "en": "stability cannot be evaluated",
+        "es": "estabilidad no evaluable",
+        "pt": "estabilidade não avaliável"
+    },
+    "reason_unstable": {
+        "en": "unstable between runs (ARI < {value})",
+        "es": "inestable entre inicios (ARI < {value})",
+        "pt": "instável entre inicializações (ARI < {value})"
+    },
+    "reassigned_cells": {
+        "en": "Reassigned cells",
+        "es": "Celdas reasignadas",
+        "pt": "Células reatribuídas"
+    },
+    "reassigned_help": {
+        "en": "Cells that changed zone because of the smoothing and patch absorption.",
+        "es": "Celdas que cambiaron de ambiente por el suavizado y la absorción de manchas.",
+        "pt": "Células que mudaram de ambiente devido à suavização e à absorção de manchas."
+    },
     "reclassification_max_value": {
         "en": "Reclassification maximum value",
         "es": "Valor máximo de reclasificación",
@@ -4149,6 +5204,11 @@
         "es": "recomendación",
         "pt": "recomendação"
     },
+    "recommended": {
+        "en": "Recommended",
+        "es": "Recomendada",
+        "pt": "Recomendada"
+    },
     "recommended_margin_vs_control": {
         "en": "Margin vs control",
         "es": "Margen vs testigo",
@@ -4158,6 +5218,11 @@
         "en": "Recommended range",
         "es": "Rango recomendado",
         "pt": "Faixa recomendada"
+    },
+    "recommended_zone_count": {
+        "en": "**{k} zones** are recommended: it is the simplest alternative that meets the filters and its Xie–Beni index is within {pct}% of the best value ({best}, obtained with {best_k} zones).",
+        "es": "Se recomiendan **{k} ambientes**: es la alternativa más simple que cumple los filtros y su índice Xie–Beni está dentro del {pct} % del mejor valor ({best}, obtenido con {best_k} ambientes).",
+        "pt": "Recomendam-se **{k} ambientes**: é a alternativa mais simples que atende aos filtros e seu índice Xie–Beni está dentro de {pct}% do melhor valor ({best}, obtido com {best_k} ambientes)."
     },
     "records": {
         "en": "Records",
@@ -4209,6 +5274,11 @@
         "es": "Eliminar outliers extremos (±3σ) para esta variable",
         "pt": "Remover outliers extremos (±3σ) para esta variável"
     },
+    "removed_zones": {
+        "en": "Cleaning removed whole zones: {zones}.",
+        "es": "La limpieza eliminó ambientes completos: {zones}.",
+        "pt": "A limpeza eliminou ambientes inteiros: {zones}."
+    },
     "replicates": {
         "en": "Replicates",
         "es": "Réplicas",
@@ -4234,10 +5304,25 @@
         "es": "Los resultados de esta herramienta deben utilizarse como apoyo para la toma de decisiones y no reemplazan el criterio técnico y agronómico. Su validez y alcance dependen del diseño experimental, la calidad y representatividad de los datos, las condiciones climáticas, productivas, nutricionales, el manejo del cultivo y la presencia de limitantes, plagas o enfermedades.",
         "pt": "Os resultados desta ferramenta devem ser utilizados como apoio à tomada de decisões e não substituem o critério técnico e agronômico. Sua validade e abrangência dependem do delineamento experimental, da qualidade e representatividade dos dados, das condições climáticas, produtivas e nutricionais, do manejo da cultura e da presença de limitações, pragas ou doenças."
     },
+    "reused": {
+        "en": "Reused",
+        "es": "Reutilizada",
+        "pt": "Reutilizada"
+    },
     "rosette_canola": {
         "en": "Emergence to Rosette (BBCH 10–30)",
         "es": "Emergencia a Roseta (BBCH 10–30)",
         "pt": "Emergência até Roseta (BBCH 10–30)"
+    },
+    "rotate_chart": {
+        "en": "Drag the chart to rotate it.",
+        "es": "Arrastrá el gráfico para girarlo.",
+        "pt": "Arraste o gráfico para girá-lo."
+    },
+    "rotate_chart_first_three": {
+        "en": "Drag the chart to rotate it; the first three of the {axes} retained axes are shown.",
+        "es": "Arrastrá el gráfico para girarlo; se muestran los tres primeros de los {axes} ejes retenidos.",
+        "pt": "Arraste o gráfico para girá-lo; são mostrados os três primeiros dos {axes} eixos retidos."
     },
     "run_analysis": {
         "en": "Run analysis",
@@ -4329,6 +5414,11 @@
         "es": "Campaña",
         "pt": "Safra"
     },
+    "season_deviation": {
+        "en": "Deviation between seasons (%)",
+        "es": "Desvío entre campañas (%)",
+        "pt": "Desvio entre safras (%)"
+    },
     "season_end": {
         "en": "Season end",
         "es": "Fin ciclo",
@@ -4338,6 +5428,11 @@
         "en": "Seasonal water",
         "es": "Agua estacional",
         "pt": "Agua sazonal"
+    },
+    "seasons_compared": {
+        "en": "Compared seasons: {seasons}.",
+        "es": "Campañas comparadas: {seasons}.",
+        "pt": "Safras comparadas: {seasons}."
     },
     "see_more": {
         "en": "see more",
@@ -4358,6 +5453,11 @@
         "en": "Seeding (points)",
         "es": "Siembra (puntos)",
         "pt": "Semeadura (pontos)"
+    },
+    "seeding_check_failed": {
+        "en": "Could not check which sowing layers have matched altimetry and organic matter; all of them are listed.",
+        "es": "No se pudo verificar qué capas de siembra tienen altimetría y materia orgánica matcheadas; se listan todas.",
+        "pt": "Não foi possível verificar quais camadas de semeadura têm altimetria e matéria orgânica associadas; todas são listadas."
     },
     "seeding_date": {
         "en": "Seeding Date",
@@ -4539,6 +5639,11 @@
         "es": "No se encontró ningún .shp ni .geojson dentro del ZIP.",
         "pt": "Nenhum arquivo .shp ou .geojson encontrado dentro do ZIP."
     },
+    "sign_in_from_main_app": {
+        "en": "To use the management zones app, open the main application and sign in.",
+        "es": "Para ingresar a Ambientaciones, abrí la aplicación principal e iniciá sesión.",
+        "pt": "Para acessar as Zonas de manejo, abra o aplicativo principal e faça login."
+    },
     "significant_conclusion": {
         "en": "Significant differences between classes (p < {alpha})",
         "es": "Diferencias significativas entre clases (p < {alpha})",
@@ -4548,6 +5653,31 @@
         "en": "Significant",
         "es": "Significativa",
         "pt": "Significativa"
+    },
+    "simplified_view": {
+        "en": "Simplified view: 1 of every {step} rows and columns is drawn; the calculation uses every cell.",
+        "es": "Vista simplificada: se dibuja 1 de cada {step} filas y columnas; el cálculo usa todas las celdas.",
+        "pt": "Visualização simplificada: é desenhada 1 de cada {step} linhas e colunas; o cálculo usa todas as células."
+    },
+    "single_axis": {
+        "en": "The PCA retained a single axis: the distribution of each zone on that axis is shown (up to {cells} cells).",
+        "es": "El PCA retuvo un solo eje: se muestra la distribución de cada ambiente sobre ese eje (hasta {cells} celdas).",
+        "pt": "O PCA reteve um único eixo: é mostrada a distribuição de cada ambiente nesse eixo (até {cells} células)."
+    },
+    "single_variable": {
+        "en": "With a single variable ({variable}) the maps are generated, but not the zones: choose at least two.",
+        "es": "Con una sola variable ({variable}) se generan los mapas, pero no los ambientes: elegí al menos dos.",
+        "pt": "Com uma única variável ({variable}) os mapas são gerados, mas os ambientes não: escolha pelo menos duas."
+    },
+    "smallest_zone": {
+        "en": "Smallest zone",
+        "es": "Ambiente más chico",
+        "pt": "Menor ambiente"
+    },
+    "smallest_zone_pct": {
+        "en": "Smallest zone (%)",
+        "es": "Ambiente más chico (%)",
+        "pt": "Menor ambiente (%)"
     },
     "smn_station_error": {
         "en": "The SMN station data could not be read right now.",
@@ -4694,6 +5824,11 @@
         "es": "Siembra a Emergencia",
         "pt": "Semeadura à Emergência"
     },
+    "spatial_pca": {
+        "en": "Spatial PCA",
+        "es": "PCA espacial",
+        "pt": "PCA espacial"
+    },
     "speed_band": {
         "en": "Speed (km/h)",
         "es": "Velocidad (km/h)",
@@ -4719,10 +5854,140 @@
         "es": "Rango recomendado: {range} km/h",
         "pt": "Faixa recomendada: {range} km/h"
     },
+    "stability_ari": {
+        "en": "Stability (ARI)",
+        "es": "Estabilidad (ARI)",
+        "pt": "Estabilidade (ARI)"
+    },
+    "stability_help": {
+        "en": "Each yield layer is expressed as a percentage of the field mean, to compare crops and units, and the layers of one season are averaged. In each cell the mean and the deviation between seasons are examined: if the deviation exceeds the limit it is unstable; otherwise it is high or low and stable depending on whether it is above or below the mean (Blackmore method, 2000). Only observed data count, nothing interpolated.",
+        "es": "Cada capa de rinde se expresa como porcentaje de la media del lote, para comparar cultivos y unidades, y las de una misma campaña se promedian. En cada celda se miran el promedio y el desvío entre campañas: si el desvío supera el límite es inestable; si no, es alta o baja y estable según quede por encima o por debajo de la media (método de Blackmore, 2000). Solo cuentan datos propios, sin interpolar.",
+        "pt": "Cada camada de rendimento é expressa como porcentagem da média do talhão, para comparar culturas e unidades, e as de uma mesma safra são combinadas pela média. Em cada célula observam-se a média e o desvio entre safras: se o desvio superar o limite, é instável; caso contrário, é alta ou baixa e estável conforme fique acima ou abaixo da média (método de Blackmore, 2000). Contam apenas dados próprios, sem interpolar."
+    },
+    "stability_one_season": {
+        "en": "The yield layers with data belong to a single season ({season}). To see which areas repeat their performance, choose layers from at least two seasons.",
+        "es": "Las capas de rinde con datos son de una sola campaña ({season}). Para ver qué zonas repiten su rendimiento, elegí capas de al menos dos campañas.",
+        "pt": "As camadas de rendimento com dados são de uma única safra ({season}). Para ver quais áreas repetem o desempenho, escolha camadas de pelo menos duas safras."
+    },
+    "stability_title": {
+        "en": "Yield stability between seasons",
+        "es": "Estabilidad del rinde entre campañas",
+        "pt": "Estabilidade do rendimento entre safras"
+    },
+    "stability_zone": {
+        "en": "Zone",
+        "es": "Zona",
+        "pt": "Zona"
+    },
+    "stable_high": {
+        "en": "High and stable",
+        "es": "Alto y estable",
+        "pt": "Alto e estável"
+    },
+    "stable_low": {
+        "en": "Low and stable",
+        "es": "Bajo y estable",
+        "pt": "Baixo e estável"
+    },
     "stage": {
         "en": "Stage",
         "es": "Etapa",
         "pt": "Etapa"
+    },
+    "stage_cell_means": {
+        "en": "Cell means",
+        "es": "Promedios por celda",
+        "pt": "Médias por célula"
+    },
+    "stage_cell_pixels": {
+        "en": "Pixels of each cell",
+        "es": "Píxeles de cada celda",
+        "pt": "Pixels de cada célula"
+    },
+    "stage_combination": {
+        "en": "Map combination and coverage",
+        "es": "Combinación de mapas y cobertura",
+        "pt": "Combinação de mapas e cobertura"
+    },
+    "stage_crop": {
+        "en": "Crop to the original field",
+        "es": "Recorte al lote original",
+        "pt": "Recorte ao talhão original"
+    },
+    "stage_dem": {
+        "en": "Elevation model",
+        "es": "Modelo de elevación",
+        "pt": "Modelo de elevação"
+    },
+    "stage_dem_block": {
+        "en": "Elevation tile request",
+        "es": "Consulta de bloque de elevación",
+        "pt": "Consulta de bloco de elevação"
+    },
+    "stage_ee_access": {
+        "en": "Earth Engine access",
+        "es": "Acceso a Earth Engine",
+        "pt": "Acesso ao Earth Engine"
+    },
+    "stage_grid": {
+        "en": "Grid generation",
+        "es": "Generación de grilla",
+        "pt": "Geração da grade"
+    },
+    "stage_moran": {
+        "en": "Moran cleaning",
+        "es": "Depuración Moran",
+        "pt": "Depuração Moran"
+    },
+    "stage_ndvi_block": {
+        "en": "NDVI tile request",
+        "es": "Consulta de bloque NDVI",
+        "pt": "Consulta de bloco NDVI"
+    },
+    "stage_ndvi_date": {
+        "en": "NDVI by date",
+        "es": "NDVI por fecha",
+        "pt": "NDVI por data"
+    },
+    "stage_normalization": {
+        "en": "Yield normalisation",
+        "es": "Normalización de rinde",
+        "pt": "Normalização do rendimento"
+    },
+    "stage_point_layer": {
+        "en": "Point layer",
+        "es": "Capa de puntos",
+        "pt": "Camada de pontos"
+    },
+    "stage_prepare_variable": {
+        "en": "Variable preparation",
+        "es": "Preparación de variable",
+        "pt": "Preparação de variável"
+    },
+    "stage_projection": {
+        "en": "Point projection and assignment",
+        "es": "Proyección y asignación de puntos",
+        "pt": "Projeção e atribuição de pontos"
+    },
+    "stage_rbf": {
+        "en": "RBF interpolation of missing values",
+        "es": "Interpolación RBF de faltantes",
+        "pt": "Interpolação RBF dos faltantes"
+    },
+    "stage_scene_search": {
+        "en": "Scene search",
+        "es": "Búsqueda de escenas",
+        "pt": "Busca de cenas"
+    },
+    "stage_waiting_ee": {
+        "en": "Waiting for Earth Engine",
+        "es": "Esperando respuesta de Earth Engine",
+        "pt": "Aguardando resposta do Earth Engine"
+    },
+    "star_recommended": {
+        "en": "★ = recommended number.",
+        "es": "★ = cantidad recomendada.",
+        "pt": "★ = quantidade recomendada."
     },
     "start": {
         "en": "Start",
@@ -4759,6 +6024,71 @@
         "es": "Iniciando generación del mapa…",
         "pt": "Iniciando geração do mapa…"
     },
+    "state_cache": {
+        "en": "cache",
+        "es": "caché",
+        "pt": "cache"
+    },
+    "state_done": {
+        "en": "done",
+        "es": "completo",
+        "pt": "concluído"
+    },
+    "state_error": {
+        "en": "error",
+        "es": "error",
+        "pt": "erro"
+    },
+    "state_running": {
+        "en": "in progress",
+        "es": "en curso",
+        "pt": "em andamento"
+    },
+    "statistical_analysis": {
+        "en": "Statistical analysis",
+        "es": "Análisis estadístico",
+        "pt": "Análise estatística"
+    },
+    "step_layers": {
+        "en": "Choose two or more: NDVI, yield, altimetry (layer or elevation model) and organic matter, from any season.",
+        "es": "Elegí dos o más: NDVI, rinde, altimetría (capa o modelo de elevación) y materia orgánica, de cualquier campaña.",
+        "pt": "Escolha duas ou mais: NDVI, rendimento, altimetria (camada ou modelo de elevação) e matéria orgânica, de qualquer safra."
+    },
+    "step_layers_title": {
+        "en": "1 · Layers",
+        "es": "1 · Capas",
+        "pt": "1 · Camadas"
+    },
+    "step_maps": {
+        "en": "Each variable is taken to {size} × {size} m cells: yield is cleaned with Moran, NDVI comes from Sentinel-2 and gaps are interpolated.",
+        "es": "Cada variable se lleva a celdas de {size} × {size} m: el rinde se depura con Moran, el NDVI sale de Sentinel-2 y los huecos se interpolan.",
+        "pt": "Cada variável é levada a células de {size} × {size} m: o rendimento é depurado com Moran, o NDVI vem do Sentinel-2 e as lacunas são interpoladas."
+    },
+    "step_maps_title": {
+        "en": "2 · Maps",
+        "es": "2 · Mapas",
+        "pt": "2 · Mapas"
+    },
+    "step_polygons": {
+        "en": "Choose the number, absorb small patches and smooth the boundaries. Download the result as GeoJSON or load it into 360.",
+        "es": "Elegí la cantidad, absorbé las manchas chicas y suavizá los límites. Descargá el resultado en GeoJSON o cargalo en 360.",
+        "pt": "Escolha a quantidade, absorva as manchas pequenas e suavize os limites. Baixe o resultado em GeoJSON ou carregue-o no 360."
+    },
+    "step_polygons_title": {
+        "en": "4 · Polygons",
+        "es": "4 · Polígonos",
+        "pt": "4 · Polígonos"
+    },
+    "step_zones": {
+        "en": "A spatial PCA and Fuzzy C-Means build {min} to {max} zones and suggest how many to use. With yield from two or more seasons, it marks the stable areas.",
+        "es": "Un PCA espacial y Fuzzy C-Means arman de {min} a {max} ambientes y sugieren cuántos usar. Con rinde de dos campañas o más, marca las zonas estables.",
+        "pt": "Um PCA espacial e Fuzzy C-Means formam de {min} a {max} ambientes e sugerem quantos usar. Com rendimento de duas safras ou mais, marca as áreas estáveis."
+    },
+    "step_zones_title": {
+        "en": "3 · Zones",
+        "es": "3 · Ambientes",
+        "pt": "3 · Ambientes"
+    },
     "stop_analysis": {
         "en": "Stop analysis",
         "es": "Frenar análisis",
@@ -4793,6 +6123,11 @@
         "en": "Surface water map",
         "es": "Mapa de agua superficial",
         "pt": "Mapa de água superficial"
+    },
+    "target_pct": {
+        "en": "Target {pct}%",
+        "es": "Objetivo {pct} %",
+        "pt": "Meta {pct}%"
     },
     "tasa_de_cambio": {
         "en": "Rate of change",
@@ -4863,6 +6198,11 @@
         "en": "Time",
         "es": "Tiempo",
         "pt": "Tempo"
+    },
+    "tile_progress": {
+        "en": "{label} · tile {number}/{total}",
+        "es": "{label} · bloque {number}/{total}",
+        "pt": "{label} · bloco {number}/{total}"
     },
     "tillage_areas": {
         "en": "Tillage Areas",
@@ -5109,10 +6449,20 @@
         "es": "No hay analisis Tukey disponible.",
         "pt": "Não há análise de Tukey disponível."
     },
+    "two_seasons_only": {
+        "en": "With only two, take the classification as indicative.",
+        "es": "Con solo dos, tomá la clasificación como orientativa.",
+        "pt": "Com apenas duas, considere a classificação como indicativa."
+    },
     "two_variables": {
         "en": "Two variables",
         "es": "Dos variables",
         "pt": "Duas variáveis"
+    },
+    "type": {
+        "en": "Type",
+        "es": "Tipo",
+        "pt": "Tipo"
     },
     "type_crop": {
         "en": "Crop Group",
@@ -5128,6 +6478,16 @@
         "en": "United Kingdom",
         "es": "Reino Unido",
         "pt": "Reino Unido"
+    },
+    "unclassified": {
+        "en": "Unclassified",
+        "es": "Sin clasificar",
+        "pt": "Sem classificação"
+    },
+    "unclassified_help": {
+        "en": "Field area without data in every variable.",
+        "es": "Superficie del lote sin datos en todas las variables.",
+        "pt": "Área do talhão sem dados em todas as variáveis."
     },
     "uncropped_area": {
         "en": "Uncropped area",
@@ -5179,10 +6539,30 @@
         "es": "Sin nombre",
         "pt": "Sem nome"
     },
+    "unresolved_patches": {
+        "en": "{count} small patches are left without a neighbouring zone to absorb them.",
+        "es": "Quedaron {count} manchas pequeñas sin un ambiente vecino que las absorba.",
+        "pt": "Restaram {count} manchas pequenas sem um ambiente vizinho que as absorva."
+    },
+    "unstable": {
+        "en": "Unstable",
+        "es": "Inestable",
+        "pt": "Instável"
+    },
     "until": {
         "en": "Until",
         "es": "Hasta",
         "pt": "Até"
+    },
+    "up_to": {
+        "en": "Up to",
+        "es": "Hasta",
+        "pt": "Até"
+    },
+    "uploading_360": {
+        "en": "Uploading the zoning to 360…",
+        "es": "Cargando la ambientación en 360…",
+        "pt": "Carregando o zoneamento no 360…"
     },
     "upper_fence": {
         "en": "Upper fence",
@@ -5298,6 +6678,11 @@
         "en": "Select at least one variable to continue.",
         "es": "Seleccioná al menos una variable para continuar.",
         "pt": "Selecione pelo menos uma variável para continuar."
+    },
+    "variance_per_axis": {
+        "en": "Explained variance per axis",
+        "es": "Varianza explicada por eje",
+        "pt": "Variância explicada por eixo"
     },
     "varianza": {
         "en": "Variance",
@@ -5904,6 +7289,81 @@
         "es": "Rendimiento Ponderado por",
         "pt": "Rendimento Ponderado por"
     },
+    "what_alternatives": {
+        "en": "the alternatives table",
+        "es": "la tabla de alternativas",
+        "pt": "a tabela de alternativas"
+    },
+    "what_certainty": {
+        "en": "the classification certainty",
+        "es": "la certeza de la clasificación",
+        "pt": "a certeza da classificação"
+    },
+    "what_characterises": {
+        "en": "What characterises each zone",
+        "es": "Qué caracteriza a cada ambiente",
+        "pt": "O que caracteriza cada ambiente"
+    },
+    "what_data_origin": {
+        "en": "the data source",
+        "es": "el origen de los datos",
+        "pt": "a origem dos dados"
+    },
+    "what_layers_table": {
+        "en": "the layers table",
+        "es": "la tabla de capas",
+        "pt": "a tabela de camadas"
+    },
+    "what_map_k": {
+        "en": "the map of {k} zones",
+        "es": "el mapa de {k} ambientes",
+        "pt": "o mapa de {k} ambientes"
+    },
+    "what_map_of": {
+        "en": "the {name} map",
+        "es": "el mapa de {name}",
+        "pt": "o mapa de {name}"
+    },
+    "what_pca_loadings": {
+        "en": "the PCA loadings",
+        "es": "las cargas del PCA",
+        "pt": "as cargas do PCA"
+    },
+    "what_pca_variance": {
+        "en": "the PCA variance",
+        "es": "la varianza del PCA",
+        "pt": "a variância do PCA"
+    },
+    "what_profile": {
+        "en": "the zone profile",
+        "es": "el perfil de los ambientes",
+        "pt": "o perfil dos ambientes"
+    },
+    "what_stability": {
+        "en": "the yield stability",
+        "es": "la estabilidad del rinde",
+        "pt": "a estabilidade do rendimento"
+    },
+    "what_xie_beni": {
+        "en": "the Xie–Beni chart",
+        "es": "el gráfico de Xie–Beni",
+        "pt": "o gráfico de Xie–Beni"
+    },
+    "what_zone_table": {
+        "en": "the zones table",
+        "es": "la tabla de ambientes",
+        "pt": "a tabela de ambientes"
+    },
+    "what_zones_map": {
+        "en": "the zones map",
+        "es": "el mapa de ambientes",
+        "pt": "o mapa de ambientes"
+    },
+    "what_zones_pca": {
+        "en": "the zones on the PCA",
+        "es": "los ambientes en el PCA",
+        "pt": "os ambientes no PCA"
+    },
     "wind": {
         "en": "Wind",
         "es": "Viento",
@@ -5979,6 +7439,21 @@
         "es": "Espacios de trabajo",
         "pt": "Espaços de trabalho"
     },
+    "xie_beni_axis": {
+        "en": "Xie–Beni index (lower is better)",
+        "es": "Índice Xie–Beni (menor es mejor)",
+        "pt": "Índice Xie–Beni (menor é melhor)"
+    },
+    "xie_beni_help": {
+        "en": "Compactness and separation: lower is better.",
+        "es": "Compacidad y separación: menor es mejor.",
+        "pt": "Compacidade e separação: menor é melhor."
+    },
+    "xie_beni_legend": {
+        "en": "★ recommended · ● meets the filters · ○ does not. Xie–Beni summarises the compactness and separation of the zones: **lower is better**.",
+        "es": "★ recomendada · ● cumple los filtros · ○ no cumple. Xie–Beni resume compacidad y separación de los ambientes: **menor es mejor**.",
+        "pt": "★ recomendada · ● atende aos filtros · ○ não atende. Xie–Beni resume a compacidade e a separação dos ambientes: **menor é melhor**."
+    },
     "year": {
         "en": "Year",
         "es": "Año",
@@ -5999,6 +7474,11 @@
         "es": "Rendimiento",
         "pt": "Rendimento"
     },
+    "yield_adjusted": {
+        "en": "Adjusted yield",
+        "es": "Rendimiento ajustado",
+        "pt": "Rendimento ajustado"
+    },
     "yield_analysis": {
         "en": "Yield analysis",
         "es": "Análisis de rindes",
@@ -6018,6 +7498,11 @@
         "en": "Allows performing a comparative analysis of yield layers uploaded to the 360 platform and facilitates monitoring the progress of harvest tasks through the analysis of harvest dates and mapped hectares.",
         "es": "Permite hacer un análisis comparativo de las capas de rindes cargadas en la plataforma 360 y facilita el seguimiento del progreso de labores de cosecha mediante el análisis de fechas de cosecha y hectáreas mapeadas.",
         "pt": "Permite realizar uma análise comparativa das camadas de rendimento carregadas na plataforma 360 e facilita o acompanhamento do progresso das atividades de colheita por meio da análise das datas de colheita e hectares mapeados."
+    },
+    "yield_dry": {
+        "en": "Dry yield",
+        "es": "Rendimiento seco",
+        "pt": "Rendimento seco"
     },
     "yield_layer": {
         "en": "Yield layer",
@@ -6049,10 +7534,20 @@
         "es": "Mapa de rinde",
         "pt": "Mapa de rendimento"
     },
+    "yield_mean_pct": {
+        "en": "Yield (% of mean)",
+        "es": "Rinde (% de la media)",
+        "pt": "Rendimento (% da média)"
+    },
     "yield_scale": {
         "en": "Yield from scale",
         "es": "Rinde de balanza",
         "pt": "Rendimento de balança"
+    },
+    "yield_wet": {
+        "en": "Wet yield",
+        "es": "Rendimiento húmedo",
+        "pt": "Rendimento úmido"
     },
     "zone": {
         "en": "Zone",
@@ -6064,10 +7559,35 @@
         "es": "ambiente",
         "pt": "ambiente"
     },
+    "zone_centre": {
+        "en": "Centre of zone",
+        "es": "Centro del ambiente",
+        "pt": "Centro do ambiente"
+    },
     "zone_column": {
         "en": "Original zone",
         "es": "Zona original",
         "pt": "Zona original"
+    },
+    "zone_count": {
+        "en": "Number of zones",
+        "es": "Cantidad de ambientes",
+        "pt": "Quantidade de ambientes"
+    },
+    "zone_count_title": {
+        "en": "{k} zones",
+        "es": "{k} ambientes",
+        "pt": "{k} ambientes"
+    },
+    "zone_short": {
+        "en": "Zone",
+        "es": "Amb.",
+        "pt": "Amb."
+    },
+    "zone_summary": {
+        "en": "Area and mean values by zone",
+        "es": "Superficie y valores medios por ambiente",
+        "pt": "Área e valores médios por ambiente"
     },
     "zone_type": {
         "en": "Zone type",
@@ -6094,9 +7614,54 @@
         "es": "Cantidad de zonas",
         "pt": "Quantidade de zonas"
     },
+    "zones_failed": {
+        "en": "The zones could not be calculated: {error}",
+        "es": "No se pudieron calcular los ambientes: {error}",
+        "pt": "Não foi possível calcular os ambientes: {error}"
+    },
     "zones_map": {
         "en": "Zones map",
         "es": "Mapa de zonas",
         "pt": "Mapa de zonas"
+    },
+    "zones_on_pca": {
+        "en": "Zones on the spatial PCA axes",
+        "es": "Ambientes en los ejes del PCA espacial",
+        "pt": "Ambientes nos eixos do PCA espacial"
+    },
+    "zoning": {
+        "en": "Zoning",
+        "es": "Ambientación",
+        "pt": "Zoneamento"
+    },
+    "zoning_help": {
+        "en": "The variables are standardised and summarised with a spatial PCA (MULTISPATI); its axes are clustered with Fuzzy C-Means for each evaluated number of zones, and the simplest one with a good Xie–Beni index is recommended. With NDVI, cells far below the rest (headlands and low spots) are left out of the PCA and the clustering, so that they do not take a zone of their own, and go to the lowest one. If less than {pct}% of the cells have data of their own in every variable (not counting the interpolated ones), it is not calculated.",
+        "es": "Las variables se estandarizan y se resumen con un PCA espacial (MULTISPATI); sus ejes se agrupan con Fuzzy C-Means para cada cantidad de ambientes evaluada y se recomienda la más simple con buen índice Xie–Beni. Con NDVI, las celdas muy por debajo del resto (cabeceras y bajos) no entran en el PCA ni en el agrupamiento, para que no se lleven un ambiente propio, y van al más bajo. Si menos del {pct} % de las celdas tiene datos propios de todas las variables (sin contar lo interpolado), no se calcula.",
+        "pt": "As variáveis são padronizadas e resumidas com um PCA espacial (MULTISPATI); seus eixos são agrupados com Fuzzy C-Means para cada quantidade de ambientes avaliada e recomenda-se a mais simples com bom índice Xie–Beni. Com NDVI, as células muito abaixo das demais (cabeceiras e baixadas) não entram no PCA nem no agrupamento, para que não formem um ambiente próprio, e vão para o mais baixo. Se menos de {pct}% das células tiver dados próprios de todas as variáveis (sem contar o interpolado), não é calculado."
+    },
+    "zoning_layer_name": {
+        "en": "Zoning {field} · {zones} zones · {date}",
+        "es": "Ambientación {field} · {zones} ambientes · {date}",
+        "pt": "Zoneamento {field} · {zones} ambientes · {date}"
+    },
+    "zoning_running": {
+        "en": "Zoning · spatial PCA and Fuzzy C-Means · in progress",
+        "es": "Ambientación · PCA espacial y Fuzzy C-Means · en curso",
+        "pt": "Zoneamento · PCA espacial e Fuzzy C-Means · em andamento"
+    },
+    "zoning_upload_failed": {
+        "en": "The zoning file could not be uploaded: it was not loaded into 360. Try again later.",
+        "es": "No se pudo subir el archivo de la ambientación: no se cargó en 360. Volvé a intentar más tarde.",
+        "pt": "Não foi possível enviar o arquivo do zoneamento: ele não foi carregado no 360. Tente novamente mais tarde."
+    },
+    "zoning_variables": {
+        "en": "Variables for the zoning",
+        "es": "Variables para la ambientación",
+        "pt": "Variáveis para o zoneamento"
+    },
+    "zoning_variables_help": {
+        "en": "The options include every queried season. Only the selected layers are loaded. When a field is chosen, the most recent NDVI layer, all yield layers and the most recent sowing layers with altimetry and organic matter are proposed (or GEM-15 if none has altimetry).",
+        "es": "Las opciones incluyen todas las campañas consultadas. Se cargan únicamente las capas seleccionadas. Al elegir el lote se proponen la capa de NDVI más reciente, todas las de rinde y las de siembra más recientes con altimetría y materia orgánica (o GEM-15 si ninguna tiene altimetría).",
+        "pt": "As opções incluem todas as safras consultadas. Somente as camadas selecionadas são carregadas. Ao escolher o talhão, são propostas a camada de NDVI mais recente, todas as de rendimento e as de semeadura mais recentes com altimetria e matéria orgânica (ou GEM-15 se nenhuma tiver altimetria)."
     }
 }
