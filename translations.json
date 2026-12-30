@@ -3934,6 +3934,11 @@
         "es": "La red tiene {count} componentes desconectados",
         "pt": "A rede tem {count} componentes desconectados"
     },
+    "note_duplicate_yield": {
+        "en": "{tag}: is a copy of {original}; it is counted only once in the relative yield.",
+        "es": "{tag}: es una copia de {original}; se cuenta una sola vez en el rinde relativo.",
+        "pt": "{tag}: é uma cópia de {original}; é contada apenas uma vez no rendimento relativo."
+    },
     "note_islands": {
         "en": "Some sites have no neighbours: their scores are projections without neighbour support",
         "es": "Hay sitios sin vecinos: sus scores son proyecciones sin soporte vecinal",
